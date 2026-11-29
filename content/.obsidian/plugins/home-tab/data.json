@@ -22,28 +22,7 @@
   "showShortcuts": true,
   "markdownOnly": false,
   "unresolvedLinks": false,
-  "recentFilesStore": [
-    {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1795915710672
-    },
-    {
-      "filepath": "Terra-Oblivia/Dungeons/Woodland Rest.md",
-      "timestamp": 1795915693335
-    },
-    {
-      "filepath": "Terra-Oblivia/Characters/Spirits/Twig.md",
-      "timestamp": 1795915571579
-    },
-    {
-      "filepath": "Terra-Oblivia/Characters/Spirits/Iseul.md",
-      "timestamp": 1795915568795
-    },
-    {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Act 1/CoK Session 2 Notes.md",
-      "timestamp": 1795915537537
-    }
-  ],
+  "recentFilesStore": [],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,
