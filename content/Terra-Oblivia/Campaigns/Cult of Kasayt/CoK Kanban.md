@@ -38,6 +38,7 @@ tags:
 - [ ] [[Crux]]
 - [ ] [[Daegel Lathir]]
 - [ ] [[Dastan]]
+- [ ] [[Folan Blackthorn]]
 
 
 ## Pre-Campaign Sessions
