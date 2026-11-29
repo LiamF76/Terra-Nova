@@ -3,6 +3,8 @@ publish: false
 title: CoK Session 2 Notes
 aliases:
 tags:
+  - Session-Notes
+  - Terra-Oblivia
 Created: 2026-11-22
 ---
 

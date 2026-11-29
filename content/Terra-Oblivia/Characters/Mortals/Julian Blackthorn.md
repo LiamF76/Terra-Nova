@@ -1,20 +1,21 @@
 ---
 publish: false
-title: Folan Blackthorn
+title: Julian Blackthorn
 aliases:
   - Blackthorn
 tags:
+  - Terra-Oblivia
 Created: 2026-11-28
 ---
 
-# Folan Blackthorn
+# Julian Blackthorn
 
 | ![[Folan Blackthorn-1795913778067.webp\|300x472]] | ![[Folan Blackthorn-1795913787983.webp\|300x569]] |
 | ------------------------------------------------- | ------------------------------------------------- |
 
 ---
 
-## Folan Blackthorn
+## Julian Blackthorn
 **Blackthorn**
 *Pronouns*: he/him
 
@@ -47,3 +48,9 @@ Physical forms and appearance
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+<!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+- [[Pilgrim Knights]]
+- [[The Triarch]]
+- [[Ruman Castor]]
+
+<!-- SerializedQuery END -->

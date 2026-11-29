@@ -37,8 +37,9 @@ tags:
 - [ ] [[Promise Gates]]
 - [ ] [[Crux]]
 - [ ] [[Daegel Lathir]]
-- [ ] [[Dastan]]
-- [ ] [[Folan Blackthorn]]
+- [ ] [[Lord Dastan]]
+- [ ] [[Julian Blackthorn]]
+- [ ] [[Ghunn]]
 
 
 ## Pre-Campaign Sessions

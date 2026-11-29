@@ -9,7 +9,7 @@ Created: 2026-11-15
 
 # Leave Coward
 
-I wipe my nose, scratching an itch that had risen while desperately trying to stay still hiding from the Warlord's patrols. Scratching an itch is a pleasant thing, removing a nagging pain leaves you warm and fuzzy inside. [[Dastan]] had a different kind of itch tonight, and he was about to start scratching. 
+I wipe my nose, scratching an itch that had risen while desperately trying to stay still hiding from the Warlord's patrols. Scratching an itch is a pleasant thing, removing a nagging pain leaves you warm and fuzzy inside. [[Lord Dastan]] had a different kind of itch tonight, and he was about to start scratching. 
 
 "They don't even have walls, and those raiders... looked more like farmers to my eye. One was carrying a pitchfork and a net for Lumena's sake." I say casually, trying to cast as much doubt as he would tolerate on Ember-Flag's military strength. I disagreed with an attack, and he knew it, this was clearly not a military base.
 
@@ -45,7 +45,7 @@ He was right. He stormed the city, burned it to the ground, and killed every Sca
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[Dastan]]
+- [[Lord Dastan]]
 - [[Amory Tau|Amory]]
 - [[Sana Black-Sky]]
 - [[Daegel Lathir|Lathir]]

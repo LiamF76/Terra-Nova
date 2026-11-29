@@ -2,7 +2,6 @@
 publish: false
 title: Twig
 aliases:
-  - Leafborn
 tags:
   - Terra-Oblivia
 Created: 2026-11-25
@@ -15,7 +14,6 @@ Created: 2026-11-25
 ---
 
 ## Twig
-**Leafborn**
 *Pronouns*: they/them
 
 ---
