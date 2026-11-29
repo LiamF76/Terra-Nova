@@ -9,7 +9,6 @@ Created: 2026-11-28
 
 # Folan Blackthorn
 
-
 | ![[Folan Blackthorn-1795913778067.webp\|300x472]] | ![[Folan Blackthorn-1795913787983.webp\|300x569]] |
 | ------------------------------------------------- | ------------------------------------------------- |
 
@@ -22,7 +21,7 @@ Created: 2026-11-28
 ---
 
 ## Voice
-How they speak/communicate
+Folan is very friendly. He has lost some hearing in his adventures and doesn't always know how loud he is, but he never screams at anyone. His voice is like dark chocolate and tobacco. 
 
 > [!quote]
 > "Quote"
@@ -38,10 +37,9 @@ Physical forms and appearance
 ---
 
 ## Important Info
-- Domain/role
-- Origin, purpose, or key lore
-- Relationships or cosmological significance
-- 
+- Member of the [[Pilgrim Knights]] in [[The Triarch]]
+- Claims to be descended from an ancient family of Treefolk. This is supported by his faint magics, but still generally regarded as a fairytale.
+- Worked as a mercenary in Walima when he was younger, fought against a Blue Dragon whose teeth were coated in an enchanted metal (Orichalcum). The Dragon kidnapped him and kept him as a prisoner, Folan was there so long he can recognize Orichalcum by its unique smell.
 
 ---
 
