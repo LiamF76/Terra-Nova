@@ -10,6 +10,7 @@ tags:
 
 - [ ] [[CoK Session 2 Prep]]
 - [ ] [[CoK Session 2 Notes]]
+- [x] Pick music for cold open
 - [ ] Pick music for Finch dream
 - [ ] [[Iseul]]
 - [ ] [[Twig]]
