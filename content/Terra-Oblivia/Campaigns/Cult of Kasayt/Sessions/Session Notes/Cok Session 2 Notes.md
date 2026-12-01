@@ -1,11 +1,11 @@
 ---
 publish: false
-title: CoK Session 2 Notes
+title:
 aliases:
 tags:
   - Session-Notes
-  - Terra-Oblivia
-Created: 2026-11-22
+Created: 2026-12-01
+Session Date:
 ---
 
 ## CoK Session 2 Notes
@@ -15,9 +15,9 @@ Created: 2026-11-22
 ## Session Threads
 
 - 
+
 ---
 
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-

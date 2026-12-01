@@ -147,7 +147,4 @@ TBD
 - [[Twig]]
 
 <!-- SerializedQuery END -->
-<<<<<<< HEAD
 
-=======
->>>>>>> origin/Main
