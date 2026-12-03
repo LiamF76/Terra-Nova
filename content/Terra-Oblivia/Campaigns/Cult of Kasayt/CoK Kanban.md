@@ -34,8 +34,7 @@ tags:
 - [ ] [[Ruman Castor]]
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
-- [ ] [[Promise Gates]]
-- [ ] [[Crux]]
+- [ ] [[Promise Gate]]
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
 - [ ] [[Julian Blackthorn]]
@@ -62,6 +61,14 @@ tags:
 - [x] [[Sana Black-Sky]]
 - [x] [[Bellum Grail]]
 - [ ] [[Yekril]]
+
+
+## The Old Kingdom
+
+- [ ] An ancient Kingdom led by King Garael once ruled part of the Valley, he carried a sword blessed by Iseul.
+- [ ] Garael
+- [ ] [[Raldonn]]
+- [ ] Garael Sword (magic flies around his empty throne)
 
 
 ***
@@ -95,6 +102,6 @@ tags:
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false,false]}
 ```
 %%

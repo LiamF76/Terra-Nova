@@ -167,7 +167,7 @@ When playing the Risen Dead, ask yourself what your motive will be, and how that
 > [!quote] Your Bonded Spirit - 
 > *"I grant you my power, my blessing, and my mission. Tie yourself to my purpose, and I will leash my abilities to you. Go forth, with my divinity, and make your will manifest with my magic."*
 
-**Description**: You are bonded to a [[Terra-Oblivia/Magic/Spirits|Spirit]] of Terra-Oblivia. It grants you magic in exchange for your service to it. You may choose the Spirit from those who already exist in the world, or work with the GM to create one. You may have been a worshipper of this Spirit, a pilgrim to their shrine, or a child whose parents asked for their blessing.
+**Description**: You are bonded to a [[Spirit|Spirit]] of Terra-Oblivia. It grants you magic in exchange for your service to it. You may choose the Spirit from those who already exist in the world, or work with the GM to create one. You may have been a worshipper of this Spirit, a pilgrim to their shrine, or a child whose parents asked for their blessing.
 
 **Questions to Answer**: When did the Spirit first reach you? What can its gift do? What does it want from you? Does the Spirit travel alongside you, or does it travel on its own journey?
 

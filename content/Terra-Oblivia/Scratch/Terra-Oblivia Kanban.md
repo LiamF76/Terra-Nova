@@ -51,7 +51,7 @@ tags:
 ## Magic
 
 - [ ] [[Abyssal Storm]]
-- [ ] [[Terra-Oblivia/Magic/Spirits|Spirits]]
+- [ ] [[Spirit|Spirit]]
 - [ ] [[Storm-Seer]]
 
 

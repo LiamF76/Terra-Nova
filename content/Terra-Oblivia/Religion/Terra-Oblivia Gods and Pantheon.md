@@ -39,7 +39,7 @@ tags:
 
 ## Birth of the Dragon Gods
 
-The Gods of Terra-Oblivia were born from conflict, when great and powerful [[Terra-Oblivia Dragons|Dragons]] rose, devoured the souls of the Old, and drank the Abyssal magics that poisoned Terra-Oblivia. A Great Lioness [[Terra-Oblivia/Magic/Spirits|Spirit]] schemed alongside the Dragons. She lured the Old Gods down to the world, and tricked them into being devoured. This brave and heroic action restored the balance that had been eroded over ages of war and strife between the Abyss and Heavens. In this act, known as The Dawn, the world was saved from entropy, and its inevitable slow and violent end. 
+The Gods of Terra-Oblivia were born from conflict, when great and powerful [[Terra-Oblivia Dragons|Dragons]] rose, devoured the souls of the Old, and drank the Abyssal magics that poisoned Terra-Oblivia. A Great Lioness [[Spirit|Spirit]] schemed alongside the Dragons. She lured the Old Gods down to the world, and tricked them into being devoured. This brave and heroic action restored the balance that had been eroded over ages of war and strife between the Abyss and Heavens. In this act, known as The Dawn, the world was saved from entropy, and its inevitable slow and violent end. 
 
 In this change the Gods took the form of Dragons, many strange and mutated by the nature of their birth. Being a fusion of Dragons, Abyssal corruption, and the Old Gods, they are often frightening, and possess natures that are not entirely benevolent. They are vastly powerful, can influence the world and mortal lives, and must be respected.
 
@@ -115,7 +115,7 @@ Worship of the Old Gods, who have no names, is heretical in all places and all r
 - [[Aevarus]]
 - [[Kamara Desos]]
 - [[Terra-Oblivia Dragons|Dragons]]
-- [[Terra-Oblivia/Magic/Spirits.md|Spirit]]
+- [[Spirit|Spirit]]
 - [[The Heavens]]
 - [[Terra-Oblivia/Religion/Divine Champions.md|Divine Champions]]
 - [[The Law of Oblivion]]

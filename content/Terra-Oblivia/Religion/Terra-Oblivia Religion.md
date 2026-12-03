@@ -13,7 +13,7 @@ Created: 2026-09-21
 
 # Terra-Oblivia Religion
 
-In Terra-Oblivia, the Gods are an absent force for order, than remains powerful due to their immense involvement with mortal affairs through mediums such as [[Terra-Oblivia/Magic/Spirits|Spirits]] and [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]. In Terra-Oblivia, religion is not a speculation or faith, it is a transaction between proven divine forces and mortals. It is offering faith and gifts to the Gods in exchange for their blessing and protection, Mortals need the Gods, and the Gods need mortals.
+In Terra-Oblivia, the Gods are an absent force for order, than remains powerful due to their immense involvement with mortal affairs through mediums such as [[Spirit|Spirit]] and [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]. In Terra-Oblivia, religion is not a speculation or faith, it is a transaction between proven divine forces and mortals. It is offering faith and gifts to the Gods in exchange for their blessing and protection, Mortals need the Gods, and the Gods need mortals.
 
 Why worship the Gods? Because mortals need them. In a world of dark magics, arcane disasters, and endless monsters, mortals cannot survive against these forces alone. The Gods and Spirits are protectors, and mortals pay for that protection in faith. 
 
@@ -93,7 +93,7 @@ Worship of the Old Gods is heretical and forbidden by all Gods and Spirits. To c
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[Terra-Oblivia/Magic/Spirits.md|Spirits]]
+- [[Spirit|Spirit]]
 - [[Terra-Oblivia/Religion/Divine Champions.md|Divine Champions]]
 - [[Lumena]]
 - [[Terra-Oblivia/Characters/Gods/Balthazaar.md|Balthazaar]]

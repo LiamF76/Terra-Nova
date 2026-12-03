@@ -12,7 +12,7 @@ Created: 2026-10-12
 > [!Note] The Law
 > The Law of Oblivion, born from the chaos of the past and the folly of Dead Gods to prevent such a violent end that was once thought unavoidable.
 
-The essence of the Law of Oblivion is that the [[Terra-Oblivia Gods and Pantheon|Gods]] must not meddle in the mortal world directly. They must allow mortals their ways, and let the [[Terra-Oblivia/Magic/Spirits|Spirits]] guide them. All Gods must follow the Law, and those that fail will be punished by garnishing their [[Tithe]].
+The essence of the Law of Oblivion is that the [[Terra-Oblivia Gods and Pantheon|Gods]] must not meddle in the mortal world directly. They must allow mortals their ways, and let the [[Spirit|Spirit]] guide them. All Gods must follow the Law, and those that fail will be punished by garnishing their [[Tithe]].
 
 - Gods must not set foot on Terra-Oblivia in their true form.
 - Gods must not exert their power on Terra-Oblivia directly.
@@ -31,7 +31,7 @@ When the [[Terra-Oblivia Dragons|Dragons]] rose up and devoured the Old Gods, th
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[Terra-Oblivia Gods and Pantheon|Gods]]
-- [[Terra-Oblivia/Magic/Spirits.md|Spirits]]
+- [[Spirit|Spirit]]
 - [[Tithe]]
 - [[Terra-Oblivia Dragons|Dragons]]
 
