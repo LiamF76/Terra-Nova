@@ -14,7 +14,7 @@ Created: 2026-12-03
 
 ## Raldonn
 **titles, epithets**
-*Pronouns*: 
+*Pronouns*: they/them
 
 ---
 
