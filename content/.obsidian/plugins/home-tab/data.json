@@ -24,24 +24,12 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
+      "filepath": "Dashboard.md",
+      "timestamp": 1796393585882
+    },
+    {
       "filepath": "Terra-Oblivia/Characters/Constructs/Raldonn.md",
-      "timestamp": 1796320998948
-    },
-    {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1796320976440
-    },
-    {
-      "filepath": "Terra-Oblivia/Magic/Promise Gate.md",
-      "timestamp": 1796311531960
-    },
-    {
-      "filepath": "Terra-Oblivia/Magic/Spirit.md",
-      "timestamp": 1796311525255
-    },
-    {
-      "filepath": "Terra-Oblivia/Magic/Tithe.md",
-      "timestamp": 1796311520368
+      "timestamp": 1796393585787
     }
   ],
   "bookmarkedFileStore": [],
