@@ -6,6 +6,14 @@ tags:
 
 ---
 
+## Dragon's Rising
+
+- [ ] the reshaping lorebook
+- [ ] [[Death, Rebirth, and the Hours before Eternity]]
+- [ ] [[Reshaping]]
+- [ ] [[Rebirth, Death, and the Hours after Eternity]]
+
+
 ## Tales from the Valley
 
 - [ ] triarch general lorebook
@@ -31,7 +39,6 @@ tags:
 - [ ] [[O' Mother Mine]]
 - [ ] [[Scarlett Admonition]]
 - [ ] [[The Garden]]
-- [ ] [[Reshaping]]
 
 
 ## The Acolyte: Blessed to Burn
@@ -51,6 +58,6 @@ tags:
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false]}
 ```
 %%
