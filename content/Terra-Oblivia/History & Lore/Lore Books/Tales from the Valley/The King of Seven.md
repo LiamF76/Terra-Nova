@@ -11,7 +11,7 @@ Created: 2026-12-04
 
 In the times after the Old Gods, before the New Gods had established themselves there was a great King. Old King Garael ruled through what would become the Triarch, when it was still violent and divided. 
 
-King Garael was wise and kind, and wanted safety for his people. He took a pilgrimage to the blessed lake, where the [[Terra-Oblivia Spirits|Spirits]] [[Iseul]] resides.
+King Garael was wise and kind, and wanted safety for his people. He took a pilgrimage to the blessed lake, where the [[Terra-Oblivia Spirits|Spirit]] of blessed swords, [[Iseul]] resides.
 
 ---
 
