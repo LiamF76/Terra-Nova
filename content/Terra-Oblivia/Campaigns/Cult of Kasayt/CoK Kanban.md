@@ -12,8 +12,8 @@ tags:
 - [ ] [[CoK Session 2 Notes]]
 - [x] Pick music for cold open
 - [ ] Pick music for Finch dream
-- [ ] [[Iseul]]
-- [ ] [[Twig]]
+- [x] [[Iseul]]
+- [x] [[Twig]]
 
 
 ## Campaign Overview
@@ -70,6 +70,7 @@ tags:
 - [ ] [[Raldonn]]
 	- old kings golem, honorable wants to fight a true warrior of the present day
 - [ ] Garael Sword (magic flies around his empty throne)
+- [ ] [[The King of Seven]]
 
 
 ***
