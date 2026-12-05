@@ -47,11 +47,11 @@ Aren Kaen, as you tend the fire, slowly poking the logs, you grip your chest, fe
 
 #### **Finch Dream**
 
-Music: 
+Music: Eredin, King of the Hunt
 
-Finch, you are a man of comforts, and as such you take no watch this night, but while you sleep, you dream. For the first time in your life that you can remember, you dream vividly.
+Finch, you are a man of comforts, and as such you take no watch this night, and are first to sleep, but while you sleep, you dream. For the first time in your life that you can remember, you dream vividly.
 
-The wind screams around you as orange rocks and dunes of sand are pelted with the force of a sandstorm. Your arms rush to cover your face, and the world is dark and chaotic as the storm is thick around you. A figure lies ahead, just barely in your sight, unable to make out their form, they seem to be moving towards you, yet slowly getting further and further away.
+The wind screams around you as orange rocks and dunes of sand are pelted with the force of a sandstorm. Your arms rush to cover your face, and the world is dark and chaotic as the storm is thick around you. A figure lies ahead, just barely out of your sight, unable to make out their form, they seem to be moving towards you, yet slowly getting further and further away.
 
 Something about them draws you to them, and you call out, what do you scream above the winds as your soul reaches for this person?
 
