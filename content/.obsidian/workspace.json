@@ -64,6 +64,20 @@
               "icon": "lucide-file",
               "title": "CoK Session 2 Prep"
             }
+          },
+          {
+            "id": "20c11ef369890520",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Cok Session 2 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cok Session 2 Notes"
+            }
           }
         ],
         "currentTab": 2
@@ -199,12 +213,13 @@
   },
   "active": "1ba3d7f8e3e638d0",
   "lastOpenFiles": [
-    "Terra-Oblivia/Religion/Terra-Oblivia Gods and Pantheon.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Cok Session 2 Notes.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 2 Prep.md",
+    "Terra-Oblivia/Religion/Terra-Oblivia Gods and Pantheon.md",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
     "GM Tools",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Dashboard.md",
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations/Basilisk Stone.md",
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
