@@ -5,6 +5,7 @@ aliases:
 Session Date:
 tags:
   - Session-Prep
+  - Terra-Oblivia
 Created: 2026-11-24
 ---
 
@@ -146,7 +147,4 @@ TBD
 - [[Twig]]
 
 <!-- SerializedQuery END -->
-<<<<<<< HEAD
 
-=======
->>>>>>> origin/Main

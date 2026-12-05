@@ -12,8 +12,8 @@ tags:
 - [ ] [[CoK Session 2 Notes]]
 - [x] Pick music for cold open
 - [ ] Pick music for Finch dream
-- [ ] [[Iseul]]
-- [ ] [[Twig]]
+- [x] [[Iseul]]
+- [x] [[Twig]]
 
 
 ## Campaign Overview
@@ -34,10 +34,11 @@ tags:
 - [ ] [[Ruman Castor]]
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
-- [ ] [[Promise Gates]]
-- [ ] [[Crux]]
+- [ ] [[Promise Gate]]
 - [ ] [[Daegel Lathir]]
-- [ ] [[Dastan]]
+- [ ] [[Lord Dastan]]
+- [ ] [[Julian Blackthorn]]
+- [ ] [[Ghunn]]
 
 
 ## Pre-Campaign Sessions
@@ -60,6 +61,16 @@ tags:
 - [x] [[Sana Black-Sky]]
 - [x] [[Bellum Grail]]
 - [ ] [[Yekril]]
+
+
+## The Old Kingdom
+
+- [ ] An ancient Kingdom led by King Garael once ruled part of the Valley, he carried a sword blessed by Iseul.
+- [ ] Garael
+- [ ] [[Raldonn]]
+	- old kings golem, honorable wants to fight a true warrior of the present day
+- [ ] Garael Sword (magic flies around his empty throne)
+- [ ] [[The King of Seven]]
 
 
 ***
@@ -93,6 +104,6 @@ tags:
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false,false]}
 ```
 %%

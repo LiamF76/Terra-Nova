@@ -3,14 +3,18 @@ publish: false
 title:
 aliases:
 tags:
-Created: 2026-11-25
+  - Session-Notes
+Created: 2026-12-01
+Session Date:
 ---
 
-# Promise Gates
+## CoK Session 2 Notes
 
-![[Promise Gates-1795646273073.webp|400]]
+- 
 
-Magic travel system built by an ancient Magus.
+## Session Threads
+
+- 
 
 ---
 

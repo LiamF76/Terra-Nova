@@ -41,7 +41,7 @@ tags:
 	- how religion works, devotion, afterlife, favor, etc
 - [x] [[Tithe]]
 - [x] [[The Law of Oblivion]]
-- [ ] [[Terra-Oblivia Great Spirits]]
+- [ ] [[Terra-Oblivia Spirits]]
 	- reference table of great spirits, domains, etc
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Terra-Oblivia Dragons]]
@@ -51,7 +51,7 @@ tags:
 ## Magic
 
 - [ ] [[Abyssal Storm]]
-- [ ] [[Terra-Oblivia/Magic/Spirits|Spirits]]
+- [ ] [[Spirit|Spirit]]
 - [ ] [[Storm-Seer]]
 
 

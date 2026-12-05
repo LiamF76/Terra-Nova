@@ -1,8 +1,10 @@
 ---
 publish: false
-title:
+title: Lord Dastan
 aliases:
+  - The Butcher
 tags:
+  - Terra-Oblivia
 Created: 2026-11-25
 ---
 

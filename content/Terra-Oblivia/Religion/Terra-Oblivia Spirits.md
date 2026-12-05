@@ -9,7 +9,7 @@ tags:
 Created: 2026-09-21
 ---
 
-# Terra-Oblivia Great Spirits
+# Terra-Oblivia Spirits
 
 Great Spirits are divine beings tied to a [[Terra-Oblivia Gods and Pantheon|Gods]] domain. Each one governs one narrow aspect of it, and mortals often pray to a Spirit more directly than to the God. Below the Great Spirits are Minor Spirits, who govern smaller or local things. These Spirits act as conduits for [[Terra-Oblivia Religion|Religious]] worship of the Gods through the [[Tithe]] system. 
 
