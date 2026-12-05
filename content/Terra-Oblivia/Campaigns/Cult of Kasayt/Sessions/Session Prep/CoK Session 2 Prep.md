@@ -108,9 +108,13 @@ DM NOTE: The party is led to a mystical glade by the Old Fisherman (Dale), to me
 - [[Ruman Castor]]: Iseul has met Ruman many times (her cheeks blush slightly yellow at his mention) and can get a message to him through her magic. She knows he will be spending the winter at Basilisk Stone with the Pilgrim Knights.
 	- Ruman will be able to tell them more about a 'Stone King'
 	- Ruman will be able to identify Rowan's Amulet and its purpose.
-- **Aren**: Iseul looks at Aren for a moment and her face begins to curl into a look of pure terror. She sinks a bit into the water before speaking. "I can see something in your eyes, what is your name?"
+- **Aren**: Iseul looks at Aren for a moment and her face begins to curl into a look of pure terror. She sinks a bit into the water before speaking. "I can see something in your eyes, what is your name?" Asks him about his anger, and his heart.
+	- "You are not destined to die in *a* war Aren Kaen, you are destined to die in *the* war. The last war. You shall fight under sunrise and sunset, and no sun at all. I would be honored to bless you, but no blade in my pool is worthy nor mighty enough for the battle you will face."
+	- Iseul meets Aren, and reads his future through her power, seeing his destiny to fight against the Acolyte, a champion of Kasayt, a minion of destruction. Iseul sees the soul of Vulcan in Aren, and promises to bless a blade and give it to him, if he is willing to die to save the Triarch and its people. She says he must find the Forge-Seeker, a Spirit-Bonded blacksmith who can create a weapon from his very soul, one that will be strong enough to defeat the Acolyte. He must find the Forge-Seeker, earn a blade from them, and place it underwater to summon Iseul and bless the blade
 - **Bael**: Iseul can feel Bael's axe radiating with darkness. She says the weapon is cursed, and if Bael invokes its power then its creator may be able to track them. It is infused with the Shadowed-Flame of Kasayt, and could make Bael legendary and powerful, but it will bring him to ruin.
 - **Finch**: Iseul can sense Finch's sadness, and she floats to the edge of the lake, embracing him gently, rubbing his hair and saying he is a sweet boy. She can feel his amulet is magic, and that Rowan left it with the intent for Finch to find and protect it. Iseul never met Rowan, but she is sure Rowan would believe in and be proud of Finch. "No matter how much faith you have child, nobody can do it alone. You will need these friends here at your side." She leans in and cups her hand to your ear. "They are more trustworthy than you think."
+	- Iseul can sense Emrys's soul, and after touching him, calls him her 'son', meaning she views him as a [[Terra-Oblivia Great Spirits|Spirit]] himself.
+- **Her Directions**: She sends the party south, to find the Forge-Seeker, they can find her and another ally in the town of Orphan's Grove. The other ally is [[Julian Blackthorn]], a Pilgrim Knight who will guide them to [[Basilisk Stone]].
 
 ---
 
@@ -145,6 +149,11 @@ TBD
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[Twig]]
+- [[Iseul]]
+- [[Ruman Castor]]
+- [[Terra-Oblivia Great Spirits|Spirit]]
+- [[Julian Blackthorn]]
+- [[Basilisk Stone]]
 
 <!-- SerializedQuery END -->
 
