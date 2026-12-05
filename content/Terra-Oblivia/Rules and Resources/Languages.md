@@ -1,0 +1,23 @@
+---
+publish: false
+title: Languages
+aliases:
+tags:
+  - Terra-Oblivia
+Created: 2026-12-05
+---
+
+# Languages
+
+| Name        | Origin                                                          | Commonly Spoken By                              |
+| ----------- | --------------------------------------------------------------- | ----------------------------------------------- |
+| Draconic    | Invented by Dragons before the New Gods, the first language     | Gods, Dragons, Dragonborn, Priests              |
+| Deep-Speech | The language of the dead and Abyss                              | Demons, Undead, Cultists                        |
+| Celestial   | Spoken by the Old Gods and those that followed them in the past | Heretics, Old God Worshippers, Old Gods, Exiles |
+|             |                                                                 |                                                 |
+
+---
+
+## Links
+
+<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->

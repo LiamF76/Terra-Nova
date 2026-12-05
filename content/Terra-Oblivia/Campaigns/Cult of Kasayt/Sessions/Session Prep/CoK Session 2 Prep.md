@@ -23,6 +23,10 @@ Created: 2026-11-24
 	- Iseul meets Aren, and reads his future through her power, seeing his destiny to fight against the Acolyte, a champion of Kasayt, a minion of destruction. Iseul sees the soul of Vulcan in Aren, and promises to bless a blade and give it to him, if he is willing to die to save the Triarch and its people. She says he must find the Forge-Seeker, a Spirit-Bonded blacksmith who can create a weapon from his very soul, one that will be strong enough to defeat the Acolyte. He must find the Forge-Seeker, earn a blade from them, and place it underwater to summon Iseul and bless the blade
 	- "You are not destined to die in *a* war Aren Kaen, you are destined to die in *the* war. The last war. You shall fight under sunrise and sunset, and no sun at all. I would be honored to bless you, but no blade in my pool is worthy nor mighty enough for the battle you will face."
 
+## Small Rules Update
+
+I have a new languages page I am working on for the website with all the languages in the world and their uses. You will need to update your character sheet based on this document, there are some large changes. For instance religious people would be learning Draconic not Empyrean and such. Please keep an eye out for that when I post it.
+
 ---
 
 ## Cold Open
