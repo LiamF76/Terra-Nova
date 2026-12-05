@@ -22,19 +22,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "db28a558fb45cf7e",
-            "type": "leaf",
-            "state": {
-              "type": "dataview-serializer-whats-new",
-              "state": {},
-              "icon": "sparkles",
-              "title": "What's new: Dataview Serializer 3.9.0"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -165,6 +154,6 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "db28a558fb45cf7e",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": []
 }
