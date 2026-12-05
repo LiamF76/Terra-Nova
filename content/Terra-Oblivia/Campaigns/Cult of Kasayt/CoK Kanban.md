@@ -29,6 +29,7 @@ tags:
 ## future prep
 
 - [ ] [[Woodland Rest]]
+- [ ] [[Julian Blackthorn]]
 - [ ] [[Chim]]
 - [ ] [[Amory Tau]]
 - [ ] [[Ruman Castor]]
@@ -37,7 +38,6 @@ tags:
 - [ ] [[Promise Gate]]
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
-- [ ] [[Julian Blackthorn]]
 - [ ] [[Ghunn]]
 
 

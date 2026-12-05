@@ -22,7 +22,20 @@
   "showShortcuts": true,
   "markdownOnly": false,
   "unresolvedLinks": false,
-  "recentFilesStore": [],
+  "recentFilesStore": [
+    {
+      "filepath": "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
+      "timestamp": 1796435280355
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+      "timestamp": 1796435185961
+    },
+    {
+      "filepath": "Terra-Oblivia/Characters/Mortals/Ghunn.md",
+      "timestamp": 1796435183790
+    }
+  ],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,
