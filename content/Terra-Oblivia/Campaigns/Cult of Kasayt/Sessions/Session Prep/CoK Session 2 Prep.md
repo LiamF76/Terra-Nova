@@ -114,6 +114,7 @@ DM NOTE: The party is led to a mystical glade by the Old Fisherman (Dale), to me
 - **Bael**: Iseul can feel Bael's axe radiating with darkness. She says the weapon is cursed, and if Bael invokes its power then its creator may be able to track them. It is infused with the Shadowed-Flame of Kasayt, and could make Bael legendary and powerful, but it will bring him to ruin.
 - **Finch**: Iseul can sense Finch's sadness, and she floats to the edge of the lake, embracing him gently, rubbing his hair and saying he is a sweet boy. She can feel his amulet is magic, and that Rowan left it with the intent for Finch to find and protect it. Iseul never met Rowan, but she is sure Rowan would believe in and be proud of Finch. "No matter how much faith you have child, nobody can do it alone. You will need these friends here at your side." She leans in and cups her hand to your ear. "They are more trustworthy than you think."
 	- Iseul can sense Emrys's soul, and after touching him, calls him her 'son', meaning she views him as a [[Terra-Oblivia Great Spirits|Spirit]] himself.
+- **The Green Knights**: Iseul says the Green Knights were wiped out because they opposed the New Gods, and said that the only way to heal the world was to revive an ancient Spirit of nature to destroy them.
 - **Her Directions**: She sends the party south, to find the Forge-Seeker, they can find her and another ally in the town of Orphan's Grove. The other ally is [[Julian Blackthorn]], a Pilgrim Knight who will guide them to [[Basilisk Stone]].
 
 ---
