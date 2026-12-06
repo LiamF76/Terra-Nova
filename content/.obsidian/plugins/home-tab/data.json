@@ -24,12 +24,16 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-      "timestamp": 1796594565770
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+      "timestamp": 1796598145148
     },
     {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1796594553925
+      "filepath": "Dashboard.md",
+      "timestamp": 1796598144603
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+      "timestamp": 1796594565770
     },
     {
       "filepath": "Terra-Oblivia/Magic/Celestial Gold.md",
@@ -38,10 +42,6 @@
     {
       "filepath": "Terra-Oblivia/Religion/Terra-Oblivia Spirits.md",
       "timestamp": 1796594524445
-    },
-    {
-      "filepath": "Terra-Nova/Bestiary/Celestials/Spirits.md",
-      "timestamp": 1796594450874
     }
   ],
   "bookmarkedFileStore": [],

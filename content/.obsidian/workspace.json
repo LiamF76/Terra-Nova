@@ -66,7 +66,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -197,8 +197,9 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "ee7b49d6649d2772",
+  "active": "7381fa00db1840c2",
   "lastOpenFiles": [
+    "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Magic/Celestial Gold.md",
@@ -209,7 +210,6 @@
     "z Images/The Feathered Crown Company-1796594356294.webp",
     "z Images/The Feathered Crown Company-1796594350285.webp",
     "z Images/The Feathered Crown Company-1796594344016.webp",
-    "Dashboard.md",
     "Terra-Oblivia/Characters/Gods/Aevarus.md",
     "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
     "Terra-Oblivia/Groups/Companies",

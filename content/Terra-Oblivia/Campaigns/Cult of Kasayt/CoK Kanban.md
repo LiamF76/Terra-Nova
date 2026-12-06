@@ -12,6 +12,7 @@ tags:
 - [ ] Party find Ruman Castor for information on Stone King
 - [ ] Aren searching for the Forge-Seeker in Orphan's Grove
 - [ ] Bael slay monster beneath Basilisk Stone to cleanse cursed Axe
+	(Netherserpent)
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
 - [ ] Kori find Green Knight artifacts
