@@ -21,6 +21,7 @@ tags:
 
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
+- [ ] [[The Feathered Crown Company]]
 
 
 ## Campaign Overview
