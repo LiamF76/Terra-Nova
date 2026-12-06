@@ -8,7 +8,7 @@ tags:
 
 - [x] [[Terra-Oblivia History]]
 	- event involving fire magic, reason it is outlawed and feared?
-- [x] [[Terra-Oblivia Mortals Lineages]]
+- [x] [[Mortal Ancestries]]
 - [ ] [[Terra-Oblivia Magic]]
 
 
@@ -44,7 +44,7 @@ tags:
 - [ ] [[Terra-Oblivia Spirits]]
 	- reference table of great spirits, domains, etc
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
-- [ ] [[Terra-Oblivia Dragons]]
+- [ ] [[Terra-Oblivia/Species/Dragons]]
 - [ ] [[Dragonborn]]
 
 

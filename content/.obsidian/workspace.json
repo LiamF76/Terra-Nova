@@ -64,9 +64,23 @@
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
+          },
+          {
+            "id": "b9c55588c061badd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Species/Netherserpents.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Netherserpents"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -197,11 +211,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "7381fa00db1840c2",
+  "active": "b9c55588c061badd",
   "lastOpenFiles": [
-    "Dashboard.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "z Images/Netherserpents-1796599497064.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Species/Netherserpents.md",
+    "Terra-Oblivia/Species/Mortal Ancestries.md",
+    "Terra-Oblivia/Species/Dragons.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Dashboard.md",
     "Terra-Oblivia/Magic/Celestial Gold.md",
     "Terra-Oblivia/Religion/Terra-Oblivia Spirits.md",
     "Terra-Nova/Bestiary/Celestials/Spirits.md",
@@ -229,10 +247,7 @@
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
     "GM Tools",
-    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations/Basilisk Stone.md",
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
-    "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
-    "Terra-Oblivia/Characters/Mortals/Ghunn.md",
     "z Images/TBD-1796310786288.webp",
     "z Images/TBD-1796310778967.webp",
     "z Images/Ghunn-1795914831284.webp",
@@ -240,7 +255,6 @@
     "z Images/Folan Blackthorn-1795913778067.webp",
     "z Images/Folan Blackthorn-1795913765613.webp",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
-    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping",
     "Terra-Oblivia/Characters/Constructs"
   ]

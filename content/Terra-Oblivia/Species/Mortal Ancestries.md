@@ -1,6 +1,6 @@
 ---
 publish: true
-title: Terra-Oblivia Mortals Lineages
+title: Mortal Ancestries
 aliases:
   - Mortal
   - Races
@@ -12,7 +12,7 @@ Created: 2026-08-29
 
 # Mortal Ancestries
 
-This is a list of the mortal ancestires in Terra-Oblivia. This is a WIP, a rough list is available at the bottom of this note with any that have not been added yet.
+This is a list of the mortal ancestries in Terra-Oblivia. This is a WIP, a rough list is available at the bottom of this note with any that have not been added yet.
 
 - **Constructs**: Built rather than born, Constructs are artificial people given life through artifice and Rune Magic. The oldest were made in an age when the world’s magic ran clean, and no one alive fully understands how they were given true minds. Modern artificers can repair and maintain them, but creating a new thinking Construct is nearly impossible, so their numbers only shrink. Each Construct runs on a mana core, and as the world’s magic grows more poisoned, those cores dim. A Construct feels this as a slow fading of memory and thought, until one day it simply stops. Many cities still debate whether Constructs are people or property, and in some lands they are bought and sold like tools. Dwarves tend to treat them with quiet respect, seeing their own rune-craft reflected in them. They are uncommon, and a Construct walking freely in a city will draw curious, and sometimes greedy, eyes.
 - **Dragonborn**: Revered and respected (or reviled by Elves), Dragonborn are the literal children of Dragons. Bred specifically to rule and enact the will of Dragons, these people are powerful, strong with might and magic, they command respect and fear in mage craft, warfare, and government. Which dragon fathered or mothered them, and why, is often a matter of political or religious importance in itself. They inherit some trait or motif of their dragon parent (a color, an element, a temperament) but not full draconic power. All people recognize Dragonborn, either respectfully or otherwise, their power and status is undeniable, and their presence in a city is always of note.

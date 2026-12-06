@@ -22,7 +22,7 @@ The essence of the Law of Oblivion is that the [[Terra-Oblivia Gods and Pantheon
 
 ## History of the Law
 
-When the [[Terra-Oblivia Dragons|Dragons]] rose up and devoured the Old Gods, they brought with them the might to rule, and the Law. The Old Gods meddled and walked upon Terra-Oblivia, and it brought ruin everywhere they stepped. Now the Gods are distant, and the world lives on because of that.
+When the [[Terra-Oblivia/Species/Dragons|Dragons]] rose up and devoured the Old Gods, they brought with them the might to rule, and the Law. The Old Gods meddled and walked upon Terra-Oblivia, and it brought ruin everywhere they stepped. Now the Gods are distant, and the world lives on because of that.
 
 ---
 
@@ -33,6 +33,6 @@ When the [[Terra-Oblivia Dragons|Dragons]] rose up and devoured the Old Gods, th
 - [[Terra-Oblivia Gods and Pantheon|Gods]]
 - [[Spirit|Spirit]]
 - [[Tithe]]
-- [[Terra-Oblivia Dragons|Dragons]]
+- [[Terra-Oblivia/Species/Dragons|Dragons]]
 
 <!-- SerializedQuery END -->
