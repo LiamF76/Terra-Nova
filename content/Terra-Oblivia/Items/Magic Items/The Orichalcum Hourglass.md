@@ -32,10 +32,9 @@ Created: 2026-10-17
 
 ### Properties
 
-### Charges *(if applicable)*
-
-- **Max Charges:**
-- **Recharge:** e.g. "regains 1d4 charges daily at dawn"
+- **Unlocking:** The Hourglass must be unlocked to be used, transforming it from Locket Form to Hourglass Form. 
+	- *Inscription:* There is an inscription around the necklace written in Orichalcan, a forgotten language. It must be read to complete the first step. "*Umbra transit, lux manet.*"
+	- 
 
 ### Attunement Requirements *(if any)*
 
