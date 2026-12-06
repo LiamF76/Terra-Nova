@@ -9,8 +9,10 @@ tags:
 
 # Session Prep Template
 
-### Brainstorm:
+**Reminders:** 
 - Set the scene, don't say YOU see a dragon skeleton, say A dragon skeleton dominates the clearing
+
+**Brainstorm:**
 - 
 
 ## Cold Open

@@ -19,12 +19,8 @@ tags:
 
 ## Next Session
 
-- [ ] [[CoK Session 2 Prep]]
-- [ ] [[CoK Session 2 Notes]]
-- [x] Pick music for cold open
-- [x] Pick music for Finch dream
-- [x] [[Iseul]]
-- [x] [[Twig]]
+- [ ] [[CoK Session 3 Prep]]
+- [ ] [[CoK Session 3 Notes]]
 
 
 ## Campaign Overview
@@ -104,6 +100,12 @@ tags:
 	- traitor, working for Hartwyn
 	- told Sana about the artifact being sent to Citadel
 - [x] [[Ayla Syros]]
+- [x] [[CoK Session 2 Prep]]
+- [x] [[CoK Session 2 Notes]]
+- [x] Pick music for cold open
+- [x] Pick music for Finch dream
+- [x] [[Iseul]]
+- [x] [[Twig]]
 
 %% kanban:settings
 ```
