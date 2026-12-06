@@ -96,7 +96,7 @@ Near the fireplace an even older fisherman whittles away at a small piece of woo
 
 - **Marta Hobb, the innkeeper:** practical and superstitious. She leaves milk out for "the lake lady" and gets nervous when Twig shows up. Has a great deal of respect for the Spirits, says great heroes have come to her inn before.
 - **An old fisherman:** the one who "knows how to find her mother." He saw Iseul once as a boy, and she saved him from drowning. Rules: she comes out only under the moon, stays under the water until midnight, and you never throw anything into her lake. (Will lead them to Iseul's lake if they agree to respect her)
-- **Rumor:** Travelers from the Triarch talk about black smoke and missing men. It's a quiet callback to the cold open.
+- **Rumor:** Travelers from the Triarch talk about black smoke and missing men.
 
 ---
 
