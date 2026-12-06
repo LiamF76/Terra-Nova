@@ -7,6 +7,23 @@ tags:
 Created: 2026-12-06
 ---
 
+# The Feathered Crown Company
+
+The Feathered Crown Company is a travelling circus founded in Zarus and made up entirely of Beastfolk.
+
+---
+
+### Members:
+
+- Master of Ceremonies: 
+- ![[The Feathered Crown Company-1796594344016.webp|300x444]]
+- The Strongman: 
+- ![[The Feathered Crown Company-1796594362876.webp|300x393]]
+- The Beastmaster: 
+- ![[The Feathered Crown Company-1796594350285.webp|300x359]]
+- The Kinfe Juggler: 
+- ![[The Feathered Crown Company-1796594356294.webp|300x424]]
+
 ---
 
 ## Links

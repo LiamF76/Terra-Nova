@@ -22,8 +22,51 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "7381fa00db1840c2",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "CoK Kanban"
+            }
+          },
+          {
+            "id": "ee7b49d6649d2772",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "CoK Session 3 Prep"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -154,11 +197,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "ee7b49d6649d2772",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
+    "z Images/The Feathered Crown Company-1796594362876.webp",
+    "z Images/The Feathered Crown Company-1796594356294.webp",
+    "z Images/The Feathered Crown Company-1796594350285.webp",
+    "z Images/The Feathered Crown Company-1796594344016.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Dashboard.md",
     "Terra-Oblivia/Characters/Gods/Aevarus.md",
     "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
     "Terra-Oblivia/Groups/Companies",
@@ -168,7 +216,6 @@
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Cok Session 2 Notes.md",
     "Templates/Session Prep Template.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 2 Prep.md",
-    "Dashboard.md",
     "Terra-Oblivia/Campaigns/Encounter Brainstorms/Dungeon and Quest Ideas.md",
     "Terra-Oblivia/Characters/Spirits/Twig.md",
     "Terra-Oblivia/Characters/Spirits/Iseul.md",
@@ -194,7 +241,6 @@
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Rebirth, Death, and the Hours after Eternity.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Death, Rebirth, and the Hours before Eternity.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping",
-    "Terra-Oblivia/Characters/Mortals/Lord Dastan.md",
     "Terra-Oblivia/Characters/Constructs"
   ]
 }

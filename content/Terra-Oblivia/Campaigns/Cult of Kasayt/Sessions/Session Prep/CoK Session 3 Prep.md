@@ -16,7 +16,7 @@ Session Date:
 - Set the scene, don't say YOU see a dragon skeleton, say A dragon skeleton dominates the clearing
 
 **Brainstorm:**
-- Party encounters a circus from Zarus, the Feathered Crown Company, on the road, pictures on pinterest
+- Party encounters a circus from Zarus, the Feathered Crown Company, on the road, pictures on Pinterest
 - fight against a troll at a bridge, classic fantasy, beneath bridge is a cave with monster pets the troll had and a little treasure trove, contains a map to an old green knights watchtower
 - 
 
