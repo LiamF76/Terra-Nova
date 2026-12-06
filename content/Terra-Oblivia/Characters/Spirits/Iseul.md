@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: Iseul
 aliases:
   - The Lady of the Lake
