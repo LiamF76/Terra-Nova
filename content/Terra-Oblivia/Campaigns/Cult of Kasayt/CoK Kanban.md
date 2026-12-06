@@ -12,7 +12,7 @@ tags:
 - [ ] Party find Ruman Castor for information on Stone King
 - [ ] Aren searching for the Forge-Seeker in Orphan's Grove
 - [ ] Bael slay monster beneath Basilisk Stone to cleanse cursed Axe
-	(Netherserpent)
+	([[The Grim]])
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
 - [ ] Kori find Green Knight artifacts
@@ -22,7 +22,11 @@ tags:
 
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
-- [ ] [[The Feathered Crown Company]]
+- [x] [[The Feathered Crown Company]]
+- [ ] [[Flukosh]]
+- [ ] [[Agu]]
+- [ ] [[Parosh White-Pelt]]
+- [ ] [[Marosh the Spotted]]
 
 
 ## Campaign Overview
