@@ -34,7 +34,6 @@ For the first time in four hundred years, the Last Green Knight opens his eyes, 
 ---
 
 ## The Traveling Circus
-
 #### **Social Encounter**
 
 DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road, they aren't currently performing but will be in Citadel for the Festival of Pax this winter. They meet along the road and have the chance to sit and converse with the party for a while, offering drinks and lunch.
@@ -50,7 +49,6 @@ TBD
 ---
 
 ## Old Crow Bridge
-
 #### **Combat Encounter**
 
 DM NOTE: fight against a troll at a bridge, classic fantasy, beneath bridge is a cave with monster pets the troll had and a little treasure trove, contains a map to an old green knights watchtower (forest troll weak stat block)
@@ -59,14 +57,24 @@ DM NOTE: fight against a troll at a bridge, classic fantasy, beneath bridge is a
 
 TBD
 
-**Enemies**: 
+**Enemies**: 1x [Ogre Warrior](https://2e.aonprd.com/Monsters.aspx?ID=3118)
+
+---
+
+## Beneath the Bridge
+#### **Exploration Encounter**
+
+DM NOTE: Describe the encounter / overview of the setting
+
+*Set the Scene*: TBD
+
+TBD
 
 *Loot*: 
 
 ---
 
 ## A Stone Mother
-
 #### **Encounter Type**
 
 DM NOTE: green knights statue of a mother in robes of moss
