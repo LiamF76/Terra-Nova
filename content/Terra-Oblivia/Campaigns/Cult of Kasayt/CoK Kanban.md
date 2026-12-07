@@ -46,6 +46,9 @@ tags:
 - [ ] [[Ruman Castor]]
 - [ ] [[Woodland Rest]]
 - [ ] [[Amory Tau]]
+- [ ] [[Akacita]]
+- [ ] Vial of Nightsong
+	- magical item, bottle of shadows that can make its wielder invisible
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
 - [ ] [[Promise Gate]]

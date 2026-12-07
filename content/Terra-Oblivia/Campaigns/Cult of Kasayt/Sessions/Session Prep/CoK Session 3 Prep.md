@@ -33,10 +33,25 @@ For the first time in four hundred years, the Last Green Knight opens his eyes, 
 
 ---
 
+## A Lost Horse
+#### **Exploration Encounter**
+
+DM NOTE: The party is traveling south when they come across a lost horse, wandering the road aimlessly, it is well groomed and fed, meaning it belongs to someone and was lost.
+
+*Set the Scene*: TBD
+
+TBD
+
+**Enemies**: 
+
+*Loot*: 
+
+---
+
 ## The Traveling Circus
 #### **Social Encounter**
 
-DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road, they aren't currently performing but will be in Citadel for the Festival of Pax this winter. They meet along the road and have the chance to sit and converse with the party for a while, offering drinks and lunch.
+DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They are stuck because one of the horses that pulls their wagon is missing (from encounter before this) they aren't currently performing but will be in Citadel for the Festival of Pax this winter. They meet along the road and have the chance to sit and converse with the party for a while, offering drinks and lunch.
 
 *Set the Scene*: TBD
 
@@ -72,8 +87,8 @@ DM NOTE: Describe the encounter / overview of the setting
 TBD
 
 *Loot*: 
-- Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks)
-- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"death to King Garael"*. Worth 900GP at least, higher to a collector.
+- Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks) There is a drawing of small glass vial labeled "Vial of Nightsong" beside the tower, perhaps it holds a treasure within
+- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"death to King Garael"*. Worth 900GP at least, higher to a collector. It is a feather dagger of the Green Knights.
 	- The name Garael gives Bael a sense of deja vu
 	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
 - Golden Elk statue, worth 250GP (1ft tall)
