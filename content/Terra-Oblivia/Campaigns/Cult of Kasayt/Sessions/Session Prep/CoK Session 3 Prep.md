@@ -104,8 +104,13 @@ DM NOTE: green knights statue of a mother in robes of moss. This statue shows th
 *Set the Scene*: TBD
 
 **[[Akacita]]**
-- "So you are the so called... Champions of the Valley. [[The Acolyte]] has lain a heavy price on your heads."
-- 
+- "So you are the so called... Champions of the Valley. [[The Acolyte]] has lain a heavy price on your heads. He has called out to all shadows, all servants of evil and chaos in the Valley, and offered riches for your heads, and for that little bauble that you carry."
+- "I mean you no harm mortals, I simply, am interested. I came to look at you, to understand why this Acolyte of the great [[Kasayt]] wants you dead so badly."
+- If asked about the Acolyte: "I have met him, but I have never seen his face. He was once a man like you, but he has been consumed by hate, and fire. I have never seen his face, but they say he is ash and brimstone. His heart is flame, and his hands are smoke. He can summon aspects of himself, they scour your valley, devouring those he considers a threat to his God."
+- "There is nothing he hates more than Priests. He calls their lords false idols, and he wants to make Kasayt a true God. He seeks blood. Blood from the time of the Old Gods, hidden within the Stone King."
+- "He killed your leader. This Rowan. His soul is trapped in The Acolyte's grasp, he will squeeze power from it until it breaks."
+- "I admit this, The Acolyte knows something I do not, because I look at you and I cannot see how you pose any threat to him. Kasayt is a Dragon, a living God. What chance do you stand against him?"
+- "I won't kill you... today. Run to your castles, hide, fight. I will watch with great intrigue. Perhaps I will be back when The Acolyte can offer me something of true value."
 
 ---
 
@@ -115,5 +120,7 @@ DM NOTE: green knights statue of a mother in robes of moss. This statue shows th
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[The Feathered Crown Company]]
 - [[Akacita]]
+- [[The Acolyte]]
+- [[Kasayt]]
 
 <!-- SerializedQuery END -->
