@@ -50,17 +50,20 @@
             }
           },
           {
-            "id": "32d4cc72da0cb3ff",
+            "id": "e786b632302beaff",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-                "mode": "source",
-                "source": false
+                "file": "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
+                "viewState": {
+                  "x": 438.5611285714276,
+                  "y": 339.071545317207,
+                  "zoom": -0.6108350258881619
+                }
               },
-              "icon": "lucide-file",
-              "title": "CoK Session 3 Prep"
+              "icon": "lucide-layout-dashboard",
+              "title": "Reshaping Lore Book Storyboard"
             }
           }
         ],
@@ -198,17 +201,17 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "32d4cc72da0cb3ff",
+  "active": "e786b632302beaff",
   "lastOpenFiles": [
-    "Terra-Oblivia/Characters/Spirits/Calder.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Characters/Spirits/Calder.md",
     "Arkfall/Characters/Modules/August.md",
     "Templates/Sessions",
     "Terra-Oblivia/Characters/Spirits/Pax.md",
     "Templates/Encounters/Blank Encounter Template.md",
     "Templates/Locations/5 Room Dungeon Template.md",
     "Templates/Encounters/Bandit Encounter.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Species/Monsters/The Grim.md",
     "Terra-Oblivia/Characters/Mortals/Flukosh.md",
     "Dashboard.md",

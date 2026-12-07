@@ -1,17 +1,18 @@
 {
 	"nodes":[
-		{"id":"2cd1a2f0ae1d3d2e","x":-320,"y":-206,"width":1270,"height":431,"type":"group","label":"Book 1"},
-		{"id":"84e1049c1626cddb","type":"text","text":"Ivys dies","x":-300,"y":-100,"width":250,"height":60},
-		{"id":"c2a34d757a97f654","type":"text","text":"Melantha uses rovan to split his soul into demon and mortal","x":0,"y":-113,"width":250,"height":86},
-		{"id":"78647ae3fbd38fb4","type":"text","text":"Ivys demon soul is destroyed by Emrys using divine magic","x":320,"y":-186,"width":250,"height":86},
-		{"id":"a76a3907acb5c787","type":"text","text":"Ivys Arthur finally rests in the golden fields of Kairos' memory, the afterlife is beautiful, and earned.\n\nBut as he lay in the grasses... the snakes revealed themselves, and they are both wyrm and serpent.","x":320,"y":-27,"width":300,"height":231},
-		{"id":"1c7eeb9134737d64","x":680,"y":-13,"width":250,"height":203,"type":"text","text":"Melantha and Ryfon seal Ivys in the glass eye, and bind him. Ivys watches confused at betrayal, and Melantha laments there was no other way to save the world."},
-		{"id":"abdc9bc38577bae5","x":0,"y":29,"width":250,"height":176,"type":"text","text":"Ryfon binds a copy of Ivys' vast knowledge to Graveglass, the Temporal Spirit, and sends him off to the stars to watch over Terra-Nova."},
-		{"id":"7c3ec7677ec54a47","x":-300,"y":578,"width":250,"height":60,"type":"text","text":"Melantha and Hypatia seal the glass eye into Hypatia"},
-		{"id":"4a1619c38c4c924b","x":0,"y":520,"width":250,"height":176,"type":"text","text":"Melantha produces the Iridescent Tablets alongside Ryfon, Hypatia, Emrys, and Aldred, and together they summon the power of Khal Daraan"},
-		{"id":"f3e54da2a52e55fe","x":345,"y":462,"width":250,"height":176,"type":"text","text":"Melantha becomes a golden lion with wings, flying to the heavens and tearing down the Gods, devouring their flesh as she falls."},
-		{"id":"8fec4e60da452c8e","x":345,"y":300,"width":250,"height":146,"type":"text","text":"Ryfon becomes a tree of pure will, reaching all the way to the heavens, and stabbing the Gods with his roots, stealing their power."},
-		{"id":"0e53ddb80978b300","x":345,"y":660,"width":250,"height":203,"type":"text","text":"Hypatia becomes a green dragon, cunning, she uses the glass eye to look into the future, and steals the idea of arcane magic for herself, leaving only divine magic in the world"}
+		{"id":"2cd1a2f0ae1d3d2e","type":"group","x":-320,"y":-240,"width":1270,"height":431,"label":"Book 1"},
+		{"id":"78647ae3fbd38fb4","type":"text","text":"Ivys demon soul is destroyed by Emrys using divine magic","x":320,"y":-220,"width":250,"height":86},
+		{"id":"c2a34d757a97f654","type":"text","text":"Melantha uses rovan to split his soul into demon and mortal","x":0,"y":-147,"width":250,"height":86},
+		{"id":"84e1049c1626cddb","type":"text","text":"Ivys dies","x":-300,"y":-134,"width":250,"height":60},
+		{"id":"a76a3907acb5c787","type":"text","text":"Ivys Arthur finally rests in the golden fields of Kairos' memory, the afterlife is beautiful, and earned.\n\nBut as he lay in the grasses... the snakes revealed themselves, and they are both wyrm and serpent.","x":320,"y":-61,"width":300,"height":231},
+		{"id":"683abea31ab17357","x":680,"y":83,"width":250,"height":86,"type":"text","text":"Hypatia paralyzes Ryfon, mutating him into a wildshaped tree thing"},
+		{"id":"1c7eeb9134737d64","type":"text","text":"Melantha and Hypatia seal Ivys in the glass eye, and bind him. Ivys watches confused at betrayal, and Melantha laments there was no other way to save the world.","x":680,"y":-205,"width":250,"height":203},
+		{"id":"abdc9bc38577bae5","type":"text","text":"Ryfon binds a copy of Ivys' vast knowledge to Graveglass, the Temporal Spirit, and sends him off to the stars to watch over Terra-Nova.","x":0,"y":-5,"width":250,"height":176},
+		{"id":"f3e54da2a52e55fe","type":"text","text":"Melantha becomes a golden lion with wings, flying to the heavens and tearing down the Gods, devouring their flesh as she falls.","x":345,"y":442,"width":250,"height":176},
+		{"id":"4a1619c38c4c924b","type":"text","text":"Melantha produces the Iridescent Tablets alongside Ryfon, Hypatia, Emrys, and Aldred, and together they summon the power of Khal Daraan","x":0,"y":500,"width":250,"height":176},
+		{"id":"7c3ec7677ec54a47","type":"text","text":"Melantha and Hypatia seal the glass eye into Hypatia","x":-300,"y":558,"width":250,"height":60},
+		{"id":"0e53ddb80978b300","type":"text","text":"Hypatia becomes a green dragon, cunning, she uses the glass eye to look into the future, and steals the idea of arcane magic for herself, leaving only divine magic in the world","x":345,"y":640,"width":250,"height":203},
+		{"id":"8fec4e60da452c8e","type":"text","text":"Ryfon becomes a tree of pure will, reaching all the way to the heavens, and stabbing the Gods with his roots, stealing their power.","x":345,"y":280,"width":250,"height":146}
 	],
 	"edges":[
 		{"id":"61ff5ea945b842b1","fromNode":"84e1049c1626cddb","fromSide":"right","toNode":"c2a34d757a97f654","toSide":"left"},
@@ -22,6 +23,7 @@
 		{"id":"d19c6667ade5c753","fromNode":"7c3ec7677ec54a47","fromSide":"right","toNode":"4a1619c38c4c924b","toSide":"left"},
 		{"id":"6b04af6880472b90","fromNode":"4a1619c38c4c924b","fromSide":"right","toNode":"8fec4e60da452c8e","toSide":"left"},
 		{"id":"042f5451267b5a46","fromNode":"4a1619c38c4c924b","fromSide":"right","toNode":"f3e54da2a52e55fe","toSide":"left"},
-		{"id":"38b82d0b0bae8a0f","fromNode":"4a1619c38c4c924b","fromSide":"right","toNode":"0e53ddb80978b300","toSide":"left"}
+		{"id":"38b82d0b0bae8a0f","fromNode":"4a1619c38c4c924b","fromSide":"right","toNode":"0e53ddb80978b300","toSide":"left"},
+		{"id":"ab5bc7d2889e8775","fromNode":"a76a3907acb5c787","fromSide":"right","toNode":"683abea31ab17357","toSide":"left"}
 	]
 }
