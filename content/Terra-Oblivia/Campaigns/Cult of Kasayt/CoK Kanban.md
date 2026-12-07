@@ -23,10 +23,13 @@ tags:
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
+- [ ] Circus Encounter
 - [ ] [[Flukosh]]
 - [ ] [[Agu]]
 - [ ] [[Parosh White-Pelt]]
 - [ ] [[Marosh the Spotted]]
+- [ ] Troll Encounter
+- [ ] Statue Encounter
 
 
 ## Campaign Overview
