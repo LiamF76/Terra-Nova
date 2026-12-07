@@ -16,7 +16,7 @@ tags:
 
 - [x] [[Terra-Nova/Bestiary/Celestials/Spirits]]
 - [ ] [[Woven]]
-- [ ] [[Dragons]]
+- [ ] [[Terra-Nova/Bestiary/Dragons/Dragons]]
 
 
 ## Work in Progress

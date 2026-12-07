@@ -6,14 +6,27 @@ tags:
 
 ---
 
+## Threads
+
+- [ ] Party find Julian Blackthorn in Orphan's Grove
+- [ ] Party find Ruman Castor for information on Stone King
+- [ ] Aren searching for the Forge-Seeker in Orphan's Grove
+- [ ] Bael slay monster beneath Basilisk Stone to cleanse cursed Axe
+	([[The Grim]])
+- [ ] Finch understand language on Rowan's Amulet
+- [ ] Finch find more information on Arzen Osiris
+- [ ] Kori find Green Knight artifacts
+
+
 ## Next Session
 
-- [ ] [[CoK Session 2 Prep]]
-- [ ] [[CoK Session 2 Notes]]
-- [x] Pick music for cold open
-- [ ] Pick music for Finch dream
-- [x] [[Iseul]]
-- [x] [[Twig]]
+- [ ] [[CoK Session 3 Prep]]
+- [ ] [[CoK Session 3 Notes]]
+- [x] [[The Feathered Crown Company]]
+- [ ] [[Flukosh]]
+- [ ] [[Agu]]
+- [ ] [[Parosh White-Pelt]]
+- [ ] [[Marosh the Spotted]]
 
 
 ## Campaign Overview
@@ -29,16 +42,27 @@ tags:
 ## future prep
 
 - [ ] [[Woodland Rest]]
+- [ ] [[Julian Blackthorn]]
 - [ ] [[Chim]]
 - [ ] [[Amory Tau]]
 - [ ] [[Ruman Castor]]
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
 - [ ] [[Promise Gate]]
+- [ ] [[Celestial Gold]]
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
-- [ ] [[Julian Blackthorn]]
 - [ ] [[Ghunn]]
+
+
+## The Old Kingdom
+
+- [ ] An ancient Kingdom led by King Garael once ruled part of the Valley, he carried a sword blessed by Iseul.
+- [ ] Garael
+- [ ] [[Raldonn]]
+	- old kings golem, honorable wants to fight a true warrior of the present day
+- [ ] Garael Sword (magic flies around his empty throne)
+- [ ] [[The King of Seven]]
 
 
 ## Pre-Campaign Sessions
@@ -52,25 +76,7 @@ tags:
 ## rules
 
 - [ ] [[Death and Ressurection]]
-
-
-## Bad Guys
-
-- [x] [[Kasayt]]
-- [x] [[The Acolyte]]
-- [x] [[Sana Black-Sky]]
-- [x] [[Bellum Grail]]
-- [ ] [[Yekril]]
-
-
-## The Old Kingdom
-
-- [ ] An ancient Kingdom led by King Garael once ruled part of the Valley, he carried a sword blessed by Iseul.
-- [ ] Garael
-- [ ] [[Raldonn]]
-	- old kings golem, honorable wants to fight a true warrior of the present day
-- [ ] Garael Sword (magic flies around his empty throne)
-- [ ] [[The King of Seven]]
+- [ ] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
 
 
 ***
@@ -101,6 +107,12 @@ tags:
 	- traitor, working for Hartwyn
 	- told Sana about the artifact being sent to Citadel
 - [x] [[Ayla Syros]]
+- [x] [[CoK Session 2 Prep]]
+- [x] [[CoK Session 2 Notes]]
+- [x] Pick music for cold open
+- [x] Pick music for Finch dream
+- [x] [[Iseul]]
+- [x] [[Twig]]
 
 %% kanban:settings
 ```

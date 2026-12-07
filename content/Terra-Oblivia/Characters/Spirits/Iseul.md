@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: Iseul
 aliases:
   - The Lady of the Lake
@@ -33,7 +33,7 @@ Iseul only whispers in a soft feminine voice, one that can soothe the most fearf
 ---
 
 ## Description
-Iseul remains submerged at her waist usually, but from the water up she is nearly 7 feet tall. She takes the form of a spectral woman composed of green light. She has long hair and a nondescript face. She is adorned with a halo and around her float small fish and wisps of water.
+Iseul remains submerged at her waist usually, but from the water up she is nearly 12 feet tall. She takes the form of a spectral woman composed of green light. She has long hair and a nondescript face. She is adorned with a halo and around her float small fish and wisps of water.
 
 ---
 

@@ -22,16 +22,7 @@
   "showShortcuts": true,
   "markdownOnly": false,
   "unresolvedLinks": false,
-  "recentFilesStore": [
-    {
-      "filepath": "Dashboard.md",
-      "timestamp": 1796605996925
-    },
-    {
-      "filepath": "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Death, Rebirth, and the Hours before Eternity.md",
-      "timestamp": 1796605996850
-    }
-  ],
+  "recentFilesStore": [],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,

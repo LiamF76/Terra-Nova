@@ -31,7 +31,7 @@ Here are some helpful links to get you started.
 
 > [!info] [[Terra-Nova/Bestiary/Celestials/Spirits]]
 
-> [!info] [[Dragons]]
+> [!info] [[Terra-Nova/Bestiary/Dragons/Dragons]]
 
 
 ## Geography

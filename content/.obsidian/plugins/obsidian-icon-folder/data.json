@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiToolbox",
       "LiDoorOpen",
       "LiOrbit",
       "LiPen",
-      "LiStars",
-      "LiCat"
+      "LiStars"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -62,5 +62,6 @@
   "Terra-Nova/Creatures": "LiCat",
   "Writing Tips": "LiPen",
   "Terra-Oblivia": "LiOrbit",
-  "Outside Worlds": "LiDoorOpen"
+  "Outside Worlds": "LiDoorOpen",
+  "GM Tools": "LiToolbox"
 }

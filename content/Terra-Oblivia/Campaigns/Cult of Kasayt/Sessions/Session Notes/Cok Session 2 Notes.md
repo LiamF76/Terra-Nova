@@ -10,6 +10,8 @@ Session Date:
 
 ## CoK Session 2 Notes
 
+- Forge-Seeker, Julian Blackthorn, both in town Orphan's Grove
+- Beast beneath Basilisk Stone Bael needs to kill to cleanse his cursed axe
 - 
 
 ## Session Threads

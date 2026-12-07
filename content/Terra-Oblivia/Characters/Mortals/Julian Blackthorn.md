@@ -22,7 +22,7 @@ Created: 2026-11-28
 ---
 
 ## Voice
-Folan is very friendly. He has lost some hearing in his adventures and doesn't always know how loud he is, but he never screams at anyone. His voice is like dark chocolate and tobacco. 
+Julian is very friendly. He has lost some hearing in his adventures and doesn't always know how loud he is, but he never screams at anyone. His voice is like dark chocolate and tobacco. 
 
 > [!quote]
 > "Quote"
@@ -41,7 +41,7 @@ Physical forms and appearance
 - Member of the [[Pilgrim Knights]] in [[The Triarch]]
 - Friend of [[Ruman Castor]] whom he often travels with.
 - Claims to be descended from an ancient family of Treefolk. This is supported by his faint magics, but still generally regarded as a fairytale.
-- Worked as a mercenary in Walima when he was younger, fought against a Blue Dragon whose teeth were coated in an enchanted metal (Orichalcum). The Dragon kidnapped him and kept him as a prisoner, Folan was there so long he can recognize Orichalcum by its unique smell.
+- Worked as a mercenary in Walima when he was younger, fought against a Blue Dragon whose teeth were coated in an extremely rare enchanted metal (Orichalcum). The Dragon kidnapped him and kept him as a prisoner, he was there so long he can recognize Orichalcum by its unique smell.
 
 ---
 
