@@ -2,6 +2,7 @@
 publish: false
 title: The Grim
 aliases:
+  - Shadow Drake
 tags:
   - Terra-Oblivia
 Created: 2026-12-06
