@@ -49,7 +49,7 @@ TBD
 ---
 
 ## Old Crow Bridge
-#### **Combat Encounter**
+#### **Combat/Social Encounter**
 
 DM NOTE: fight against a troll at a bridge, classic fantasy, beneath bridge is a cave with monster pets the troll had and a little treasure trove, contains a map to an old green knights watchtower (forest troll weak stat block)
 
@@ -75,17 +75,13 @@ TBD
 ---
 
 ## A Stone Mother
-#### **Encounter Type**
+#### **Exploration Encounter**
 
 DM NOTE: green knights statue of a mother in robes of moss
 
 *Set the Scene*: TBD
 
 TBD
-
-**Enemies**: 
-
-*Loot*: 
 
 ---
 
