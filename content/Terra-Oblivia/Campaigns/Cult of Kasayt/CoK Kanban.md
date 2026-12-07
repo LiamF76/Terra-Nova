@@ -41,11 +41,11 @@ tags:
 
 ## future prep
 
-- [ ] [[Woodland Rest]]
+- [ ] [[Nyra]]
 - [ ] [[Julian Blackthorn]]
-- [ ] [[Chim]]
-- [ ] [[Amory Tau]]
 - [ ] [[Ruman Castor]]
+- [ ] [[Woodland Rest]]
+- [ ] [[Amory Tau]]
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
 - [ ] [[Promise Gate]]
