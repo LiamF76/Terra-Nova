@@ -53,6 +53,7 @@ tags:
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
 - [ ] [[Ghunn]]
+- [ ] [[Shajalkhia]]
 
 
 ## The Old Kingdom

@@ -29,7 +29,7 @@ These ruins were not always a forgotten underground sanctum worshipped only by t
 
 Once he was a Knight, a warrior, then he became a shaman, a teacher of mystic arts, and now he is one with the green. He is a guardian of all his order once held, of knowledge, of justice, and a world that held balance. That world is forgotten, and so was this guardian of the green, but now he is awake, and he will be remembered. 
 
-For the first time in four hundred years, the Last Green Knight opens his eyes, and the light of hope shines on Terra-Oblivia once again, for all is not lost.
+For the first time in four hundred years, the Last Green Knight opens his eyes, and the light of hope shines on Terra-Oblivia once again, for all is not lost. The Tree of Betrayal stirs to set the world back in balance.
 
 ---
 
