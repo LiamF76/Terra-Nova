@@ -55,6 +55,8 @@ DM NOTE: fight against a troll at a bridge, classic fantasy, beneath bridge is a
 
 *Set the Scene*: TBD
 
+![[CoK Session 3 Prep-1796616610329.webp|300]]
+
 TBD
 
 **Enemies**: 1x [Ogre Warrior](https://2e.aonprd.com/Monsters.aspx?ID=3118)
