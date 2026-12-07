@@ -104,6 +104,7 @@ DM NOTE: green knights statue of a mother in robes of moss. This statue shows th
 *Set the Scene*: TBD
 
 **[[Akacita]]**
+- "So you are the so called... Champions of the Valley. [[The Acolyte]] has lain a heavy price on your heads."
 - 
 
 ---
