@@ -74,6 +74,7 @@ TBD
 *Loot*: 
 - Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks)
 - [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads "Gift of the Silver Hawk" Worth 900GP at least, higher to a collector.
+- Golden Elk statue worth 250GP (1ft tall)
 - 
 
 ---
