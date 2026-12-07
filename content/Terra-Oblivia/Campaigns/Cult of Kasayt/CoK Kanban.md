@@ -60,6 +60,10 @@ tags:
 
 - [ ] An ancient Kingdom led by King Garael once ruled part of the Valley, he carried a sword blessed by Iseul.
 - [ ] Garael
+	- King
+	- destroyed Green Knights for heresy
+- [ ] Cassandra
+	- Queen
 - [ ] [[Raldonn]]
 	- old kings golem, honorable wants to fight a true warrior of the present day
 - [ ] Garael Sword (magic flies around his empty throne)
