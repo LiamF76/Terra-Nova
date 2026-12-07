@@ -23,13 +23,13 @@ Session Date:
 
 ## Cold Open
 
-Cold stones laden in moss and ivy from hundreds of years of growth shudder. The roots of a tree that has not seen the sun in just as long begin to move. The walls of this stone temple have been lain low by time and raiders. The stained glass windows showing the beauty of all nature's creations are shattered. The ornate flagstone floors are broken, and shattered. Each crack and crevice have been filled with soil, seed, root, and plant.
+Cold stones laden in moss and ivy from hundreds of years of growth shudder. The roots of a tree that has not seen the sun in just as long begin to move. The walls of this stone temple have been lain low by time and raiders. The stained glass windows showing the beauty of all nature's creations are shattered. The ornate flagstone floors are broken, and cracked. And in each crack and crevice have been filled with soil, seed, root, and plant.
 
 These ruins were not always a forgotten underground sanctum worshipped only by those that know of its existence in myth and legend. Once this place was a temple to the good and the green, and its guardian has awakened. His hands are of bark, his heart is oak, and he has been waiting for one to find him for a very long time. The green light flows from his veins, blessed by his magic.
 
-Once he was a Knight, a warrior, then he became a shaman, a teacher of mystic arts, and now he is one with the green. He is a guardian of all his order once held, of knowledge, of justice and a world that held balance. That world is forgotten, and so was this guardian of the green, but now he is awake, and he will be remembered. 
+Once he was a Knight, a warrior, then he became a shaman, a teacher of mystic arts, and now he is one with the green. He is a guardian of all his order once held, of knowledge, of justice, and a world that held balance. That world is forgotten, and so was this guardian of the green, but now he is awake, and he will be remembered. 
 
-For the first time in four hundred years, the Last Green Knight opens his eyes, and the light of hope shines on Terra-Oblivia, for all is not lost.
+For the first time in four hundred years, the Last Green Knight opens his eyes, and the light of hope shines on Terra-Oblivia once again, for all is not lost.
 
 ---
 
