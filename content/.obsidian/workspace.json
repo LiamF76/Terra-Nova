@@ -48,26 +48,9 @@
               "icon": "lucide-trello",
               "title": "CoK Kanban"
             }
-          },
-          {
-            "id": "e786b632302beaff",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
-                "viewState": {
-                  "x": 438.5611285714276,
-                  "y": 339.071545317207,
-                  "zoom": -0.6108350258881619
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Reshaping Lore Book Storyboard"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -201,10 +184,11 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e786b632302beaff",
+  "active": "f8aabb106f15744b",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Terra-Oblivia/Characters/Spirits/Calder.md",
     "Arkfall/Characters/Modules/August.md",
     "Templates/Sessions",
@@ -243,11 +227,9 @@
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
     "Terra-Oblivia/Characters/Mortals/Parosh White-Pelt.md",
     "Terra-Oblivia/Characters/Mortals/Marosh the Spotted.md",
-    "Terra-Oblivia/Characters/Mortals/Agu.md",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
     "GM Tools",
-    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping",
     "Terra-Oblivia/Characters/Constructs",
     "Terra-Oblivia/Scratch/Reshaping Storyboard.canvas",
