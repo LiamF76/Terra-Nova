@@ -38,7 +38,7 @@ Physical forms and appearance
 ---
 
 ## Important Info
-- Last Mage to study at the ancient magical vault of Tamora
+- Last Mage to study at the ancient magical vault of Tamora and the last student of Astarielle Arthur
 - Magus who travels the Triarch alongside different Pilgrim Knights
 - 
 
