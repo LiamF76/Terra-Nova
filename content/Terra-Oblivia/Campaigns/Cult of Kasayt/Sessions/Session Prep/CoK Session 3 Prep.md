@@ -49,8 +49,9 @@ TBD
 ## The Traveling Circus
 #### **Social Encounter**
 
-DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". They can give clear directions to the cave. (Ungol Caves)
-Agu dropped his lucky headband down a very small cave, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
+DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. 
+Agu dropped his lucky headband down a very small crevice, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
+The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". They can give clear directions to the cave, it's down the road and through some woods about half a day's ride. (The Caves of Ungol)
 
 *Set the Scene*: TBD
 
@@ -97,22 +98,8 @@ TBD
 #### **Exploration Encounter**
 
 DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destroying it.
-After interacting with the statue, party meets Akacita, a dark Spirit. The Acolyte has reached out to all forces of evil and darkness, promising riches and power in exchange for the location of Rowan's Amulet. Akacita has not chosen a side, but is dangerous, and interested. 
 
 *Set the Scene*: TBD
-
-**[[Akacita]]**
-- "So you are the so called... Champions of the Valley. [[The Acolyte]] has lain a heavy price on your heads. He has called out to all shadows, all servants of evil and chaos in the Valley, and offered riches for your heads, and for that little bauble that you carry."
-- "You two, the man and the boy. Come out so I may see you. Your true faces elude me. Why do you mask yourselves as mortals? Unless it is no mask, and you are unaware of your own majesty."
-- "I mean you no harm mortals, I simply, am interested. Kasayt's riches and reward hold no value to something like myself. I came to look at you, to understand why this Acolyte of the great [[Kasayt]] wants you dead so badly."
-- "The Acolyte did summon me. I answered because I chose to. I do not serve Kasayt. He does not carry the power to command one such as Akacita. I dislike his minions, and I slew one of his aspects. To Akacita, they were simple."
-- **If asked about the Acolyte:** "I have met him, but I have never seen his face. He was once a man like you, but he has been consumed by hate, and fire. I have never seen his face, but they say he is ash and brimstone. His heart is flame, and his hands are smoke. He can summon aspects of himself, they scour your valley, devouring those he considers a threat to his God."
-- **About the Amulet:** "Should you find that trinket weighs heavily around your neck mortal, I would gladly carry it for you. Let go of the pain it holds, and Akacita will free you from suffering."
-- "There is nothing he hates more than Priests. He calls their lords false idols, and he wants to make Kasayt a true God. He seeks blood. Blood from the time of the Old Gods, hidden within the Stone King."
-- "He killed your leader. This Rowan. His soul is trapped in The Acolyte's grasp, he will squeeze power from it until it breaks."
-- "I admit this, The Acolyte knows something I do not, because I look at you and I cannot see how you pose any threat to him. Kasayt is a Dragon, a living God. What chance do you stand against him?"
-- "Oh his servants will find you, but you needn't worry for shadows falling upon you in droves. Kasayt's promise of power is the only thing that keeps them from tearing one another apart. Should Sana or Bellum find you, they will not alert the other, unless their master demands it."
-- "I won't kill you... today. Run to your castles, hide, fight. I will watch with great intrigue. Perhaps I will be back when The Acolyte can offer me something of true value."
 
 ---
 

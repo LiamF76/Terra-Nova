@@ -34,7 +34,6 @@ tags:
 	([[The Grim]])
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
-- [ ] Kori find artifacts / items with visible value
 
 
 ## Cult Threads
@@ -49,7 +48,7 @@ tags:
 
 ## future prep
 
-- [ ] Ungol Caves
+- [ ] [[The Caves of Ungol]]
 	- Acolyte Cultists found fragment of Stone King
 	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
 - [ ] [[Nyra]]

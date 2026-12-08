@@ -62,9 +62,3 @@ DM NOTE: Describe the encounter / overview of the room
 *Set the Scene*: TBD
 
 TBD
-
----
-
-## Links
-
-<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->

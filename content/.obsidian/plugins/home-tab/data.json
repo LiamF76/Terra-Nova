@@ -24,12 +24,33 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
+<<<<<<< HEAD
       "filepath": "Dashboard.md",
       "timestamp": 1796772265467
     },
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
       "timestamp": 1796772265358
+=======
+      "filepath": "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
+      "timestamp": 1796768542332
+    },
+    {
+      "filepath": "Terra-Nova/Characters/Demigods/Astarielle.md",
+      "timestamp": 1796768539019
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+      "timestamp": 1796765666745
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+      "timestamp": 1796765662477
+    },
+    {
+      "filepath": "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
+      "timestamp": 1796763269245
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],
