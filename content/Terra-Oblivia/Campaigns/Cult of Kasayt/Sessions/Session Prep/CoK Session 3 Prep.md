@@ -108,6 +108,7 @@ DM NOTE: green knights statue of a mother in robes of moss. This statue shows th
 **[[Akacita]]**
 - "So you are the so called... Champions of the Valley. [[The Acolyte]] has lain a heavy price on your heads. He has called out to all shadows, all servants of evil and chaos in the Valley, and offered riches for your heads, and for that little bauble that you carry. "
 - "I mean you no harm mortals, I simply, am interested. Kasayt's riches and reward hold no value to something like myself. I came to look at you, to understand why this Acolyte of the great [[Kasayt]] wants you dead so badly."
+- "The Acolyte did summon me. I answered because I chose to. I do not serve Kasayt. He does not carry the power to command one such as Akacita. I dislike his minions, and I slew one of his aspects. To Akacita, they were simple."
 - If asked about the Acolyte: "I have met him, but I have never seen his face. He was once a man like you, but he has been consumed by hate, and fire. I have never seen his face, but they say he is ash and brimstone. His heart is flame, and his hands are smoke. He can summon aspects of himself, they scour your valley, devouring those he considers a threat to his God."
 - "There is nothing he hates more than Priests. He calls their lords false idols, and he wants to make Kasayt a true God. He seeks blood. Blood from the time of the Old Gods, hidden within the Stone King."
 - "He killed your leader. This Rowan. His soul is trapped in The Acolyte's grasp, he will squeeze power from it until it breaks."
