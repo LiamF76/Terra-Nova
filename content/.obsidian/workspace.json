@@ -64,23 +64,9 @@
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
-          },
-          {
-            "id": "c01e119652fe16fc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "The Caves of Ungol"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -211,12 +197,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "c01e119652fe16fc",
+  "active": "f6a0fcbae6eeec53",
   "lastOpenFiles": [
-    "Templates/Locations/5 Room Dungeon Template.md",
-    "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
+    "Templates/Locations/5 Room Dungeon Template.md",
     "Dashboard.md",
     "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
