@@ -6,20 +6,11 @@ tags:
 
 ---
 
-## Threads
-
-- [ ] Party find Julian Blackthorn in Orphan's Grove
-- [ ] Party find Ruman Castor for information on Stone King
-- [ ] Aren searching for the Forge-Seeker in Orphan's Grove
-- [ ] Bael slay monster beneath Basilisk Stone to cleanse cursed Axe
-	([[The Grim]])
-- [ ] Finch understand language on Rowan's Amulet
-- [ ] Finch find more information on Arzen Osiris
-- [ ] Kori find artifacts / items with visible value
-
-
 ## Next Session
 
+- [ ] [[CoK Brainstorm]]
+- [ ] [[CoK Cold Open Brainstorm]]
+- [ ] [[CoK Player Characters]]
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
@@ -34,14 +25,26 @@ tags:
 - [ ] [[Akacita]]
 
 
-## Campaign Overview
+## Party Threads
 
-- [x] [[Cult of Kasayt Campaign Primer]]
-- [x] [[The Cult of Kasayt Story Introduction]]
-- [x] [[Acolyte BBEG]]
-- [ ] [[CoK Player Characters]]
-- [ ] [[CoK Brainstorm]]
-- [ ] [[CoK Cold Open Brainstorm]]
+- [ ] Party find Julian Blackthorn in Orphan's Grove
+- [ ] Party find Ruman Castor for information on Stone King
+- [ ] Aren searching for the Forge-Seeker in Orphan's Grove
+- [ ] Bael slay monster beneath Basilisk Stone to cleanse cursed Axe
+	([[The Grim]])
+- [ ] Finch understand language on Rowan's Amulet
+- [ ] Finch find more information on Arzen Osiris
+- [ ] Kori find artifacts / items with visible value
+
+
+## Cult Threads
+
+- [ ] [[The Acolyte]]
+- [ ] [[Bellum Grail]]
+- [ ] [[Sana Black-Sky]]
+- [ ] Aspects looking for Party / Rowan Amulet
+- [ ] Sana looking for the Stone King
+- [ ] Bellum looking for demonic tome
 
 
 ## future prep
@@ -77,6 +80,12 @@ tags:
 - [ ] [[The King of Seven]]
 
 
+## rules
+
+- [ ] [[Death and Ressurection]]
+- [ ] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
+
+
 ## Pre-Campaign Sessions
 
 - [ ] [[Finch Session]]
@@ -85,16 +94,13 @@ tags:
 - [ ] [[Bael Session]]
 
 
-## rules
-
-- [ ] [[Death and Ressurection]]
-- [ ] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
-
-
 ***
 
 ## Archive
 
+- [x] [[Cult of Kasayt Campaign Primer]]
+- [x] [[The Cult of Kasayt Story Introduction]]
+- [x] [[Acolyte BBEG]]
 - [x] Spring: [[Astor]]
 - [x] Summer: [[Netri]]
 - [x] Autumn: [[Calder]]

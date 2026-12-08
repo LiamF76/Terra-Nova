@@ -14,7 +14,8 @@ Created: 2026-12-05
 | Draconic    | Invented by Dragons before the New Gods, the first language     | Gods, Dragons, Dragonborn, Priests              |
 | Deep-Speech | The language of the dead and Abyss                              | Demons, Undead, Cultists                        |
 | Celestial   | Spoken by the Old Gods and those that followed them in the past | Heretics, Old God Worshippers, Old Gods, Exiles |
-|             |                                                                 |                                                 |
+| Wild-Speak  | The language of nature and Beastfolk. Originated in Zarus.      | Beastfolk, Spirits, Inteligent Monsters         |
+| Elvaran     | Ancient language of the Elves from before the New Gods          | Elves, Ancient Monsters and Spirits, Historians |
 
 ---
 
