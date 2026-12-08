@@ -96,7 +96,8 @@ TBD
 ## The Stone Mother and the Night-Stalker
 #### **Exploration Encounter**
 
-DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. After interacting with the statue, party meets Akacita, a dark Spirit. The Acolyte has reached out to all forces of evil and darkness, promising riches and power in exchange for the location of Rowan's Amulet. Akacita has not chosen a side, but is dangerous, and interested.
+DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destorying it.
+After interacting with the statue, party meets Akacita, a dark Spirit. The Acolyte has reached out to all forces of evil and darkness, promising riches and power in exchange for the location of Rowan's Amulet. Akacita has not chosen a side, but is dangerous, and interested. 
 
 *Set the Scene*: TBD
 

@@ -31,6 +31,7 @@ tags:
 - [ ] Troll Encounter
 - [ ] troll bridge battlemap
 - [ ] Statue Encounter
+- [ ] [[Akacita]]
 
 
 ## Campaign Overview
@@ -50,7 +51,6 @@ tags:
 - [ ] [[Ruman Castor]]
 - [ ] [[Woodland Rest]]
 - [ ] [[Amory Tau]]
-- [ ] [[Akacita]]
 - [ ] Vial of Nightsong
 	- magical item, bottle of shadows that can make its wielder invisible
 - [ ] Basilisk's Stone
