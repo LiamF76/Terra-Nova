@@ -49,7 +49,7 @@ TBD
 ## The Traveling Circus
 #### **Social Encounter**
 
-DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". They can give clear directions to the cave.
+DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". They can give clear directions to the cave. (Ungol Caves)
 Agu dropped his lucky headband down a very small cave, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
 
 *Set the Scene*: TBD

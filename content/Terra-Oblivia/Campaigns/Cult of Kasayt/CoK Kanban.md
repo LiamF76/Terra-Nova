@@ -49,6 +49,9 @@ tags:
 
 ## future prep
 
+- [ ] Ungol Caves
+	- Acolyte Cultists found fragment of Stone King
+	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
 - [ ] [[Nyra]]
 - [ ] [[Julian Blackthorn]]
 - [ ] [[Ruman Castor]]
