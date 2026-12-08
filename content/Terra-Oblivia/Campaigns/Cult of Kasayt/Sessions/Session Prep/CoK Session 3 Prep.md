@@ -110,7 +110,7 @@ After interacting with the statue, party meets Akacita, a dark Spirit. The Acoly
 - "There is nothing he hates more than Priests. He calls their lords false idols, and he wants to make Kasayt a true God. He seeks blood. Blood from the time of the Old Gods, hidden within the Stone King."
 - "He killed your leader. This Rowan. His soul is trapped in The Acolyte's grasp, he will squeeze power from it until it breaks."
 - "I admit this, The Acolyte knows something I do not, because I look at you and I cannot see how you pose any threat to him. Kasayt is a Dragon, a living God. What chance do you stand against him?"
-- "Oh his servants will find you, but you needn't worry for shadows falling upon you in droves. Kasayt's promise of power is the only thing that keeps them from tearing one another apart. Should Sana or Bellum find you, they will not alert the other."
+- "Oh his servants will find you, but you needn't worry for shadows falling upon you in droves. Kasayt's promise of power is the only thing that keeps them from tearing one another apart. Should Sana or Bellum find you, they will not alert the other, unless their master demands it."
 - "I won't kill you... today. Run to your castles, hide, fight. I will watch with great intrigue. Perhaps I will be back when The Acolyte can offer me something of true value."
 
 ---
