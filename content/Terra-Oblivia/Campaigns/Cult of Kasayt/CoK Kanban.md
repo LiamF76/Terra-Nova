@@ -83,7 +83,7 @@ tags:
 ## rules
 
 - [ ] [[Death and Ressurection]]
-- [ ] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
+- [x] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
 
 
 ## Pre-Campaign Sessions
