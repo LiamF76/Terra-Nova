@@ -23,7 +23,7 @@ Session Date: 2026-12-20
 
 ## Cold Open
 
-Music: 
+Music: Greenpath, Terra-Oblivia playlist on Spotify
 
 Cold stones laden in moss and ivy from hundreds of years of growth shudder. The roots of a tree that has not seen the sun in just as long begin to move. The walls of this stone temple have been lain low by time and raiders. The stained glass windows showing the beauty of all nature's creations are shattered. The ornate flagstone floors are broken, and cracked. And in each crack and crevice have been filled with soil, seed, root, and plant.
 
@@ -85,7 +85,7 @@ TBD
 
 *Loot*: 
 - Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks) There is a drawing of small glass vial labeled in crude writing 'da treasure'. 
-- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"death to King Garael"*. Worth 900GP at least, higher to a collector. It is a feather dagger of the Green Knights.
+- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"death to King Garael"*. Worth 900GP at least. It is a feather dagger of the Green Knights.
 	- The name Garael gives Bael a sense of deja vu
 	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
 - Golden Elk statue, worth 250GP (1ft tall)
