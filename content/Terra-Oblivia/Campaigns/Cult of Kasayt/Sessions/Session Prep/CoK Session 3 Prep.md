@@ -96,13 +96,14 @@ TBD
 ## The Stone Mother and the Night-Stalker
 #### **Exploration Encounter**
 
-DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destorying it.
+DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destroying it.
 After interacting with the statue, party meets Akacita, a dark Spirit. The Acolyte has reached out to all forces of evil and darkness, promising riches and power in exchange for the location of Rowan's Amulet. Akacita has not chosen a side, but is dangerous, and interested. 
 
 *Set the Scene*: TBD
 
 **[[Akacita]]**
-- "So you are the so called... Champions of the Valley. [[The Acolyte]] has lain a heavy price on your heads. He has called out to all shadows, all servants of evil and chaos in the Valley, and offered riches for your heads, and for that little bauble that you carry. "
+- "So you are the so called... Champions of the Valley. [[The Acolyte]] has lain a heavy price on your heads. He has called out to all shadows, all servants of evil and chaos in the Valley, and offered riches for your heads, and for that little bauble that you carry."
+- "You two, the man and the boy. Come out so I may see you. Your true faces elude me. Why do you mask yourselves as mortals? Unless it is no mask, and you are unaware of your own majesty."
 - "I mean you no harm mortals, I simply, am interested. Kasayt's riches and reward hold no value to something like myself. I came to look at you, to understand why this Acolyte of the great [[Kasayt]] wants you dead so badly."
 - "The Acolyte did summon me. I answered because I chose to. I do not serve Kasayt. He does not carry the power to command one such as Akacita. I dislike his minions, and I slew one of his aspects. To Akacita, they were simple."
 - **If asked about the Acolyte:** "I have met him, but I have never seen his face. He was once a man like you, but he has been consumed by hate, and fire. I have never seen his face, but they say he is ash and brimstone. His heart is flame, and his hands are smoke. He can summon aspects of himself, they scour your valley, devouring those he considers a threat to his God."
