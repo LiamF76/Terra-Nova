@@ -53,7 +53,8 @@ TBD
 ## The Traveling Circus
 #### **Social Encounter**
 
-DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They are stuck because one of the horses that pulls their wagon is missing (from encounter before this) they aren't currently performing but will be in Citadel for the Festival of Pax this winter. They meet along the road and have the chance to sit and converse with the party for a while, offering drinks and lunch.
+DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. 
+Agu dropped his lucky headband down a very small cave, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
 
 *Set the Scene*: TBD
 
