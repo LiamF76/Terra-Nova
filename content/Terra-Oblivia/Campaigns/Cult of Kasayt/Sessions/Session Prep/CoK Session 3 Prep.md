@@ -44,10 +44,6 @@ DM NOTE: The party is traveling south when they come across a lost horse, wander
 
 TBD
 
-**Enemies**: 
-
-*Loot*: 
-
 ---
 
 ## The Traveling Circus
@@ -60,9 +56,7 @@ Agu dropped his lucky headband down a very small cave, and when he was trying to
 
 TBD
 
-**Enemies**: 
-
-*Loot*: 
+*Loot*: Agu's Lucky Headband
 
 ---
 
