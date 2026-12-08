@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
-      "LiToolbox",
+      "LiBook",
+      "LiSword",
       "LiDoorOpen",
       "LiOrbit",
-      "LiPen",
-      "LiStars"
+      "LiPen"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -52,7 +52,7 @@
   "Terra-Nova/Characters": "LiPersonStanding",
   "Terra-Nova/Campaigns": "LiBookOpenText",
   "Terra-Nova/Battlemaps": "LiMap",
-  "Terra-Nova": "LiSword",
+  "Terra-Nova": "LiBook",
   "Terra-Nova/Books": "LiBookKey",
   "Pentium Realm": "LiBrainCircuit",
   "Dashboard.md": "LiHome",
@@ -61,7 +61,6 @@
   "Terra-Nova/World Codex": "LiBookOpenText",
   "Terra-Nova/Creatures": "LiCat",
   "Writing Tips": "LiPen",
-  "Terra-Oblivia": "LiOrbit",
-  "Outside Worlds": "LiDoorOpen",
-  "GM Tools": "LiToolbox"
+  "Terra-Oblivia": "LiSword",
+  "Outside Worlds": "LiDoorOpen"
 }

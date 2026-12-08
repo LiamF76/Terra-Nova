@@ -23,10 +23,13 @@ tags:
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
+- [ ] Circus Encounter
 - [ ] [[Flukosh]]
 - [ ] [[Agu]]
 - [ ] [[Parosh White-Pelt]]
 - [ ] [[Marosh the Spotted]]
+- [ ] Troll Encounter
+- [ ] Statue Encounter
 
 
 ## Campaign Overview
@@ -41,11 +44,14 @@ tags:
 
 ## future prep
 
-- [ ] [[Woodland Rest]]
+- [ ] [[Nyra]]
 - [ ] [[Julian Blackthorn]]
-- [ ] [[Chim]]
-- [ ] [[Amory Tau]]
 - [ ] [[Ruman Castor]]
+- [ ] [[Woodland Rest]]
+- [ ] [[Amory Tau]]
+- [ ] [[Akacita]]
+- [ ] Vial of Nightsong
+	- magical item, bottle of shadows that can make its wielder invisible
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
 - [ ] [[Promise Gate]]
@@ -53,12 +59,17 @@ tags:
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
 - [ ] [[Ghunn]]
+- [ ] [[Shajalkhia]]
 
 
 ## The Old Kingdom
 
 - [ ] An ancient Kingdom led by King Garael once ruled part of the Valley, he carried a sword blessed by Iseul.
 - [ ] Garael
+	- King
+	- destroyed Green Knights for heresy
+- [ ] Cassandra
+	- Queen
 - [ ] [[Raldonn]]
 	- old kings golem, honorable wants to fight a true warrior of the present day
 - [ ] Garael Sword (magic flies around his empty throne)
