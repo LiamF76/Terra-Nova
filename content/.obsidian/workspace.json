@@ -52,6 +52,7 @@
           {
             "id": "f6a0fcbae6eeec53",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
@@ -59,12 +60,13 @@
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -195,11 +197,11 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "f6a0fcbae6eeec53",
+  "active": "3f4a275f52315c4b",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Dashboard.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Oblivia/Characters/Mortals/Agu.md",
