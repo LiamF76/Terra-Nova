@@ -15,7 +15,7 @@ tags:
 	([[The Grim]])
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
-- [ ] Kori find Green Knight artifacts
+- [ ] Kori find artifacts / items with visible value
 
 
 ## Next Session
@@ -29,6 +29,7 @@ tags:
 - [ ] [[Parosh White-Pelt]]
 - [ ] [[Marosh the Spotted]]
 - [ ] Troll Encounter
+- [ ] troll bridge battlemap
 - [ ] Statue Encounter
 
 

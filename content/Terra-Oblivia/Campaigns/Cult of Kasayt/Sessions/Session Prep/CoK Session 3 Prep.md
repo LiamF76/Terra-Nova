@@ -6,7 +6,7 @@ tags:
   - Session-Prep
   - Terra-Oblivia
 Created: 2026-12-06
-Session Date:
+Session Date: 2026-12-20
 ---
 
 
@@ -84,7 +84,7 @@ DM NOTE: Describe the encounter / overview of the setting
 TBD
 
 *Loot*: 
-- Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks) There is a drawing of small glass vial labeled "Vial of Nightsong" beside the tower, perhaps it holds a treasure within
+- Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks) There is a drawing of small glass vial labeled in crude writing 'da treasure'. 
 - [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"death to King Garael"*. Worth 900GP at least, higher to a collector. It is a feather dagger of the Green Knights.
 	- The name Garael gives Bael a sense of deja vu
 	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
