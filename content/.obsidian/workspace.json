@@ -64,9 +64,23 @@
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
+          },
+          {
+            "id": "c01e119652fe16fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Caves of Ungol"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -197,10 +211,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "3f4a275f52315c4b",
+  "active": "c01e119652fe16fc",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Templates/Locations/5 Room Dungeon Template.md",
+    "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Dashboard.md",
     "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
@@ -213,7 +229,6 @@
     "z Images/CoK Session 3 Prep-1796667447721.webp",
     "z Images/CoK Session 3 Prep-1796616610329.webp",
     "z Images/Akacita-1796669017556.webp",
-    "Templates/Locations/5 Room Dungeon Template.md",
     "Templates/Encounters/Chromatic Dragons Lair Encounter.md",
     "Templates/Encounters/Exploration Encounter Template.md",
     "Templates/Encounters/City or Town Guard Encounter.md",
@@ -237,7 +252,6 @@
     "Terra-Oblivia/Religion/Terra-Oblivia Spirits.md",
     "Terra-Nova/Bestiary/Celestials/Spirits.md",
     "Terra-Oblivia/Characters/Gods/Aevarus.md",
-    "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
     "Terra-Oblivia/Groups/Companies",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
