@@ -1,7 +1,8 @@
 ---
-publish: false
+publish: true
 title: Languages
 aliases:
+  - Speech
 tags:
   - Terra-Oblivia
 Created: 2026-12-05
