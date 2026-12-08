@@ -25,6 +25,7 @@
   "recentFilesStore": [
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+<<<<<<< HEAD
       "timestamp": 1796761944331
     },
     {
@@ -34,6 +35,25 @@
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
       "timestamp": 1796761941599
+=======
+      "timestamp": 1796752595420
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+      "timestamp": 1796752588349
+    },
+    {
+      "filepath": "Terra-Oblivia/Rules and Resources/Languages.md",
+      "timestamp": 1796745758111
+    },
+    {
+      "filepath": "Dashboard.md",
+      "timestamp": 1796745334214
+    },
+    {
+      "filepath": "Terra-Oblivia/Characters/Spirits/Akacita.md",
+      "timestamp": 1796741269376
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],

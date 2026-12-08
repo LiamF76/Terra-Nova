@@ -6,20 +6,11 @@ tags:
 
 ---
 
-## Threads
-
-- [ ] Party find Julian Blackthorn in Orphan's Grove
-- [ ] Party find Ruman Castor for information on Stone King
-- [ ] Aren searching for the Forge-Seeker in Orphan's Grove
-- [ ] Bael slay monster beneath Basilisk Stone to cleanse cursed Axe
-	([[The Grim]])
-- [ ] Finch understand language on Rowan's Amulet
-- [ ] Finch find more information on Arzen Osiris
-- [ ] Kori find Green Knight artifacts
-
-
 ## Next Session
 
+- [ ] [[CoK Brainstorm]]
+- [ ] [[CoK Cold Open Brainstorm]]
+- [ ] [[CoK Player Characters]]
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
@@ -29,27 +20,43 @@ tags:
 - [ ] [[Parosh White-Pelt]]
 - [ ] [[Marosh the Spotted]]
 - [ ] Troll Encounter
+- [ ] troll bridge battlemap
 - [ ] Statue Encounter
+- [ ] [[Akacita]]
 
 
-## Campaign Overview
+## Party Threads
 
-- [x] [[Cult of Kasayt Campaign Primer]]
-- [x] [[The Cult of Kasayt Story Introduction]]
-- [x] [[Acolyte BBEG]]
-- [ ] [[CoK Player Characters]]
-- [ ] [[CoK Brainstorm]]
-- [ ] [[CoK Cold Open Brainstorm]]
+- [ ] Party find Julian Blackthorn in Orphan's Grove
+- [ ] Party find Ruman Castor for information on Stone King
+- [ ] Aren searching for the Forge-Seeker in Orphan's Grove
+- [ ] Bael slay monster beneath Basilisk Stone to cleanse cursed Axe
+	([[The Grim]])
+- [ ] Finch understand language on Rowan's Amulet
+- [ ] Finch find more information on Arzen Osiris
+- [ ] Kori find artifacts / items with visible value
+
+
+## Cult Threads
+
+- [ ] [[The Acolyte]]
+- [ ] [[Bellum Grail]]
+- [ ] [[Sana Black-Sky]]
+- [ ] Aspects looking for Party / Rowan Amulet
+- [ ] Sana looking for the Stone King
+- [ ] Bellum looking for demonic tome
 
 
 ## future prep
 
+- [ ] Ungol Caves
+	- Acolyte Cultists found fragment of Stone King
+	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
 - [ ] [[Nyra]]
 - [ ] [[Julian Blackthorn]]
 - [ ] [[Ruman Castor]]
 - [ ] [[Woodland Rest]]
 - [ ] [[Amory Tau]]
-- [ ] [[Akacita]]
 - [ ] Vial of Nightsong
 	- magical item, bottle of shadows that can make its wielder invisible
 - [ ] Basilisk's Stone
@@ -76,6 +83,12 @@ tags:
 - [ ] [[The King of Seven]]
 
 
+## rules
+
+- [ ] [[Death and Ressurection]]
+- [x] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
+
+
 ## Pre-Campaign Sessions
 
 - [ ] [[Finch Session]]
@@ -84,16 +97,13 @@ tags:
 - [ ] [[Bael Session]]
 
 
-## rules
-
-- [ ] [[Death and Ressurection]]
-- [ ] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
-
-
 ***
 
 ## Archive
 
+- [x] [[Cult of Kasayt Campaign Primer]]
+- [x] [[The Cult of Kasayt Story Introduction]]
+- [x] [[Acolyte BBEG]]
 - [x] Spring: [[Astor]]
 - [x] Summer: [[Netri]]
 - [x] Autumn: [[Calder]]
