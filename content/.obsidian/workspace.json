@@ -24,7 +24,11 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "3d70363608cafd27",
+=======
+            "id": "4defa3fbcb8c9f6e",
+>>>>>>> origin/Main
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -50,9 +54,12 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "8459b2140b3737f9",
+=======
+            "id": "6cbf216d0da44c7f",
+>>>>>>> origin/Main
             "type": "leaf",
-            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
@@ -60,7 +67,6 @@
                 "mode": "source",
                 "source": false
               },
-              "pinned": true,
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
@@ -72,15 +78,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "40cd9bebaab35c97",
+    "id": "a798c4d250c00306",
     "type": "split",
     "children": [
       {
-        "id": "49a13abadf283971",
+        "id": "0cde21cccdd1e5bb",
         "type": "tabs",
         "children": [
           {
-            "id": "e34a2393bb44142e",
+            "id": "b06c7edb7279f7b3",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -95,7 +101,7 @@
             }
           },
           {
-            "id": "7b55cf23085505ad",
+            "id": "e7d78f8dc8c0790d",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -115,18 +121,36 @@
       }
     ],
     "direction": "horizontal",
-    "width": 288.078125
+    "width": 300
   },
   "right": {
-    "id": "c25d59f363de0017",
+    "id": "269c7a0262f8b799",
     "type": "split",
     "children": [
       {
-        "id": "05048378f5cdb68e",
+        "id": "087207ddd76fa4af",
         "type": "tabs",
         "children": [
           {
-            "id": "82e16e8204e136ee",
+            "id": "15c67821294eebab",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1fbbbe141a885cbc",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -141,12 +165,11 @@
             }
           },
           {
-            "id": "fd2368f395de2c2b",
+            "id": "ea247e2080c2f5a4",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -154,28 +177,8 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "61f1c54cff9f68f2",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "Terra-Oblivia/Characters/Constructs/Raldonn.md",
-                "collapseAll": true,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": true,
-                "searchQuery": "",
-                "backlinkCollapsed": true,
-                "unlinkedCollapsed": false
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -187,19 +190,20 @@
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
+      "bases:Create new base": false,
       "obsidian-kanban:Create new board": false,
       "homepage:Open homepage": false,
-      "obsidian-git:Open Git source control": false,
       "obsidian-excalidraw-plugin:New drawing": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-git:Open Git source control": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
-      "bases:Create new base": false,
-      "templater-obsidian:Templater": false,
       "calendarium:Open Calendarium": false
     }
   },
+<<<<<<< HEAD
   "active": "8459b2140b3737f9",
   "lastOpenFiles": [
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
@@ -234,29 +238,56 @@
     "Terra-Oblivia/Characters/Mortals/Flukosh.md",
     "z Images/Shajalkhia-1796610475765.webp",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
+=======
+  "active": "6cbf216d0da44c7f",
+  "lastOpenFiles": [
+    "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
+    "Terra-Oblivia/Characters/Mortals/Agu.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Dashboard.md",
+    "Templates/Sessions/Session Prep Template.md",
+    "Templates/Sessions/Session Note Template.md",
+>>>>>>> origin/Main
     "Templates/Sessions",
+    "z Images/Shajalkhia-1796610475765.webp",
+    "z Images/Nyra-1796613743959.webp",
+    "z Images/CoK Session 3 Prep-1796667447721.webp",
+    "z Images/CoK Session 3 Prep-1796616610329.webp",
+    "z Images/Akacita-1796669017556.webp",
+    "Templates/Locations/5 Room Dungeon Template.md",
+    "Templates/Encounters/Chromatic Dragons Lair Encounter.md",
+    "Templates/Encounters/Exploration Encounter Template.md",
+    "Templates/Encounters/City or Town Guard Encounter.md",
+    "Templates/Encounters/Blank Encounter Template.md",
+    "Templates/Encounters/Bandit Encounter.md",
+    "Templates/Encounters",
+    "Terra-Oblivia/Species/Monsters/The Grim.md",
     "z Images/The Grim-1796601300149.webp",
+    "Terra-Oblivia/Characters/Mortals/Flukosh.md",
     "z Images/The Grim-1796601165941.webp",
-    "z Images/The Feathered Crown Company-1796594362876.webp",
-    "z Images/The Feathered Crown Company-1796594356294.webp",
-    "z Images/The Feathered Crown Company-1796594350285.webp",
     "Terra-Oblivia/Species/Monsters",
-    "Terra-Oblivia/Rules and Resources",
+    "Terra-Oblivia/Characters/Mortals/Marosh the Spotted.md",
+    "z Images/Marosh the Spotted-1796600299567.webp",
+    "Terra-Oblivia/Characters/Mortals/Parosh White-Pelt.md",
+    "z Images/Parosh White-Pelt-1796600244656.webp",
+    "z Images/Agu-1796600184587.webp",
+    "Terra-Oblivia/Species/Monsters/Netherserpents.md",
+    "Terra-Oblivia/Species/Mortal Ancestries.md",
+    "Terra-Oblivia/Species/Dragons.md",
+    "Terra-Oblivia/Magic/Celestial Gold.md",
+    "Terra-Oblivia/Religion/Terra-Oblivia Spirits.md",
+    "Terra-Nova/Bestiary/Celestials/Spirits.md",
+    "Terra-Oblivia/Characters/Gods/Aevarus.md",
+    "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
     "Terra-Oblivia/Groups/Companies",
-    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
     "GM Tools",
+    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping",
-    "Terra-Oblivia/Characters/Constructs",
-    "Terra-Oblivia/Scratch/Reshaping Storyboard.canvas",
-    "Terra-Oblivia/Scratch/Order of Events.canvas",
-    "Terra-Oblivia/Geography/Terra-Oblivia Map (WIP).canvas",
-    "Terra-Oblivia/Groups/Governments/Ashkarad Government.canvas",
-    "Terra-Oblivia/Scratch/TO Workpad.canvas",
-    "Terra-Oblivia/Reshaping WIP/Reshaping Workpad.canvas",
-    "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
-    "Arkfall/Arkfall Books/Arkfall - Lattice and Dust/Space Western Storyboard.canvas",
-    "Arkfall/Cosmology/Arkfall Map.canvas"
+    "Terra-Oblivia/Characters/Constructs"
   ]
 }

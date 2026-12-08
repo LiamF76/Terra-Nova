@@ -25,6 +25,7 @@
   "recentFilesStore": [
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+<<<<<<< HEAD
       "timestamp": 1796739712933
     },
     {
@@ -34,6 +35,25 @@
     {
       "filepath": "Dashboard.md",
       "timestamp": 1796738561555
+=======
+      "timestamp": 1796700302147
+    },
+    {
+      "filepath": "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
+      "timestamp": 1796700298953
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
+      "timestamp": 1796700298454
+    },
+    {
+      "filepath": "Terra-Oblivia/Characters/Mortals/Agu.md",
+      "timestamp": 1796700294394
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+      "timestamp": 1796700276101
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],
