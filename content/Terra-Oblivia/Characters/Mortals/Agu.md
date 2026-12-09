@@ -1,8 +1,10 @@
 ---
 publish: false
-title:
+title: Agu
 aliases:
+  - The Strongman
 tags:
+  - Terra-Oblivia
 Created: 2026-12-06
 ---
 

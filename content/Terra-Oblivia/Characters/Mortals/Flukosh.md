@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: Flukosh
 aliases:
   - The Ringmaster

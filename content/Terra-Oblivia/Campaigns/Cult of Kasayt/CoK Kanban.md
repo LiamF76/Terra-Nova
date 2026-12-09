@@ -15,7 +15,7 @@ tags:
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
 - [ ] Circus Encounter
-- [ ] [[Flukosh]]
+- [x] [[Flukosh]]
 - [ ] [[Agu]]
 - [ ] [[Parosh White-Pelt]]
 - [ ] [[Marosh the Spotted]]
