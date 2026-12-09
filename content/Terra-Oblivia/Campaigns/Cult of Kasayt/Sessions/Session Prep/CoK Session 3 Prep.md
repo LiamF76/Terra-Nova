@@ -40,9 +40,11 @@ For the first time in four hundred years, the Last Green Knight opens his eyes, 
 
 DM NOTE: The party is traveling south when they come across a lost horse, wandering the road aimlessly, it is well groomed and fed, meaning it belongs to someone and was lost.
 
-*Set the Scene*: TBD
+*Set the Scene*: The road ahead of you stretches south, and you are able to see the snow capped Sky-Cutter Peaks ahead, reaching so high they pierce the clouds, living up to their name. After fleeing from Iseul's glade you continued south, following her guidance towards the village of Orphan's Grove. You are nearly there. 
 
-TBD
+As you ride south towards your goal, another approaches. A horse with no rider, beautiful golden coat, well groomed, and saddled, but entirely alone. Its reins hang loose as it aimlessly walks opposite you on the road, and grazes occasionally.
+
+Down the road faint shouting can be heard.
 
 ---
 

@@ -65,6 +65,7 @@ tags:
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
 - [ ] [[Ghunn]]
+- [ ] [[Ungolaria]]
 - [ ] [[Shajalkhia]]
 
 
