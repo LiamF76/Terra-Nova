@@ -56,7 +56,7 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 *Set the Scene*: TBD
 
 TBD
-- **Caves of Ungol**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a flying beast.
+- **Caves of Ungol**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a twisted flying beast.
 - 
 
 *Loot*: Agu's Lucky Headband
