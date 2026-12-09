@@ -21,29 +21,30 @@ Created: 2026-12-06
 ---
 
 ## Voice
-How they speak/communicate
+Flukosh is theatrical and loud when working. He shouts and booms. When not working the circus Flukosh is kind and patient.
 
 > [!quote]
-> "Quote"
+> "Come one come all good people of the Triarch, let the Feathered Crown Company show you the wonders of Zarus! The brains, the brawn, and the beasts!"
 
 > [!quote]
-> "Quote"
+> "Performance is art my friend. When I bring wonder to people, I free them from their worries, their pain. There is a cloud over this valley, I hope to help people see some sunlight."
 
 ---
 
 ## Description
-Physical forms and appearance
+5'3 Birdfolk, resembles a crow. He wears ornate silk clothes and a head covering. 
 
 ---
 
 ## Important Info
-- Domain/role
-- Origin, purpose, or key lore
-- Relationships or cosmological significance
-- 
+- Member of [[The Feathered Crown Company]]
 
 ---
 
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+<!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+- [[The Feathered Crown Company]]
+
+<!-- SerializedQuery END -->
