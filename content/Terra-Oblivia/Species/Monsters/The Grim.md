@@ -2,7 +2,7 @@
 publish: false
 title: The Grim
 aliases:
-  - Shadow Drake
+  - Fell Drake
   - Old Grim
 tags:
   - Terra-Oblivia
@@ -15,7 +15,7 @@ Created: 2026-12-06
 
 The Grim haunts the lowest halls of Basilisk Stone, said to guard a treasure ancient Pilgrim Knights hid so no man would wield it. The Pilgrim Knights often refer to it as *'The Grim'* or *'Old Grim'*.
 
-The Grim is a Shadow Drake, a mutant spawn of Kasayt twisted by his dark magics. It was captured by Pilgrim Knights in ancient times, and trapped beneath the castle to guard their secrets.
+The Grim is a [[Fell Drakes|Fell Drake]], a mutant spawn of Kasayt twisted by his dark magics. It was captured by Pilgrim Knights in ancient times, and trapped beneath the castle to guard their secrets.
 
 ---
 

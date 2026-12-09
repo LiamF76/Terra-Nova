@@ -49,13 +49,15 @@ TBD
 ## The Traveling Circus
 #### **Social Encounter**
 
-DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. 
+DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. They are headed north while the party heads south.
 Agu dropped his lucky headband down a very small crevice, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
 The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". They can give clear directions to the cave, it's down the road and through some woods about half a day's ride. (The Caves of Ungol)
 
 *Set the Scene*: TBD
 
 TBD
+- **Caves of Ungol**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a flying beast.
+- 
 
 *Loot*: Agu's Lucky Headband
 
@@ -100,6 +102,21 @@ TBD
 DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destroying it.
 
 *Set the Scene*: TBD
+
+---
+
+## The Caves of Ungol
+#### **Encounter Type**
+
+DM NOTE: Describe the encounter / overview of the setting
+
+*Set the Scene*: TBD
+
+TBD
+
+**Enemies**: 
+
+*Loot*: 
 
 ---
 
