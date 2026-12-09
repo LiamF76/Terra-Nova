@@ -1,0 +1,81 @@
+---
+publish: false
+title:
+aliases:
+tags:
+Created: 2026-12-09
+---
+
+Brainstorm:
+- former Green Knight watchtower
+- the tower is connected to a Heartwood Tree, a sacred magical tree.
+- An iron obelisk driven through the tower's foundation into the old grove's Heartwood
+- The entire ruin is haunted by corrupted living plants, brambles and thorns left behind by the Heartwood tree Guardian
+- This obelisk corrupted the tower's guardian, making it violent, its spawn wander the tower ruins and surrounding area
+- BOSS: Heartwood Guardian, corrupted by the iron obelisk
+- ENTRANCE GUARDIAN: bramble knights, living thorns that have infested armor remains of Green Knights.
+- Salt Puzzle: Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
+- 
+
+## TBD
+#### **Room 1: Entrance Guardian**
+
+DM NOTE: Describe the encounter / overview of the room
+
+*Set the Scene*: TBD
+
+TBD
+
+**Enemies**: 
+
+---
+
+## TBD
+#### **Room 2: Puzzle or Roleplaying Challenge**
+
+DM NOTE: Describe the encounter / overview of the room
+
+*Set the Scene*: TBD
+
+TBD
+
+---
+
+## TBD
+#### **Room 3: Trick or Setback**
+
+DM NOTE: Describe the encounter / overview of the room
+
+*Set the Scene*: TBD
+
+TBD
+
+---
+
+## TBD
+#### **Room 4: Climax, Big Battle**
+
+DM NOTE: Describe the encounter / overview of the room
+
+*Set the Scene*: TBD
+
+TBD
+
+**Enemies**: 
+
+---
+
+## TBD
+#### **Room 5: Reward, Revelation, Plot Twist**
+
+DM NOTE: Describe the encounter / overview of the room
+
+*Set the Scene*: TBD
+
+TBD
+
+---
+
+## Links
+
+<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->

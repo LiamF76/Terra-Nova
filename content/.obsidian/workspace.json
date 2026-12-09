@@ -49,9 +49,23 @@
               "icon": "lucide-trello",
               "title": "CoK Kanban"
             }
+          },
+          {
+            "id": "a10ff652e33a1165",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sprout's Eye Tower"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -100,7 +114,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 288.078125
+    "width": 288.078125,
+    "collapsed": true
   },
   "right": {
     "id": "c25d59f363de0017",
@@ -185,11 +200,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "5af9b7ac04facbf8",
+  "active": "a10ff652e33a1165",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Parosh White-Pelt.md",
     "Terra-Oblivia/Characters/Mortals/Flukosh.md",
     "Terra-Oblivia/Characters/Mortals/Agu.md",
@@ -218,7 +234,6 @@
     "Terra-Oblivia/Characters/Mortals/Chim.md",
     "z Images/Nyra-1796613743959.webp",
     "Terra-Oblivia/Characters/Mortals/Yekril.md",
-    "Terra-Oblivia/Characters/Mortals/Sana Black-Sky.md",
     "z Images/Shajalkhia-1796610475765.webp",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Templates/Sessions",
