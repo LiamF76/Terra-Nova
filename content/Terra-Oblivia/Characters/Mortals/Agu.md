@@ -21,13 +21,13 @@ Created: 2026-12-06
 ---
 
 ## Voice
-How they speak/communicate
+Agu is quiet, speaks slowly, and is a careful listener. He rarely raises his voice or even makes his presence known verbally, allowing his strength to do the talking.
 
 > [!quote]
-> "Quote"
+> "I can lift over ten times my body weight. I don't weigh very much."
 
 > [!quote]
-> "Quote"
+> "Flukosh sets em up, and I knock em down, then I pick em up and throw em around."
 
 ---
 
