@@ -17,8 +17,6 @@ tags:
 - [ ] Circus Encounter
 - [x] [[Flukosh]]
 - [x] [[Agu]]
-- [ ] [[Parosh White-Pelt]]
-- [ ] [[Marosh the Spotted]]
 - [ ] Troll Encounter
 - [ ] troll bridge battlemap
 - [ ] Statue Encounter
@@ -67,7 +65,7 @@ tags:
 
 ## Dungeons
 
-- [ ] Sprout's Eye Tower
+- [ ] [[Sprout's Eye Tower]]
 	- Green Knights tower ruins
 - [ ] [[The Caves of Ungol]]
 	- Acolyte Cultists found fragment of Stone King
@@ -140,6 +138,8 @@ tags:
 - [x] Pick music for Finch dream
 - [x] [[Iseul]]
 - [x] [[Twig]]
+- [ ] [[Parosh White-Pelt]]
+- [ ] [[Marosh the Spotted]]
 
 %% kanban:settings
 ```
