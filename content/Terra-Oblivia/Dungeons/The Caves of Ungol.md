@@ -7,7 +7,7 @@ tags:
 Created: 2026-12-08
 ---
 Brainstorm:
-- ENTRANCE: Big cave, Fell Beast, a couple cultists, Ungalar (spider spirit) trapped in a cage, can be freed
+- ENTRANCE: Big cave, Fell Beast, a couple cultists, Ungalar (spider spirit) trapped in a cage, can be freed. Add elevation, big cave room.
 - 
 
 ## TBD
