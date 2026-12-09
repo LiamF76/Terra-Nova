@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: Agu
 aliases:
   - The Strongman
@@ -32,15 +32,12 @@ Agu is quiet, speaks slowly, and is a careful listener. He rarely raises his voi
 ---
 
 ## Description
-Physical forms and appearance
+6'1 Beastfolk Ape. Agu has pure white fur and pinkish red skin. He wears a moldd bronze belt and gauntlets. 
 
 ---
 
 ## Important Info
-- Domain/role
-- Origin, purpose, or key lore
-- Relationships or cosmological significance
-- 
+- Member of [[The Feathered Crown Company]]
 
 ---
 
