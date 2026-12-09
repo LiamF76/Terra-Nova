@@ -48,13 +48,9 @@ tags:
 
 ## future prep
 
-- [ ] [[The Caves of Ungol]]
-	- Acolyte Cultists found fragment of Stone King
-	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
 - [ ] [[Nyra]]
 - [ ] [[Julian Blackthorn]]
 - [ ] [[Ruman Castor]]
-- [ ] [[Woodland Rest]]
 - [ ] [[Amory Tau]]
 - [ ] Vial of Nightsong
 	- magical item, bottle of shadows that can make its wielder invisible
@@ -67,6 +63,15 @@ tags:
 - [ ] [[Ghunn]]
 - [ ] [[Ungolaria]]
 - [ ] [[Shajalkhia]]
+
+
+## Dungeons
+
+- [ ] Green Knights Watchtower
+- [ ] [[The Caves of Ungol]]
+	- Acolyte Cultists found fragment of Stone King
+	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
+- [ ] [[Woodland Rest]]
 
 
 ## The Old Kingdom
@@ -137,6 +142,6 @@ tags:
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false,false,false]}
 ```
 %%
