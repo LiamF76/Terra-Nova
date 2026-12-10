@@ -53,7 +53,7 @@ Down the road faint voices can be heard.
 
 DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. They are headed north while the party heads south. Only Flukosh and Agu are there, the cat twins are already in Citadel.
 Agu dropped his lucky headband down a very small crevice, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
-The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". They can give clear directions to the cave, it's down the road and through some woods about half a day's ride. (The Caves of Ungol)
+The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". (The Caves of Ungol)
 
 *Set the Scene*: TBD
 
