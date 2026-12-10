@@ -20,7 +20,6 @@ tags:
 - [ ] Troll Encounter
 - [ ] troll bridge battlemap
 - [ ] Statue Encounter
-- [ ] [[Akacita]]
 
 
 ## Party Threads
@@ -140,6 +139,7 @@ tags:
 - [x] [[Twig]]
 - [ ] [[Parosh White-Pelt]]
 - [ ] [[Marosh the Spotted]]
+- [ ] [[Akacita]]
 
 %% kanban:settings
 ```
