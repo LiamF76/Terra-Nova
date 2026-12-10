@@ -15,14 +15,11 @@ tags:
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
 - [ ] Circus Encounter
-- [ ] [[Flukosh]]
-- [ ] [[Agu]]
-- [ ] [[Parosh White-Pelt]]
-- [ ] [[Marosh the Spotted]]
+- [x] [[Flukosh]]
+- [x] [[Agu]]
 - [ ] Troll Encounter
 - [ ] troll bridge battlemap
 - [ ] Statue Encounter
-- [ ] [[Akacita]]
 
 
 ## Party Threads
@@ -48,13 +45,9 @@ tags:
 
 ## future prep
 
-- [ ] [[The Caves of Ungol]]
-	- Acolyte Cultists found fragment of Stone King
-	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
 - [ ] [[Nyra]]
 - [ ] [[Julian Blackthorn]]
 - [ ] [[Ruman Castor]]
-- [ ] [[Woodland Rest]]
 - [ ] [[Amory Tau]]
 - [ ] Vial of Nightsong
 	- magical item, bottle of shadows that can make its wielder invisible
@@ -65,7 +58,18 @@ tags:
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
 - [ ] [[Ghunn]]
+- [ ] [[Ungolaria]]
 - [ ] [[Shajalkhia]]
+
+
+## Dungeons
+
+- [ ] [[Sprout's Eye Tower]]
+	- Green Knights tower ruins
+- [ ] [[The Caves of Ungol]]
+	- Acolyte Cultists found fragment of Stone King
+	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
+- [ ] [[Woodland Rest]]
 
 
 ## The Old Kingdom
@@ -133,9 +137,12 @@ tags:
 - [x] Pick music for Finch dream
 - [x] [[Iseul]]
 - [x] [[Twig]]
+- [ ] [[Parosh White-Pelt]]
+- [ ] [[Marosh the Spotted]]
+- [ ] [[Akacita]]
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false,false,false]}
 ```
 %%

@@ -24,12 +24,33 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
+<<<<<<< HEAD
       "filepath": "Dashboard.md",
       "timestamp": 1796861599578
     },
     {
       "filepath": "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
       "timestamp": 1796861599146
+=======
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+      "timestamp": 1796858207794
+    },
+    {
+      "filepath": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+      "timestamp": 1796848003029
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+      "timestamp": 1796837897686
+    },
+    {
+      "filepath": "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
+      "timestamp": 1796827456123
+    },
+    {
+      "filepath": "Terra-Oblivia/Characters/Mortals/Parosh White-Pelt.md",
+      "timestamp": 1796781427234
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],
