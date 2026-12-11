@@ -1,13 +1,22 @@
 {
 	"nodes":[
+		{"id":"e1a844098f907a7f","x":-140,"y":-112,"width":189,"height":124,"type":"text","text":"Sprout's Eye Tower\n- Green Knights lore / ruin"},
 		{"id":"82f8d947c18b7c56","x":-300,"y":-80,"width":101,"height":60,"type":"text","text":"Citadel"},
-		{"id":"e1a844098f907a7f","x":-140,"y":-80,"width":189,"height":60,"type":"text","text":"Sprout's Eye Tower"},
-		{"id":"44c9d9b6716b568b","x":100,"y":-80,"width":161,"height":60,"type":"text","text":"Caves of Ungol"},
-		{"id":"0d05ba38942ac22f","x":320,"y":-80,"width":164,"height":60,"type":"text","text":"Orphan's Grove"}
+		{"id":"44c9d9b6716b568b","x":120,"y":-120,"width":161,"height":209,"type":"text","text":"Caves of Ungol\n- first encounter with Kasayt / Sana"},
+		{"id":"0d05ba38942ac22f","x":320,"y":-120,"width":164,"height":154,"type":"text","text":"Orphan's Grove\n- Meet Julian and Forge-Seeker"},
+		{"id":"1f340b945f495dd8","x":560,"y":-204,"width":250,"height":154,"type":"text","text":"The Silver Temple\n- Kasayt minions / Seeker sends them for material"},
+		{"id":"f1cac9fedc08dfe3","x":560,"y":12,"width":250,"height":124,"type":"text","text":"The Promise Gate\n- Path to Basilisk Stone / Julian sends them"},
+		{"id":"834487eb07489d8b","x":920,"y":-120,"width":250,"height":184,"type":"text","text":"Orphan's Grove\n- attacked by Sana / minions, party escape to Basilisk Stone (Can't win fight)"}
 	],
 	"edges":[
 		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
-		{"id":"8809cf9ba1136aef","fromNode":"e1a844098f907a7f","fromSide":"right","toNode":"44c9d9b6716b568b","toSide":"left"},
-		{"id":"7b90696e583f9ee4","fromNode":"44c9d9b6716b568b","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"}
+		{"id":"4b0e32bc9cacb984","fromNode":"0d05ba38942ac22f","fromSide":"right","toNode":"1f340b945f495dd8","toSide":"left"},
+		{"id":"14dde43169fde0ad","fromNode":"e1a844098f907a7f","fromSide":"right","toNode":"44c9d9b6716b568b","toSide":"left"},
+		{"id":"e074cd887ebf644c","fromNode":"44c9d9b6716b568b","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"},
+		{"id":"0ed33c8853eb2ece","fromNode":"0d05ba38942ac22f","fromSide":"right","toNode":"f1cac9fedc08dfe3","toSide":"left"},
+		{"id":"807672d6ee28ff41","fromNode":"1f340b945f495dd8","fromSide":"right","toNode":"f1cac9fedc08dfe3","toSide":"right"},
+		{"id":"6aeacb78d85b9944","fromNode":"f1cac9fedc08dfe3","fromSide":"right","toNode":"1f340b945f495dd8","toSide":"right"},
+		{"id":"bf0c49cd7828c820","fromNode":"1f340b945f495dd8","fromSide":"right","toNode":"834487eb07489d8b","toSide":"left"},
+		{"id":"00a25d9f81b094e3","fromNode":"f1cac9fedc08dfe3","fromSide":"right","toNode":"834487eb07489d8b","toSide":"left"}
 	]
 }
