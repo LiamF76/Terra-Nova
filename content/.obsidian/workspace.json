@@ -74,8 +74,8 @@
               "state": {
                 "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Act 1 Pointcrawl.canvas",
                 "viewState": {
-                  "x": 597.7167070694842,
-                  "y": 49.492052777182536,
+                  "x": 382.3198281222602,
+                  "y": 6.585034265651927,
                   "zoom": -0.5
                 }
               },
@@ -84,7 +84,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -218,10 +218,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "677d80e3d1156f6e",
+  "active": "ee421cd1ae92a443",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
     "Terra-Nova/Campaigns/The Valley of Broken Oaths/TVBO Pointcrawl Map.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
