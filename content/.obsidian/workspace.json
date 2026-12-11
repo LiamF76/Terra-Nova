@@ -51,6 +51,23 @@
             }
           },
           {
+            "id": "9c407d01ec58036c",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 285,
+                  "y": -11.5,
+                  "zoom": -0.35781788201065184
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
+            }
+          },
+          {
             "id": "677d80e3d1156f6e",
             "type": "leaf",
             "pinned": true,
@@ -201,10 +218,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "677d80e3d1156f6e",
+  "active": "9c407d01ec58036c",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/The First Flame.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/The Burning Throne.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/Ember of the Gods.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/Shadow of Wings.md",
+    "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Characters/Mortals/Sana Black-Sky.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
@@ -214,7 +237,6 @@
     "Terra-Oblivia/Campaigns/Cult of Kasayt/The Acolyte Character Analysis.md",
     "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "z Images/The Acolyte-1796998989192.webp",
-    "Dashboard.md",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "z Images/Fell Drakes-1796952482282.webp",
@@ -233,10 +255,6 @@
     "Terra-Oblivia/Species/Monsters/The Grim.md",
     "Terra-Oblivia/Rules and Resources/Languages.md",
     "Terra-Oblivia/Characters/Spirits/Akacita.md",
-    "Templates/Sessions/Session Prep Template.md",
-    "Terra-Oblivia/Characters/Dragons/Kasayt.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Tales from the Valley/The King of Seven.md",
     "z Images/Akacita-1796669017556.webp",
     "z Images/CoK Session 3 Prep-1796667447721.webp",
     "z Images/CoK Session 3 Prep-1796616610329.webp",

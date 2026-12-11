@@ -36,6 +36,8 @@ tags:
 
 ## Cult Threads
 
+- [ ] Lore book entires from defeating Aspects / Followers
+	- [[Terra-Oblivia Lore Books Kanban]]
 - [ ] [[The Acolyte]]
 - [ ] [[Bellum Grail]]
 - [ ] [[Sana Black-Sky]]

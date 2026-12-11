@@ -14,6 +14,14 @@ tags:
 - [ ] [[Rebirth, Death, and the Hours after Eternity]]
 
 
+## The Acolyte: Blessed to Burn
+
+- [x] [[The First Flame]]
+- [x] [[Shadow of Wings]]
+- [x] [[Ember of the Gods]]
+- [x] [[The Burning Throne]]
+
+
 ## Tales from the Valley
 
 - [ ] triarch general lorebook
@@ -39,14 +47,6 @@ tags:
 - [ ] [[O' Mother Mine]]
 - [ ] [[Scarlett Admonition]]
 - [ ] [[The Garden]]
-
-
-## The Acolyte: Blessed to Burn
-
-- [x] [[The First Flame]]
-- [x] [[Shadow of Wings]]
-- [x] [[Ember of the Gods]]
-- [x] [[The Burning Throne]]
 
 
 ## Sand from the Hourglass
