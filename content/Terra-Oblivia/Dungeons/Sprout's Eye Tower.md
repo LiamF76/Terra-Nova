@@ -26,7 +26,7 @@ DM NOTE: Fight, first floor of the tower. Bramble Knights and Bramble Wolves
 
 TBD
 
-**Enemies**: 
+**Enemies**: 4x [Bramble Wolf (Wolf Skeleton)](https://2e.aonprd.com/Monsters.aspx?ID=4546)
 
 ---
 
