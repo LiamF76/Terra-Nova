@@ -67,21 +67,24 @@
             }
           },
           {
-            "id": "cf349ef41b085aad",
+            "id": "ee421cd1ae92a443",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
-                "mode": "source",
-                "source": false
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 597.7167070694842,
+                  "y": 49.492052777182536,
+                  "zoom": -0.5
+                }
               },
-              "icon": "lucide-file",
-              "title": "The Acolyte"
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -215,15 +218,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "cf349ef41b085aad",
+  "active": "677d80e3d1156f6e",
   "lastOpenFiles": [
-    "Terra-Nova/Campaigns/The Valley of Broken Oaths/TVBO Pointcrawl Map.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Act 1 Pointcrawl.canvas",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
+    "Terra-Nova/Campaigns/The Valley of Broken Oaths/TVBO Pointcrawl Map.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/The Acolyte Character Analysis.md",
     "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
     "z Images/The Acolyte-1796998989192.webp",
     "Dashboard.md",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
@@ -253,7 +256,6 @@
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/The Triarch.md",
     "z Images/CoK Session 3 Prep-1796616610329.webp",
     "Templates/Locations/5 Room Dungeon Template.md",
-    "Templates/Encounters/Blank Encounter Template.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Templates/Sessions",
     "Terra-Oblivia/Species/Monsters",
