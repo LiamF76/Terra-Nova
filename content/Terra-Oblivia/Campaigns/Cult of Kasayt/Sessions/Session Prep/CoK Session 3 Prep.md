@@ -119,6 +119,12 @@ The path leads to a tower, and a wide area where no plants or life grows. Someth
 
 *Set the Scene*: TBD
 
+**The Statue**:
+- 
+
+**The Bramble Wall**:
+- 
+
 ---
 
 ## Links
