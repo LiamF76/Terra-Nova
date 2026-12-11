@@ -14,7 +14,7 @@ tags:
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
-- [ ] Circus Encounter
+- [x] Circus Encounter
 - [x] [[Flukosh]]
 - [x] [[Agu]]
 - [ ] Troll Encounter
