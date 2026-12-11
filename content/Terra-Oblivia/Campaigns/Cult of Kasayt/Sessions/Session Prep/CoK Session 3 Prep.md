@@ -58,8 +58,12 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 *Set the Scene*: TBD
 
 **[[Flukosh]]**
+- Tea: It is traditional in Zarus to offer a tea by the road when you meet travelers. Flukosh has a fine black tea he offers to share
 - **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a twisted flying beast. ([[Sana Black-Sky]]) They can give clear directions to the cave, it's down the road about about one day's ride and through the forest.
-- 
+- Tales from the Circus
+	- Performed for the Sultans of Miracle Cove, they were the kindest rulers Flukosh has ever met. One of them gifted Agu with his enchanted gauntlets
+	- Once visited the ancient throne of the Lazuran. The ancient mythical hero who stories say discovered the continent of Zarus, and taught the beasts to speak as mortals did. They say his skin was solid gold and he could fly like an eagle.
+	- Once were contracted for a joint performance with an acrobat, the acrobat had pale skin and wore a mask, and performed to strange music from the Abyss.
 
 **[[Agu]]**
 - Lost his horse (from last encounter)
@@ -105,7 +109,7 @@ TBD
 ## Statue of the Green Mother
 #### **Exploration Encounter**
 
-DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destroying it.
+DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destroying it. The shrine is backed by a wall of brambles, and when doing some interaction with it, the brambles open to reveal a path, the path leads to a tower, and a wide area where no plants or life grows.
 
 *Set the Scene*: TBD
 
@@ -116,8 +120,9 @@ DM NOTE: green knights statue of a mother in robes of moss. This statue shows th
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[The Feathered Crown Company]]
-- [[Akacita]]
-- [[The Acolyte]]
-- [[Kasayt]]
+- [[Flukosh]]
+- [[The Caves of Ungol]]
+- [[Sana Black-Sky]]
+- [[Agu]]
 
 <!-- SerializedQuery END -->

@@ -20,7 +20,7 @@ Brainstorm:
 ## TBD
 #### **Room 1: Entrance Guardian**
 
-DM NOTE: Describe the encounter / overview of the room
+DM NOTE: Fight, first floor of the tower. Bramble Knights and Bramble Wolves
 
 *Set the Scene*: TBD
 
