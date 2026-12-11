@@ -44,7 +44,7 @@ DM NOTE: The party is traveling south when they come across a lost horse, wander
 
 **CHOOSE A PATH**: There are two roads south to Orphan's Grove, you'll reach the fork in the road in a day's ride.
 - *Path 1, Gorion's Road*: An ancient path originally carved by giants, through the southern hills to Orphan's Grove. These hills are known for Ashkari raiders who enter through the mountains, but it is much faster than going around the hills. 
-- *Path 2, The Weeping Fen*: 
+- *Path 2, The Weeping Fen*: A road through a bog. Takes days longer than the mountains. No raiders, as the Ashkari are afraid of the Spirits that live in the swamp. There is dangerous environmental conditions like leeches, heavy fog, bad water, and more.
 
 As you ride south towards your goal, another approaches. A horse with no rider, beautiful golden coat, well groomed, and saddled, but entirely alone. Its reins hang loose as it aimlessly walks opposite you on the road, and grazes occasionally.
 
