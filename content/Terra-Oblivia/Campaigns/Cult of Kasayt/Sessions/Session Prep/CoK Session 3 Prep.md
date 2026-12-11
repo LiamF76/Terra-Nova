@@ -117,13 +117,31 @@ DM NOTE: Troll had a small treasure cave beneath the bridge.
 DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destroying it. The shrine is backed by a wall of brambles, and when doing some interaction with it, the brambles open to reveal a path. 
 The path leads to a tower, and a wide area where no plants or life grows. Something about the tower calls to Bael, a memory from his past, and the name of his wife, Cassandra.
 
-*Set the Scene*: TBD
+*Set the Scene*: Past the bridge, the road disappears into thorn and shadow. There's a thin gap in the thicket that's easy to miss if you aren't looking for it. Beyond it is a small clearing, quiet in a way the rest of the forest is not. Moss covers everything like a thick green carpet. In the center of the clearing, on a low pedestal of cracked stone, stands a woman.
+
+She's carved from pale stone and stands taller than most men. Moss drapes over her shoulders and falls to her feet in long green folds, like robes. Her head is bowed and her arms are lowered, palms open and turned outward, as though offering something or welcoming someone home. Her face is calm and patient. Small white flowers grow in the hollows of her eyes.
+
+Behind her, a wall of brambles rises higher than any rider. It's dense, black, and thorned, and it curls around the clearing like a cupped hand.
 
 **The Statue**:
-- 
+- **The moss robes** aren't random growth. They hang in deliberate folds and grow only where cloth would be. Nature has been tending this statue for centuries.
+- **The pedestal inscription** is under the moss and becomes legible if someone clears it away. It's in old Common or Celestial: _"What the Mother gives, the Knight protects. What the Knight protects, the Mother restores."_ A Religion or Society check recognizes it as a Green Knights creed about balance: knights as shepherds, not conquerors.
+- **Old offerings** are scattered at her feet, buried in moss: a rusted spur, a child's carved acorn, a dried wreath. People once came here to pray. A successful Perception check finds them.
+- **A feather-shaped notch** is set into the base, between her feet. The Silver Knife from under the bridge fits it perfectly. A Green Knight's feather dagger would have been the key here (see the Bramble Wall).
+- **Bael's memory** (consider passing this as a note): _A statue just like this one. Smoke in the air. His own boot slamming into her chest, the stone toppling, her face cracking against the floor. Someone behind him laughing. Then nothing._ Don't explain it. Let it sit with him.
 
 **The Bramble Wall**:
-- 
+- **Description:** The thorns are as long as fingers and black as iron. Cutting or burning it doesn't work. Every cut branch regrows within moments, and fire smolders out against green wood that won't catch.
+- **How it opens (pick one, or let several work):**
+    - **The key:** Slide the Silver Knife into the notch in the pedestal. This is the cleanest option, and it rewards them for looting the bridge.
+    - **The offering:** Place something living in her open palms, such as a flower, a seed, or a drop of blood freely given.
+    - **The creed:** Speak the inscription aloud, or swear to protect something.
+    - **Bael:** If Bael kneels or touches the statue with genuine remorse, the brambles answer him, even though he can't explain why.
+- **When it opens:** The brambles shudder. With a sound like a long exhale, the thorns pull back and the branches unknot, peeling apart to open a narrow path. The white flowers in the statue's eyes slowly close.
+
+The ground ahead is grey and dead, a wide circle of bare, cracked earth where nothing grows. No grass, no moss, not even a weed between the stones. The air is still and dry, and the edge of the circle is as sharp as if someone had drawn it with a blade. In its center stands the remains of a tower, lain low and in ruins. Ivy has climbed toward it from every direction and stopped dead at the edge of the circle, as though afraid to go any further.
+
+That is where we end tonight's session!
 
 ---
 
