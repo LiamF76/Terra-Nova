@@ -13,10 +13,10 @@ Brainstorm:
 - An iron obelisk driven through the tower's foundation into the old grove's Heartwood
 - The entire ruin is haunted by corrupted living plants, brambles and thorns left behind by the Heartwood tree Guardian
 - This obelisk corrupted the tower's guardian, making it violent, its spawn wander the tower ruins and surrounding area
-- BOSS: Heartwood Guardian, corrupted by the iron obelisk
-- ENTRANCE GUARDIAN: bramble knights, living thorns that have infested armor remains of Green Knights.
-- Salt Puzzle: Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
-- LOOT: 'Vial of Nightsong', magic item for rogues, note sure what it does yet
+- **BOSS:** Heartwood Guardian, corrupted by the iron obelisk
+- **ENTRANCE GUARDIAN:** bramble knights, living thorns that have infested armor remains of Green Knights.
+- **Salt Puzzle:** Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
+- **LOOT:** 'Vial of Nightsong', magic item for rogues, note sure what it does yet
 - 
 
 ## TBD
