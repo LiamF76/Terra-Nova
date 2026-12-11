@@ -85,9 +85,9 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 
 DM NOTE: fight against a troll at a bridge, classic fantasy, beneath bridge is a cave with monster pets the troll had and a little treasure trove
 
-*Set the Scene*: TBD
+*Set the Scene*: The road winds south until it comes to a mossy and rickety old bridge. It hangs over a shallow river with a small rugged cliff on either bank. The water flows gently across your path. A foul smell drifts upwards to you from beneath the bridge. 
 
-TBD
+Opposite you across the bridge sits a very large creature! Covered in green like the bridge is a large Troll, its right arm shielded by makeshift wooden armor, its left hardened like stone, and skulls hanging from its belt. It has massive fangs, and a horned head with chains hanging from its left ear like an earring. As you approach it bellows and charges you! Roll initiative!
 
 **Enemies**: 1x [Ogre Warrior](https://2e.aonprd.com/Monsters.aspx?ID=3118)
 ![[CoK Session 3 Prep-1796616610329.webp|300]]
@@ -97,11 +97,9 @@ TBD
 ## Beneath the Bridge
 #### **Exploration Encounter**
 
-DM NOTE: Describe the encounter / overview of the setting
+DM NOTE: Troll had a small treasure cave beneath the bridge. 
 
-*Set the Scene*: TBD
-
-TBD
+*Set the Scene*: The smell of rot fills the cave, it is filled with bones and viscera, a makeshift bed of hay, and a large wooden chest with no lock.
 
 *Loot*: 
 - Map to Green Knights Watchtower (it's just past the bridge, through what looks like thorn bushes, not a long walk at all) There is a drawing of small glass vial labeled in fine handwriting *'The Vial of Nightsong'*. 
@@ -109,7 +107,7 @@ TBD
 	- The name Garael gives Bael a sense of deja vu
 	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
 - Golden Elk statue, worth 250GP (1ft tall)
-- A large bone that has spines and is hollow, looks like a dragon bone.
+- A large bone that has spines and is hollow, looks like a dragon bone, possible from a wing.
 
 ---
 
