@@ -42,9 +42,10 @@ DM NOTE: The party is traveling south when they come across a lost horse, wander
 
 *Set the Scene*: The road ahead of you stretches south, and you are able to see the snow capped Sky-Cutter Peaks ahead, reaching so high they pierce the clouds, living up to their name. After fleeing from Iseul's glade you continued south, following her guidance towards the village of Orphan's Grove. You are nearly there. 
 
-**CHOOSE A PATH**: There are two roads south to Orphan's Grove, you'll reach the fork in the road in a day's ride.
+**CHOOSE A PATH**: There are 3 paths south to Orphan's Grove, you'll reach the fork in the road in a day's ride.
 - *Path 1, Gorion's Road*: An ancient path originally carved by giants, through the southern hills to Orphan's Grove. These hills are known for Ashkari raiders who enter through the mountains, but it is much faster than going around the hills. 
 - *Path 2, The Weeping Fen*: A road through a bog. Takes days longer than the mountains. No raiders, as the Ashkari are afraid of the Spirits that live in the swamp. There is dangerous environmental conditions like leeches, heavy fog, bad water, and more.
+- *Path 3, Dagan's Pass*: Fastest path available. Once a dwarven mine but was abandoned when the silver resources ran out. Last word was that Pilgrim Knights had been using them to travel, but that there were small connections to Ungolaria's caves (dangerous Spider Spirit). Possible to quietly travel through without danger, but if you get noticed it could be deadly.
 
 As you ride south towards your goal, another approaches. A horse with no rider, beautiful golden coat, well groomed, and saddled, but entirely alone. Its reins hang loose as it aimlessly walks opposite you on the road, and grazes occasionally.
 
