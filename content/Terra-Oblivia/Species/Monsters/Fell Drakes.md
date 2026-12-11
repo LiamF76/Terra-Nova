@@ -10,7 +10,7 @@ Created: 2026-12-08
 
 # Fell Drakes
 
-| ![[Fell Drakes-1796778856754.webp\|400]] | ![[Fell Drakes-1796778895938.webp\|400]] |
+| ![[Fell Drakes-1796952482282.webp\|400]] | ![[Fell Drakes-1796778895938.webp\|400]] |
 | ---------------------------------------- | ---------------------------------------- |
 
 Fell Drakes are mutant [[Terra-Oblivia/Species/Dragons|Dragon]] spawn. They are born without parents, formed from Dragon magic, willower, and biological material by Alchemists or Wizards. [[Kasayt]] is the first and only Dragon known to have spawned Fell Drakes, having done so in an attempt to pass on his power before he was sealed.

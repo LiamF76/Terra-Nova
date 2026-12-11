@@ -53,12 +53,12 @@ Down the road faint voices can be heard.
 
 DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], on the road. They aren't currently performing but will be in Citadel for the Festival of Pax this winter. They are headed north while the party heads south. Only Flukosh and Agu are there, the cat twins are already in Citadel.
 Agu dropped his lucky headband down a very small crevice, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
-The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". They can give clear directions to the cave, it's down the road and through some woods about half a day's ride. (The Caves of Ungol)
+The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". (The Caves of Ungol)
 
 *Set the Scene*: TBD
 
 **[[Flukosh]]**
-- **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a twisted flying beast. ([[Sana Black-Sky]])
+- **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a twisted flying beast. ([[Sana Black-Sky]]) They can give clear directions to the cave, it's down the road about half a day's ride and through some woods.
 - 
 
 **[[Agu]]**
@@ -92,7 +92,7 @@ DM NOTE: Describe the encounter / overview of the setting
 TBD
 
 *Loot*: 
-- Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks) There is a drawing of small glass vial labeled in crude writing 'da treasure'. 
+- Map to Green Knights Watchtower (leads south, slight detour in the hills before the Cloud-Cutter Peaks) There is a drawing of small glass vial labeled in crude writing 'da treasure'.
 - [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"death to King Garael"*. Worth 900GP at least. It is a feather dagger of the Green Knights.
 	- The name Garael gives Bael a sense of deja vu
 	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]

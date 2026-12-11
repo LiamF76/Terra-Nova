@@ -35,7 +35,11 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 - Divination by entrails
 - Cast bones into fire
 	- bones crack in the fire, DM describes their meaning directly to the player
-	- 
+- DIVINING QUESTIONS
+	- Or the other question, would vaguely be the nature of my relationship/connection to Finch: "Is it better to be a small peace of heaven, or all of yourself?"
+	- One question is vaguely, “trust” in regards to Julian Blackthorn, Lysander Grave, and Iseul
+		- Yes, No, Yes
+- 
 
 ---
 
