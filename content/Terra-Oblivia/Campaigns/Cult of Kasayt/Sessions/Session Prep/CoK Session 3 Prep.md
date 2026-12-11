@@ -97,7 +97,7 @@ DM NOTE: Describe the encounter / overview of the setting
 TBD
 
 *Loot*: 
-- Map to Green Knights Watchtower (it's just past the bridge, through what looks like thorn bushes, not a long walk at all) There is a drawing of small glass vial labeled in fine handwriting 'The Vial of Nightsong'.
+- Map to Green Knights Watchtower (it's just past the bridge, through what looks like thorn bushes, not a long walk at all) There is a drawing of small glass vial labeled in fine handwriting *'The Vial of Nightsong'*. 
 - [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"death to King Garael"*. Worth 900GP at least. It is a feather dagger of the Green Knights.
 	- The name Garael gives Bael a sense of deja vu
 	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
