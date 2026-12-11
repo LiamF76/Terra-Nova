@@ -9,7 +9,7 @@
 		{"id":"2b356050d6b325d6","type":"text","text":"Dagan's Pass (DUNGEON)\n- ancient silver mine, potentially fatal if you roll poorly / get noticed","x":-220,"y":78,"width":250,"height":154},
 		{"id":"ca42fdc8c973baf0","type":"text","text":"Gorion's Road (BANDITS)\n- Hills with Ashkari raiders","x":-220,"y":-255,"width":250,"height":124},
 		{"id":"0d05ba38942ac22f","type":"text","text":"Orphan's Grove\n- Meet Julian and Forge-Seeker","x":320,"y":-100,"width":164,"height":154},
-		{"id":"44c9d9b6716b568b","type":"text","text":"Caves of Ungol\n- first encounter with Acolyte / Sana","x":140,"y":-127,"width":161,"height":209}
+		{"id":"44c9d9b6716b568b","type":"text","text":"Caves of Ungol (DUNGEON)\n- first encounter with Acolyte / Sana","x":140,"y":-139,"width":161,"height":233}
 	],
 	"edges":[
 		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
