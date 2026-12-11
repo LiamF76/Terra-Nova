@@ -55,7 +55,7 @@ DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], 
 Agu dropped his lucky headband down a very small crevice, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
 The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". (The Caves of Ungol)
 
-*Set the Scene*: TBD
+*Set the Scene*: Ahead on the road is a vibrant sight. A pair of Beastfolk, a crow and an pale ape, standing beside a horse with beautiful silk blankets and many implements along its saddle. They hate a small camp with a fire and a cooking pot, boiling water and giving off a distinct smell, something delicious. As you approach they wave and beckon you to come forward.
 
 **[[Flukosh]]**
 - Tea: It is traditional in Zarus to offer a tea by the road when you meet travelers. Flukosh has a fine black tea he offers to share

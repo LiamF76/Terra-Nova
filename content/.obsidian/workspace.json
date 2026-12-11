@@ -24,7 +24,7 @@
             }
           },
           {
-            "id": "72886d54b7286543",
+            "id": "e56a3cdc7b546a59",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -49,9 +49,39 @@
               "icon": "lucide-trello",
               "title": "CoK Kanban"
             }
+          },
+          {
+            "id": "1ef518d71560e93e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Acolyte"
+            }
+          },
+          {
+            "id": "677d80e3d1156f6e",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "CoK Session 3 Prep"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -185,13 +215,14 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "72886d54b7286543",
+  "active": "1ef518d71560e93e",
   "lastOpenFiles": [
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "z Images/Sprout's Eye Tower-1796958704388.webp",
+    "z Images/The Acolyte-1796998989192.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Dashboard.md",
+    "z Images/Sprout's Eye Tower-1796958704388.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "z Images/Fell Drakes-1796952482282.webp",
     "z Images/Fell Drakes-1796952466260.webp",

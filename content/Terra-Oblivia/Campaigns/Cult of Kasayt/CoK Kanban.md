@@ -47,7 +47,10 @@ tags:
 
 - [ ] [[Nyra]]
 - [ ] [[Julian Blackthorn]]
+	- fought Aspect of the Acolyte in ruins, went in with 2 other Pilgrim Knights (Kellan and Orwell), both died
 - [ ] [[Ruman Castor]]
+	- when introduced make him afraid of The Acolyte, going to Basilisk Stone to hide
+	- knows of the stone King, knows it is a demon God of ancient times, and that the Acolyte is looking for it probably to steal its power for Kasayt
 - [ ] [[Amory Tau]]
 - [ ] Vial of Nightsong
 	- magical item, bottle of shadows that can make its wielder invisible
