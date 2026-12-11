@@ -1,14 +1,15 @@
 {
 	"nodes":[
-		{"id":"0d05ba38942ac22f","type":"text","text":"Orphan's Grove\n- Meet Julian and Forge-Seeker","x":320,"y":-119,"width":164,"height":154},
 		{"id":"1f340b945f495dd8","type":"text","text":"The Silver Temple\n- Kasayt minions / Seeker sends them for material","x":560,"y":-224,"width":250,"height":154},
 		{"id":"f1cac9fedc08dfe3","type":"text","text":"The Promise Gate\n- Path to Basilisk Stone / Julian sends them","x":560,"y":0,"width":250,"height":124},
 		{"id":"834487eb07489d8b","type":"text","text":"Orphan's Grove\n- attacked by Sana / minions, party escape to Basilisk Stone (Can't win fight)","x":960,"y":-134,"width":250,"height":184},
-		{"id":"ca42fdc8c973baf0","x":0,"y":-181,"width":250,"height":124,"type":"text","text":"Gorion's Road\n- Hills with Ashkari raiders"},
-		{"id":"d25e7b0984b27f78","x":0,"y":1,"width":250,"height":124,"type":"text","text":"The Weeping Fen\n- Swamp with dangerous environment"},
 		{"id":"44c9d9b6716b568b","type":"text","text":"Caves of Ungol\n- first encounter with Kasayt / Sana","x":-240,"y":-131,"width":161,"height":209},
 		{"id":"e1a844098f907a7f","type":"text","text":"Sprout's Eye Tower\n- Green Knights lore / ruin","x":-480,"y":-88,"width":189,"height":124},
-		{"id":"82f8d947c18b7c56","type":"text","text":"Citadel","x":-640,"y":-56,"width":101,"height":60}
+		{"id":"82f8d947c18b7c56","type":"text","text":"Citadel","x":-640,"y":-56,"width":101,"height":60},
+		{"id":"d25e7b0984b27f78","type":"text","text":"The Weeping Fen\n- Swamp with dangerous environment","x":0,"y":-88,"width":250,"height":124},
+		{"id":"0d05ba38942ac22f","type":"text","text":"Orphan's Grove\n- Meet Julian and Forge-Seeker","x":320,"y":-103,"width":164,"height":154},
+		{"id":"ca42fdc8c973baf0","type":"text","text":"Gorion's Road\n- Hills with Ashkari raiders","x":0,"y":-227,"width":250,"height":124},
+		{"id":"2b356050d6b325d6","x":0,"y":51,"width":250,"height":154,"type":"text","text":"Dagan's Pass\n- ancient silver mine, potentially fatal if you roll poorly / get noticed"}
 	],
 	"edges":[
 		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
@@ -22,6 +23,7 @@
 		{"id":"304829a7f7115989","fromNode":"44c9d9b6716b568b","fromSide":"right","toNode":"ca42fdc8c973baf0","toSide":"left"},
 		{"id":"4b8af8e224ef7f72","fromNode":"44c9d9b6716b568b","fromSide":"right","toNode":"d25e7b0984b27f78","toSide":"left"},
 		{"id":"ede2c908dd36d06f","fromNode":"d25e7b0984b27f78","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"},
-		{"id":"55e3b09a78847288","fromNode":"ca42fdc8c973baf0","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"}
+		{"id":"55e3b09a78847288","fromNode":"ca42fdc8c973baf0","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"},
+		{"id":"3138ebf07fd18b8c","fromNode":"44c9d9b6716b568b","fromSide":"right","toNode":"2b356050d6b325d6","toSide":"left"}
 	]
 }

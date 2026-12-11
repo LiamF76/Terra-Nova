@@ -65,9 +65,26 @@
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
+          },
+          {
+            "id": "6d94bb4448241e5f",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 358.80559272670024,
+                  "y": -37.9115608272985,
+                  "zoom": -0.35781788201065184
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -201,14 +218,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "677d80e3d1156f6e",
+  "active": "6d94bb4448241e5f",
   "lastOpenFiles": [
-    "Writing Tips/Pointcrawl Notes.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Act 1 Pointcrawl.canvas",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
+    "Writing Tips/Pointcrawl Notes.md",
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
     "Terra-Nova/Campaigns/The Valley of Broken Oaths/TVBO Pointcrawl Map.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/The Acolyte Character Analysis.md",
     "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "z Images/The Acolyte-1796998989192.webp",
@@ -249,7 +267,6 @@
     "GM Tools/Sounds",
     "GM Tools",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping",
-    "Terra-Oblivia/Characters/Constructs",
     "Terra-Oblivia/Scratch/Reshaping Storyboard.canvas",
     "Terra-Oblivia/Scratch/Order of Events.canvas",
     "Terra-Oblivia/Geography/Terra-Oblivia Map (WIP).canvas",

@@ -11,6 +11,7 @@ tags:
 - [ ] [[CoK Brainstorm]]
 - [ ] [[CoK Cold Open Brainstorm]]
 - [ ] [[CoK Player Characters]]
+- [ ] [[CoK Act 1 Pointcrawl.canvas]]
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
