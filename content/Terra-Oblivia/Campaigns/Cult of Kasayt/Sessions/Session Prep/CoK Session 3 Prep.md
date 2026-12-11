@@ -58,7 +58,8 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 *Set the Scene*: TBD
 
 **[[Flukosh]]**
-- **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a twisted flying beast. ([[Sana Black-Sky]]) They can give clear directions to the cave, it's down the road about half a day's ride and through some woods.
+- **[[Sprout's Eye Tower]]**: 
+- **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. The cultists whispered about a fragment of the King. They were led by a dark Elf wearing a human head on her belt, she rode in on a twisted flying beast. ([[Sana Black-Sky]]) They can give clear directions to the cave, it's down the road about about one day's ride and through some woods.
 - 
 
 **[[Agu]]**
@@ -101,27 +102,12 @@ TBD
 
 ---
 
-## The Stone Mother and the Night-Stalker
+## Statue of the Green Mother
 #### **Exploration Encounter**
 
 DM NOTE: green knights statue of a mother in robes of moss. This statue shows the Green Knights were a force for good who believed in balance and protecting others. Bael has a faint memory of a statue like this one, and the thought of his boot knocking it down, destroying it.
 
 *Set the Scene*: TBD
-
----
-
-## The Caves of Ungol
-#### **Encounter Type**
-
-DM NOTE: Describe the encounter / overview of the setting
-
-*Set the Scene*: TBD
-
-TBD
-
-**Enemies**: 
-
-*Loot*: 
 
 ---
 

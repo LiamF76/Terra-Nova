@@ -24,33 +24,20 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-<<<<<<< HEAD
-      "filepath": "Dashboard.md",
-      "timestamp": 1796953770033
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+      "timestamp": 1796954053263
     },
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1796953769955
-=======
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-      "timestamp": 1796952527067
+      "timestamp": 1796953809844
+    },
+    {
+      "filepath": "Dashboard.md",
+      "timestamp": 1796953808278
     },
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
-      "timestamp": 1796952518893
-    },
-    {
-      "filepath": "Terra-Oblivia/Species/Monsters/Fell Drakes.md",
-      "timestamp": 1796952456250
-    },
-    {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1796951654726
-    },
-    {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
-      "timestamp": 1796951600912
->>>>>>> origin/Main
+      "timestamp": 1796953805370
     }
   ],
   "bookmarkedFileStore": [],
