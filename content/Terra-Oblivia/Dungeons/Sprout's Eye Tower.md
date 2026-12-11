@@ -59,9 +59,11 @@ DM NOTE: Describe the encounter / overview of the room
 
 *Set the Scene*: TBD
 
+![[Sprout's Eye Tower-1796958704388.webp|300x429]]
+
 TBD
 
-**Enemies**: 
+**Enemies**: 1x [Heartwood Guardian (Bargott)](https://2e.aonprd.com/Monsters.aspx?ID=1780)
 
 ---
 
