@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"82f8d947c18b7c56","x":-300,"y":-80,"width":101,"height":60,"type":"text","text":"Citadel"},
+		{"id":"e1a844098f907a7f","x":-140,"y":-80,"width":189,"height":60,"type":"text","text":"Sprout's Eye Tower"},
+		{"id":"44c9d9b6716b568b","x":100,"y":-80,"width":161,"height":60,"type":"text","text":"Caves of Ungol"},
+		{"id":"0d05ba38942ac22f","x":320,"y":-80,"width":164,"height":60,"type":"text","text":"Orphan's Grove"}
+	],
+	"edges":[
+		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
+		{"id":"8809cf9ba1136aef","fromNode":"e1a844098f907a7f","fromSide":"right","toNode":"44c9d9b6716b568b","toSide":"left"},
+		{"id":"7b90696e583f9ee4","fromNode":"44c9d9b6716b568b","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"}
+	]
+}
