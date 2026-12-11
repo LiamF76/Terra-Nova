@@ -1,12 +1,12 @@
 {
 	"nodes":[
-		{"id":"e1a844098f907a7f","x":-140,"y":-112,"width":189,"height":124,"type":"text","text":"Sprout's Eye Tower\n- Green Knights lore / ruin"},
-		{"id":"82f8d947c18b7c56","x":-300,"y":-80,"width":101,"height":60,"type":"text","text":"Citadel"},
-		{"id":"44c9d9b6716b568b","x":120,"y":-120,"width":161,"height":209,"type":"text","text":"Caves of Ungol\n- first encounter with Kasayt / Sana"},
-		{"id":"0d05ba38942ac22f","x":320,"y":-120,"width":164,"height":154,"type":"text","text":"Orphan's Grove\n- Meet Julian and Forge-Seeker"},
-		{"id":"1f340b945f495dd8","x":560,"y":-204,"width":250,"height":154,"type":"text","text":"The Silver Temple\n- Kasayt minions / Seeker sends them for material"},
-		{"id":"f1cac9fedc08dfe3","x":560,"y":12,"width":250,"height":124,"type":"text","text":"The Promise Gate\n- Path to Basilisk Stone / Julian sends them"},
-		{"id":"834487eb07489d8b","x":920,"y":-120,"width":250,"height":184,"type":"text","text":"Orphan's Grove\n- attacked by Sana / minions, party escape to Basilisk Stone (Can't win fight)"}
+		{"id":"44c9d9b6716b568b","x":120,"y":-147,"width":161,"height":209,"type":"text","text":"Caves of Ungol\n- first encounter with Kasayt / Sana"},
+		{"id":"0d05ba38942ac22f","x":320,"y":-119,"width":164,"height":154,"type":"text","text":"Orphan's Grove\n- Meet Julian and Forge-Seeker"},
+		{"id":"e1a844098f907a7f","x":-140,"y":-104,"width":189,"height":124,"type":"text","text":"Sprout's Eye Tower\n- Green Knights lore / ruin"},
+		{"id":"82f8d947c18b7c56","x":-300,"y":-72,"width":101,"height":60,"type":"text","text":"Citadel"},
+		{"id":"834487eb07489d8b","x":920,"y":-134,"width":250,"height":184,"type":"text","text":"Orphan's Grove\n- attacked by Sana / minions, party escape to Basilisk Stone (Can't win fight)"},
+		{"id":"1f340b945f495dd8","x":560,"y":-224,"width":250,"height":154,"type":"text","text":"The Silver Temple\n- Kasayt minions / Seeker sends them for material"},
+		{"id":"f1cac9fedc08dfe3","x":560,"y":0,"width":250,"height":124,"type":"text","text":"The Promise Gate\n- Path to Basilisk Stone / Julian sends them"}
 	],
 	"edges":[
 		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
