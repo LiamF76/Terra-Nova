@@ -65,26 +65,9 @@
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
-          },
-          {
-            "id": "6d94bb4448241e5f",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-                "viewState": {
-                  "x": 200.1403857852627,
-                  "y": 80.43213304902991,
-                  "zoom": -0.4233333333333334
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "CoK Act 1 Pointcrawl"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -218,11 +201,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "6d94bb4448241e5f",
+  "active": "677d80e3d1156f6e",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Characters/Mortals/Sana Black-Sky.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
     "Writing Tips/Pointcrawl Notes.md",
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
@@ -255,7 +239,6 @@
     "Terra-Oblivia/History & Lore/Lore Books/Tales from the Valley/The King of Seven.md",
     "z Images/Akacita-1796669017556.webp",
     "z Images/CoK Session 3 Prep-1796667447721.webp",
-    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/The Triarch.md",
     "z Images/CoK Session 3 Prep-1796616610329.webp",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Templates/Sessions",

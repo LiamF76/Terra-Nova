@@ -18,8 +18,8 @@ tags:
 - [x] Circus Encounter
 - [x] [[Flukosh]]
 - [x] [[Agu]]
-- [ ] Troll Encounter
 - [ ] troll bridge battlemap
+- [ ] Troll Encounter
 - [ ] Statue Encounter
 
 
