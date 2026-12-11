@@ -25,13 +25,13 @@ Session Date: 2026-12-20
 
 Music: Greenpath, Terra-Oblivia playlist on Spotify
 
-Cold stones laden in moss and ivy from hundreds of years of growth shudder. The roots of a tree that has not seen the sun in just as long begin to move. The walls of this stone temple have been lain low by time and raiders. The stained glass windows showing the beauty of all nature's creations are shattered. The ornate flagstone floors are broken, and cracked. And in each crack and crevice have been filled with soil, seed, root, and plant.
+Cold stones laden in moss and ivy from hundreds of years of growth shudder. The roots of a tree that has not seen the sun in just as long begin to move. The walls of this stone temple have been lain low by time and raiders. The stained glass windows showing the beauty of all nature's creations are shattered. The ornate flagstone floors are broken, and cracked. And each crack and crevice have been filled with soil, seed, root, and growth.
 
-These ruins were not always a forgotten underground sanctum worshipped only by those that know of it in myth and legend. Once this place was a temple to the good and the green, and its guardian has awakened. His hands are bark, his heart is oak, and he has been waiting for heroes to find him for a very long time. The green light flows from his veins, blessed by his forgotten Mother.
+These ruins were not always a forgotten underground sanctum worshipped only by those that know of its myth and legend. Once this place was a temple to the good and the green, and its guardian has been awakened. His hands are bark, his heart is oak, and he has been waiting for heroes to find him for a very long time. The green light of life flows from his veins, blessed by his forgotten Mother.
 
-Once he was a Knight, a warrior, then he became a shaman, a teacher of mystic arts, and now he is one with the green. He is a guardian of all his order once held, of knowledge, of justice, and a world that held balance. That world is forgotten, and so was this guardian of the green, but now he is awake, and he will be remembered. 
+Once he was a Knight, a protector, then he became a shaman, a shaper of the wild, and now he is one with the green. He is a guardian of all his order once held, of knowledge, of justice, and a world that held balance. That world is forgotten, and so was this guardian of the green, but now he is awake, and he will be remembered. 
 
-For the first time in four hundred years, the Last Green Knight opens his eyes, and the light of hope shines on Terra-Oblivia once again, for all is not lost. 
+For the first time in four hundred years, the first time since the Old Gods were slain and the New Gods rose, the Last Green Knight opens his evergreen eyes. The light of hope shines on Terra-Oblivia once again, for all is not lost. 
 
 ---
 
@@ -125,7 +125,7 @@ Behind her, a wall of brambles rises higher than any rider. It's dense, black, a
 
 **The Statue**:
 - **The moss robes** aren't random growth. They hang in deliberate folds and grow only where cloth would be. Nature has been tending this statue for centuries.
-- **The pedestal inscription** is under the moss and becomes legible if someone clears it away. It's in old Common or Celestial: _"What the Mother gives, the Knight protects. What the Knight protects, the Mother restores."_ A Religion or Society check recognizes it as a Green Knights creed about balance: knights as shepherds, not conquerors.
+- **The pedestal inscription** is under the moss and becomes legible if someone clears it away. It's in old Common or Celestial: _"What the Mother gives, the Knight protects. What the Knight protects, the Mother restores."_ A Religion or Society check recognizes it as a Green Knights creed about balance: knights as shepherds, not conquerors. This is a very different interpretation of Knights than what the Triarch has today.
 - **Old offerings** are scattered at her feet, buried in moss: a rusted spur, a child's carved acorn, a dried wreath. People once came here to pray. A successful Perception check finds them.
 - **A feather-shaped notch** is set into the base, between her feet. The Silver Knife from under the bridge fits it perfectly. A Green Knight's feather dagger would have been the key here (see the Bramble Wall).
 - **Bael's memory** (consider passing this as a note): _A statue just like this one. Smoke in the air. His own boot slamming into her chest, the stone toppling, her face cracking against the floor. Someone behind him laughing. Then nothing._ Don't explain it. Let it sit with him.
