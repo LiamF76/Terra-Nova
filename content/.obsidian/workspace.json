@@ -22,36 +22,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "5af9b7ac04facbf8",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "CoK Kanban"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -100,8 +72,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 288.078125,
-    "collapsed": true
+    "width": 288.078125
   },
   "right": {
     "id": "c25d59f363de0017",
@@ -186,10 +157,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "5af9b7ac04facbf8",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
     "Terra-Oblivia/Characters/Mortals/Parosh White-Pelt.md",
