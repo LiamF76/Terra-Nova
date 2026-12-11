@@ -22,8 +22,52 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "86af75e509350447",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "CoK Kanban"
+            }
+          },
+          {
+            "id": "57eb41469ca4494a",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "CoK Session 3 Prep"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -150,25 +194,30 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
-      "pdf-plus:PDF++: Toggle auto-paste": false
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "57eb41469ca4494a",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
+    "Terra-Oblivia/Species/Monsters/Fell Drakes.md",
+    "z Images/Fell Drakes-1796952482282.webp",
+    "z Images/Fell Drakes-1796952466260.webp",
+    "z Images/Fell Drakes-1796952462291.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-    "Terra-Oblivia/Characters/Spirits/Ungolaria.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
     "Dashboard.md",
+    "Terra-Oblivia/Characters/Spirits/Ungolaria.md",
     "z Images/Fell Drakes-1796778895938.webp",
     "z Images/Fell Drakes-1796778856754.webp",
-    "Terra-Oblivia/Species/Monsters/Fell Drakes.md",
     "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
     "Terra-Nova/Characters/Demigods/Astarielle.md",
     "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
     "Templates/Locations/5 Room Dungeon Template.md",
     "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Oblivia/Characters/Mortals/Agu.md",
     "Templates/Sessions/Session Prep Template.md",
     "Templates/Sessions/Session Note Template.md",
@@ -185,14 +234,10 @@
     "Templates/Encounters/Bandit Encounter.md",
     "Templates/Encounters",
     "Terra-Oblivia/Species/Monsters/The Grim.md",
-    "z Images/The Grim-1796601300149.webp",
     "Terra-Oblivia/Characters/Mortals/Flukosh.md",
-    "z Images/The Grim-1796601165941.webp",
     "Terra-Oblivia/Species/Monsters",
     "Terra-Oblivia/Characters/Mortals/Marosh the Spotted.md",
-    "z Images/Marosh the Spotted-1796600299567.webp",
     "Terra-Oblivia/Characters/Mortals/Parosh White-Pelt.md",
-    "Terra-Oblivia/Species/Monsters/Netherserpents.md",
     "Terra-Oblivia/Groups/Companies",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
