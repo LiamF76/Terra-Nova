@@ -40,7 +40,7 @@ For the first time in four hundred years, the Last Green Knight opens his eyes, 
 
 DM NOTE: The party is traveling south when they come across a lost horse, wandering the road aimlessly, it is well groomed and fed, meaning it belongs to someone and was lost.
 
-*Set the Scene*: The road ahead of you stretches south, and you are able to see the snow capped Sky-Cutter Peaks ahead, reaching so high they pierce the clouds, living up to their name. After fleeing from Iseul's glade you continued south, following her guidance towards the village of Orphan's Grove. You are nearly there. 
+*Set the Scene*: The road ahead of you stretches south, and you are able to see the snow capped Sky-Cutter Peaks ahead, reaching so high they pierce the clouds, living up to their name. After fleeing from Iseul's glade you continued south, following her guidance towards the village of Orphan's Grove. You are nearly there. As you ride alone, Kori fiddles with a map, as you all discuss the path to take towards Orphan's Grove, which you will reach in the coming days.
 
 **CHOOSE A PATH**: There are 3 paths south to Orphan's Grove, you'll reach the fork in the road in a day's ride.
 - *Path 1, Gorion's Road*: An ancient path originally carved by giants, through the southern hills to Orphan's Grove. These hills are known for Ashkari raiders who enter through the mountains, but it is much faster than going around the hills. (BANDITS)
@@ -135,11 +135,9 @@ Behind her, a wall of brambles rises higher than any rider. It's dense, black, a
 - **How it opens (pick one, or let several work):**
     - **The key:** Slide the Silver Knife into the notch in the pedestal. This is the cleanest option, and it rewards them for looting the bridge.
     - **The offering:** Place something living in her open palms, such as a flower, a seed, or a drop of blood freely given.
-    - **The creed:** Speak the inscription aloud, or swear to protect something.
-    - **Bael:** If Bael kneels or touches the statue with genuine remorse, the brambles answer him, even though he can't explain why.
 - **When it opens:** The brambles shudder. With a sound like a long exhale, the thorns pull back and the branches unknot, peeling apart to open a narrow path. The white flowers in the statue's eyes slowly close.
 
-The ground ahead is grey and dead, a wide circle of bare, cracked earth where nothing grows. No grass, no moss, not even a weed between the stones. The air is still and dry, and the edge of the circle is as sharp as if someone had drawn it with a blade. In its center stands the remains of a tower, lain low and in ruins. Ivy has climbed toward it from every direction and stopped dead at the edge of the circle, as though afraid to go any further.
+The ground ahead is grey and dead, a wide circle of bare, cracked earth where nothing grows. No grass, no moss, not even a weed between the stones. The air is still and dry, and the edge of the circle is as sharp as if someone had drawn it with a blade. In its center stands the remains of a tower, lain low and in ruins. Ivy has climbed toward it from every direction and stopped dead at the edge of the circle, as though afraid to go any further. [[Sprout's Eye Tower]] awaits you.
 
 That is where we end tonight's session!
 
@@ -154,5 +152,6 @@ That is where we end tonight's session!
 - [[The Caves of Ungol]]
 - [[Sana Black-Sky]]
 - [[Agu]]
+- [[Sprout's Eye Tower]]
 
 <!-- SerializedQuery END -->
