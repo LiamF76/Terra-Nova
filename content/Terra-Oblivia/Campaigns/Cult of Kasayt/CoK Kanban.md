@@ -48,7 +48,7 @@ tags:
 
 ## future prep
 
-- [ ] [[Nyra]]
+- [ ] [[Nyra Forge-Seeker]]
 - [ ] [[Julian Blackthorn]]
 	- fought Aspect of the Acolyte in ruins, went in with 2 other Pilgrim Knights (Kellan and Orwell), both died
 - [ ] [[Ruman Castor]]

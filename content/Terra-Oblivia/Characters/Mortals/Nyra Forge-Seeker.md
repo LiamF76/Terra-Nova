@@ -8,13 +8,13 @@ tags:
 Created: 2026-12-06
 ---
 
-# Nyra
+# Nyra Forge-Seeker
 
 ![[Nyra-1796613743959.webp|300x387]]
 
 ---
 
-## Nyra
+## Nyra Forge-Seeker
 **Forge-Seeker**
 *Pronouns*: she/her
 

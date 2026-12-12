@@ -51,40 +51,35 @@
             }
           },
           {
-            "id": "9c407d01ec58036c",
+            "id": "1cbb4e74f6d2a559",
             "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-                "viewState": {
-                  "x": 285,
-                  "y": -11.5,
-                  "zoom": -0.35781788201065184
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "CoK Act 1 Pointcrawl"
-            }
-          },
-          {
-            "id": "677d80e3d1156f6e",
-            "type": "leaf",
-            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+                "file": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
                 "mode": "source",
                 "source": false
               },
-              "pinned": true,
               "icon": "lucide-file",
-              "title": "CoK Session 3 Prep"
+              "title": "Sprout's Eye Tower"
+            }
+          },
+          {
+            "id": "d62e7ae06f811dcd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Julian Blackthorn"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -218,24 +213,27 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "9c407d01ec58036c",
+  "active": "d62e7ae06f811dcd",
   "lastOpenFiles": [
+    "z Images/Julian Blackthorn-1797041929215.webp",
+    "z Images/Julian Blackthorn-1797041922010.webp",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Characters/Mortals/Nyra Forge-Seeker.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/The First Flame.md",
     "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/The Burning Throne.md",
     "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/Ember of the Gods.md",
     "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/Shadow of Wings.md",
     "Dashboard.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Characters/Mortals/Sana Black-Sky.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
     "Writing Tips/Pointcrawl Notes.md",
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
     "Terra-Nova/Campaigns/The Valley of Broken Oaths/TVBO Pointcrawl Map.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/The Acolyte Character Analysis.md",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "z Images/The Acolyte-1796998989192.webp",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
@@ -253,11 +251,8 @@
     "z Images/Fell Drakes-1796778895938.webp",
     "z Images/Fell Drakes-1796778856754.webp",
     "Terra-Oblivia/Species/Monsters/The Grim.md",
-    "Terra-Oblivia/Rules and Resources/Languages.md",
-    "Terra-Oblivia/Characters/Spirits/Akacita.md",
     "z Images/Akacita-1796669017556.webp",
     "z Images/CoK Session 3 Prep-1796667447721.webp",
-    "z Images/CoK Session 3 Prep-1796616610329.webp",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Templates/Sessions",
     "Terra-Oblivia/Species/Monsters",

@@ -22,7 +22,7 @@ Brainstorm:
 ## TBD
 #### **Room 1: Entrance Guardian**
 
-DM NOTE: Fight, first floor of the tower. Bramble Knights and Bramble Wolves
+DM NOTE: Fight, first floor of the tower. Bramble Wolves, ruins of the tower battlemap
 
 *Set the Scene*: TBD
 
