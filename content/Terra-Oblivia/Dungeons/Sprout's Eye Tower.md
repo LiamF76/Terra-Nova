@@ -35,7 +35,7 @@ TBD
 ## TBD
 #### **Room 2: Puzzle or Roleplaying Challenge**
 
-DM NOTE: Describe the encounter / overview of the room
+DM NOTE: Hatch to get beneath the tower where the iron obelisk is, blocked by thorns. 
 
 *Set the Scene*: TBD
 
