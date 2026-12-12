@@ -39,6 +39,7 @@ Physical forms and appearance
 
 ## Important Info
 - Member of the [[Pilgrim Knights]] in [[The Triarch]]
+- Has a loyal dire wolf named *Felwinter* who fights alongside him, pure white fur
 - Friend of [[Ruman Castor]] whom he often travels with.
 - Claims to be descended from an ancient family of Treefolk. This is supported by his faint magics, but still generally regarded as a fairytale.
 - Worked as a mercenary in Walima when he was younger, fought against a Blue Dragon whose teeth were coated in an extremely rare enchanted metal (Orichalcum). The Dragon kidnapped him and kept him as a prisoner, he was there so long he can recognize Orichalcum by its unique smell.
