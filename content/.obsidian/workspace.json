@@ -51,17 +51,20 @@
             }
           },
           {
-            "id": "1cbb4e74f6d2a559",
+            "id": "fbd6b5ef621f029b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-                "mode": "source",
-                "source": false
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 603.0065246345755,
+                  "y": 97.49485269967906,
+                  "zoom": -0.07614572044278894
+                }
               },
-              "icon": "lucide-file",
-              "title": "Sprout's Eye Tower"
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
             }
           }
         ],
@@ -199,13 +202,13 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "1cbb4e74f6d2a559",
+  "active": "fbd6b5ef621f029b",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
     "z Images/Julian Blackthorn-1797041929215.webp",
     "z Images/Julian Blackthorn-1797041922010.webp",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Nyra Forge-Seeker.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
