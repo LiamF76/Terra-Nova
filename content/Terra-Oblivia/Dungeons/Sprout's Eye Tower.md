@@ -44,17 +44,6 @@ TBD
 ---
 
 ## TBD
-#### **Room 3: Trick or Setback**
-
-DM NOTE: Describe the encounter / overview of the room
-
-*Set the Scene*: TBD
-
-TBD
-
----
-
-## TBD
 #### **Room 4: Climax, Big Battle**
 
 DM NOTE: Describe the encounter / overview of the room
