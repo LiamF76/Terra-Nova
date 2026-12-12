@@ -10,7 +10,9 @@
 		{"id":"d25e7b0984b27f78","type":"text","text":"The Weeping Fen (TOUGH SKILL TESTS)\n- Swamp with dangerous environment","x":-500,"y":-101,"width":250,"height":154},
 		{"id":"2b356050d6b325d6","type":"text","text":"Dagan's Pass (DUNGEON)\n- ancient silver mine, potentially fatal if you roll poorly / get noticed","x":-500,"y":81,"width":250,"height":154},
 		{"id":"1f340b945f495dd8","type":"text","text":"The Silver Temple\n- Kasayt minions / Seeker sends them for material for Aren's sword, and something that can awaken Bael's memory","x":560,"y":-280,"width":250,"height":209},
-		{"id":"bc61ceda006fa8ae","x":1280,"y":-105,"width":250,"height":127,"type":"text","text":"Promise Gate\n- escaping Sana / minions\n- headed to Basilisk Stone"}
+		{"id":"bc61ceda006fa8ae","x":1280,"y":-105,"width":250,"height":127,"type":"text","text":"Promise Gate\n- escaping Sana / minions\n- headed to Basilisk Stone"},
+		{"id":"e9622b9fa210de8b","x":1860,"y":-104,"width":250,"height":127,"type":"text","text":"Basilisk Stone\n- safety\n- meet Ruman Castor"},
+		{"id":"28e4dfeaeeaa99ff","x":1580,"y":-160,"width":250,"height":236,"type":"text","text":"The Catwalk\n- path to Basilisk stone, dangerous mountain passes\n- hunted by Kasayt minions / monsters on the way"}
 	],
 	"edges":[
 		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
@@ -27,6 +29,8 @@
 		{"id":"8e63168490a470ae","fromNode":"ca42fdc8c973baf0","fromSide":"right","toNode":"44c9d9b6716b568b","toSide":"left"},
 		{"id":"929bc019fa19a1bc","fromNode":"d25e7b0984b27f78","fromSide":"right","toNode":"44c9d9b6716b568b","toSide":"left"},
 		{"id":"3286ce24061aa834","fromNode":"2b356050d6b325d6","fromSide":"right","toNode":"44c9d9b6716b568b","toSide":"left"},
-		{"id":"34c0f400402536ea","fromNode":"834487eb07489d8b","fromSide":"right","toNode":"bc61ceda006fa8ae","toSide":"left"}
+		{"id":"34c0f400402536ea","fromNode":"834487eb07489d8b","fromSide":"right","toNode":"bc61ceda006fa8ae","toSide":"left"},
+		{"id":"b5268907487e0e5a","fromNode":"bc61ceda006fa8ae","fromSide":"right","toNode":"28e4dfeaeeaa99ff","toSide":"left"},
+		{"id":"ce7b49d2c9130302","fromNode":"28e4dfeaeeaa99ff","fromSide":"right","toNode":"e9622b9fa210de8b","toSide":"left"}
 	]
 }
