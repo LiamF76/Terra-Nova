@@ -56,6 +56,7 @@ tags:
 	- when introduced make him afraid of The Acolyte, going to Basilisk Stone to hide
 	- knows of the stone King, knows it is a demon God of ancient times, and that the Acolyte is looking for it probably to steal its power for Kasayt
 - [ ] [[Amory Tau]]
+- [ ] [[Riven Kade]]
 - [ ] Vial of Nightsong
 	- magical item, bottle of shadows that can make its wielder invisible
 - [ ] Basilisk's Stone
