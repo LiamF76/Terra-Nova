@@ -9,7 +9,6 @@ Created: 2026-12-06
 Session Date: 2026-12-20
 ---
 
-
 # CoK Session 3 Prep
 
 **Reminders:** 
