@@ -24,7 +24,7 @@
             }
           },
           {
-            "id": "40b8e18cbb95e5ee",
+            "id": "fc593dc5ccb85214",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -51,34 +51,17 @@
             }
           },
           {
-            "id": "1d9b27294f6e2f7e",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-                "viewState": {
-                  "x": 446.2542369076087,
-                  "y": 15.853318949509173,
-                  "zoom": -0.186277071633957
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "CoK Act 1 Pointcrawl"
-            }
-          },
-          {
-            "id": "f2684dfb520cc9dd",
+            "id": "2f1bbc1fa9e86c87",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CoK Session 3 Notes"
+              "title": "CoK Session 3 Prep"
             }
           }
         ],
@@ -216,15 +199,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "1d9b27294f6e2f7e",
+  "active": "2f1bbc1fa9e86c87",
   "lastOpenFiles": [
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Dashboard.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Characters/Spirits/Calder.md",
-    "Dashboard.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Rebirth, Death, and the Hours after Eternity.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping.md",
@@ -249,7 +232,6 @@
     "Writing Tips/Pointcrawl Notes.md",
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
     "Terra-Nova/Campaigns/The Valley of Broken Oaths/TVBO Pointcrawl Map.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/The Acolyte Character Analysis.md",
     "z Images/The Acolyte-1796998989192.webp",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
     "z Images/Fell Drakes-1796952482282.webp",
