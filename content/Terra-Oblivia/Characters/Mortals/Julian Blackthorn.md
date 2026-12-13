@@ -25,7 +25,7 @@ Created: 2026-11-28
 Julian is very friendly. He has lost some hearing in his adventures and doesn't always know how loud he is, but he never screams at anyone. His voice is like dark chocolate and tobacco. 
 
 > [!quote]
-> "Quote"
+> "I was a bad man. murderer, liar, thief. Riven gave me more chances than I deserved and it saved my life. I owe the Pilgrims everything and I will be repaying that debt until I die."
 
 > [!quote]
 > "Quote"
