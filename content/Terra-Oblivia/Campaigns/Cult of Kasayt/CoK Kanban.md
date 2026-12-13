@@ -67,7 +67,7 @@ tags:
 - [ ] [[Lord Dastan]]
 - [ ] [[Ghunn]]
 - [ ] [[Ungolaria]]
-- [ ] [[Shajalkhia]]
+- [ ] [[Shaj Alkhia]]
 
 
 ## Dungeons
