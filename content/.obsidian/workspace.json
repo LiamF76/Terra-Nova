@@ -22,8 +22,52 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "4c2c2b7211db6269",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "CoK Kanban"
+            }
+          },
+          {
+            "id": "877dcc866f6af52b",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "CoK Session 3 Prep"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -154,8 +198,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "877dcc866f6af52b",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Dashboard.md",
     "z Images/The Acolyte-1796998989192.webp",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
     "z Images/Julian Blackthorn-1797041929215.webp",
@@ -169,9 +215,7 @@
     "z Images/Fell Drakes-1796952482282.webp",
     "z Images/Fell Drakes-1796952466260.webp",
     "z Images/Fell Drakes-1796952462291.webp",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
-    "Dashboard.md",
     "Terra-Oblivia/Characters/Spirits/Ungolaria.md",
     "z Images/Fell Drakes-1796778895938.webp",
     "z Images/Fell Drakes-1796778856754.webp",
@@ -187,7 +231,6 @@
     "Templates/Sessions",
     "z Images/Shajalkhia-1796610475765.webp",
     "z Images/Nyra-1796613743959.webp",
-    "z Images/CoK Session 3 Prep-1796667447721.webp",
     "Templates/Encounters/Chromatic Dragons Lair Encounter.md",
     "Templates/Encounters/Exploration Encounter Template.md",
     "Templates/Encounters/City or Town Guard Encounter.md",

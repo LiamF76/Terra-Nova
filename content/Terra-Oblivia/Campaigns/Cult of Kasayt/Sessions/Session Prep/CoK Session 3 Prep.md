@@ -141,7 +141,7 @@ Behind her, a wall of brambles rises higher than any rider. It's dense, black, a
     - **The offering:** Place something living in her open palms, such as a flower, a seed, or a drop of blood freely given.
 - **When it opens:** The brambles shudder. With a sound like a long exhale, the thorns pull back and the branches unknot, peeling apart to open a narrow path. The white flowers in the statue's eyes slowly close.
 
-The ground ahead is grey and dead, a wide circle of bare, cracked earth where nothing grows. No grass, no moss, not even a weed between the stones. The air is still and dry, and the edge of the circle is as sharp as if someone had drawn it with a blade. In its center stands the remains of a tower, lain low and in ruins. Ivy has climbed toward it from every direction and stopped dead at the edge of the circle, as though afraid to go any further. [[Sprout's Eye Tower]] awaits you. The road to Orphan's Grove lays past the tower, calling you forward.
+The ground ahead is grey and dead, a wide circle of bare, cracked earth where nothing grows. No grass, no moss, not even a weed between the stones. The air is still and dry, and the edge of the circle is as sharp as if someone had drawn it with a blade. In its center stands the remains of a tower, lain low and in ruins. Ivy has climbed toward it from every direction and stopped dead at the edge of the circle, as though afraid to go any further. [[Sprout's Eye Tower]] awaits you. 
 
 That is where we end tonight's session!
 
