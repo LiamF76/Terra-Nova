@@ -6,20 +6,21 @@ tags:
 
 ---
 
-## Dragon's Rising
-
-- [ ] the reshaping lorebook
-- [ ] [[Death, Rebirth, and the Hours before Eternity]]
-- [ ] [[Reshaping]]
-- [ ] [[Rebirth, Death, and the Hours after Eternity]]
-
-
 ## The Acolyte: Blessed to Burn
 
 - [x] [[The First Flame]]
 - [x] [[Shadow of Wings]]
 - [x] [[Ember of the Gods]]
 - [x] [[The Burning Throne]]
+
+
+## Reshaping
+
+- [ ] the reshaping lorebook
+- [ ] [[Reshaping Lore Book Storyboard.canvas]]
+- [x] [[Death, Rebirth, and the Hours before Eternity]]
+- [x] [[Reshaping]]
+- [x] [[Rebirth, Death, and the Hours after Eternity]]
 
 
 ## Tales from the Valley

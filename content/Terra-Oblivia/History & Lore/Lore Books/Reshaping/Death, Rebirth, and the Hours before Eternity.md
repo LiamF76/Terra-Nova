@@ -25,6 +25,8 @@ As Ivys lay in the grass, the snakes revealed themselves, and they were more wor
 
 Melantha, in tears, rips Ivys's soul from his resting place, shunting his essence into a glass eye, handing it to her sister, Hypatia, who in turn inserts the eye into her own socket.
 
+A dagger finds its way into Ryfon's side, paralyzing him as he begs Melantha to explain herself. He is trapped to watch the horror alongside Ivys.
+
 Ivys has been betrayed by those he considered his closest friends, those he loved. They used that love and trust to kill him, and steal his soul in death.
 
 He watches as they circle and join hands, and screams from his glass prison as he watches the horror of what Melantha summons, and how she destroys the world.
