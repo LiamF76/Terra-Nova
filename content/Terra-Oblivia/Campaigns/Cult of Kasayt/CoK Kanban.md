@@ -18,9 +18,9 @@ tags:
 - [x] Circus Encounter
 - [x] [[Flukosh]]
 - [x] [[Agu]]
-- [ ] troll bridge battlemap
-- [ ] Troll Encounter
-- [ ] Statue Encounter
+- [x] troll bridge battlemap
+- [x] Troll Encounter
+- [x] Statue Encounter
 
 
 ## Party Threads
@@ -36,7 +36,7 @@ tags:
 
 ## Cult Threads
 
-- [ ] Lore book entires from defeating Aspects / Followers
+- [ ] Lore book entires from fighting Aspects / Followers
 	- [[Terra-Oblivia Lore Books Kanban]]
 - [ ] [[The Acolyte]]
 - [ ] [[Bellum Grail]]
