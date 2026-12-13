@@ -65,11 +65,12 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 **[[Flukosh]]**
 - Tea: It is traditional in Zarus to offer a tea by the road when you meet travelers. Flukosh has a fine black tea he offers to share
 - Came to the Triarch from the south, through a small hidden pass from the Rocan Empire. Very secretive only the Stormseers know they way through the mountains.
+- Traveled through Orphan's Grove and stopped at a Shrine to [[Calder]], made an offering for protection during the end of the fall season.
 - If they are headed all the way to Orphan's Grove, they will need to have offering ready for the local lords, the Quarian family are an ancient bloodline that carry magic, and do not let travelers through without fair tithe.
 - **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. There was a battle with some Pilgrim knights who were following the cultists, but only one escaped, he fled somewhere further south. (This was [[Julian Blackthorn]])
 	- The cultists whispered about a fragment of the King. They were led by a dark skinned Elf wearing a human head on their belt, they rode in on a twisted scaled flying beast. ([[Sana Black-Sky]]) The cave is just before Orphan's Grove, on their way no matter which path they take.
 	- Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. 
-- Tales from the Circus
+- *Tales from the Circus*
 	- Performed for the Sultans of Miracle Cove, they were the kindest rulers Flukosh has ever met. One of them gifted Agu with his enchanted gauntlets
 	- Once visited the ancient throne of the Lazuran. The ancient mythical hero who stories say discovered the continent of Zarus, and taught the beasts to speak as mortals did. They say his skin was solid gold and he could fly like an eagle.
 	- Once were contracted for a joint performance with an acrobat, the acrobat had pale skin and wore a mask, and performed to strange music from the Abyss.
@@ -110,7 +111,7 @@ DM NOTE: Troll had a small treasure cave beneath the bridge.
 	- The name Garael gives Bael a sense of deja vu
 	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
 - Golden Elk statue, worth 250GP (1ft tall)
-- A large bone that has spines and is hollow, looks like a dragon bone, possible from a wing.
+- A large bone that has spines and is hollow, looks like a dragon bone, possible from a wing. The bone is pristine, perfectly cleaned and maintained.
 
 ---
 
@@ -152,6 +153,7 @@ That is where we end tonight's session!
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[The Feathered Crown Company]]
 - [[Flukosh]]
+- [[Calder]]
 - [[The Caves of Ungol]]
 - [[Julian Blackthorn]]
 - [[Sana Black-Sky]]

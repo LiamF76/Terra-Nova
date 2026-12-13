@@ -63,9 +63,26 @@
               "icon": "lucide-file",
               "title": "CoK Session 3 Prep"
             }
+          },
+          {
+            "id": "9b5d0078d23d7b47",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 433.85144815488974,
+                  "y": 18.354017962685077,
+                  "zoom": -0.1696104049672905
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -199,10 +216,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "2c2bf7c9d7c3dfc5",
+  "active": "9b5d0078d23d7b47",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+    "Terra-Oblivia/Characters/Spirits/Calder.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
@@ -210,7 +229,6 @@
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Death, Rebirth, and the Hours before Eternity.md",
     "Terra-Oblivia/History & Lore/Lore Books/Tales from the Valley/Rising Son.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Characters/Mortals/Amory Tau.md",
     "Terra-Nova/Books/The Sparrow Knight/The Sparrow Knight Chapter 7.md",
     "Terra-Oblivia/Species/Monsters/The Grim.md",
@@ -233,7 +251,6 @@
     "Terra-Oblivia/Campaigns/Cult of Kasayt/The Acolyte Character Analysis.md",
     "z Images/The Acolyte-1796998989192.webp",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "z Images/Fell Drakes-1796952482282.webp",
     "z Images/Fell Drakes-1796952466260.webp",
     "z Images/Fell Drakes-1796952462291.webp",
