@@ -22,6 +22,7 @@ The Pilgrims are dedicated to the idea of the road. They travel throughout the e
 - Kellan Nirn (Deceased)
 - Orwell Love (Deceased)
 - [[Riven Kade]]
+- Inayet Sparrow
 
 ---
 
