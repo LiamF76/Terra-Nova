@@ -1,7 +1,9 @@
 ---
-publish: false
+publish: true
 title: Pilgrim Knights
 aliases:
+  - Wandering Knights
+  - Road Knights
 tags:
   - Terra-Oblivia
 Created: 2026-10-12
@@ -20,7 +22,6 @@ The Pilgrims are dedicated to the idea of the road. They travel throughout the e
 - Kellan Nirn (Deceased)
 - Orwell Love (Deceased)
 - [[Riven Kade]]
-- 
 
 ---
 
@@ -29,6 +30,9 @@ The Pilgrims are dedicated to the idea of the road. They travel throughout the e
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[The Triarch]]
+- [[Basilisk Stone]]
 - [[Julian Blackthorn]]
+- [[Amory Tau]]
+- [[Riven Kade]]
 
 <!-- SerializedQuery END -->
