@@ -27,13 +27,11 @@ Julian is very friendly. He has lost some hearing in his adventures and doesn't 
 > [!quote]
 > "I was a bad man. murderer, liar, thief. Riven gave me more chances than I deserved and it saved my life. I owe the Pilgrims everything and I will be repaying that debt until I die."
 
-> [!quote]
-> "Quote"
-
 ---
 
 ## Description
-Physical forms and appearance
+6'1 human. He wears heavy metal armor, and a helmet adorned with antlers. His cloak is heavy heather decorated with Giant fur. Beneath his armor he has an athletic build. His hair is dirty blonde and his eyes are sea-foam green.
+Always beside Julian is *Felwinter*, his loyal dire wolf that he raised. Felwinter has pure white fur and blood red eyes.
 
 ---
 
@@ -42,7 +40,7 @@ Physical forms and appearance
 - Has a loyal dire wolf named *Felwinter* who fights alongside him, pure white fur
 - Friend of [[Ruman Castor]] whom he often travels with.
 - Claims to be descended from an ancient family of Treefolk. This is supported by his faint magics, but still generally regarded as a fairytale.
-- Worked as a mercenary in Walima when he was younger, fought against a Blue Dragon whose teeth were coated in an extremely rare enchanted metal (Orichalcum). The Dragon kidnapped him and kept him as a prisoner, he was there so long he can recognize Orichalcum by its unique smell.
+- Worked as a mercenary in Walima when he was younger, fought against a Blue Dragon whose teeth were coated in an extremely rare enchanted metal. The Dragon kidnapped him and kept him as a prisoner, he was there so long he can recognize the metal by its unique smell.
 
 ---
 
