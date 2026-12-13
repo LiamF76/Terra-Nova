@@ -11,15 +11,16 @@ tags:
 - [ ] [[CoK Brainstorm]]
 - [ ] [[CoK Cold Open Brainstorm]]
 - [ ] [[CoK Player Characters]]
+- [ ] [[CoK Act 1 Pointcrawl.canvas]]
 - [ ] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
-- [ ] Circus Encounter
+- [x] Circus Encounter
 - [x] [[Flukosh]]
 - [x] [[Agu]]
-- [ ] Troll Encounter
-- [ ] troll bridge battlemap
-- [ ] Statue Encounter
+- [x] troll bridge battlemap
+- [x] Troll Encounter
+- [x] Statue Encounter
 
 
 ## Party Threads
@@ -35,6 +36,8 @@ tags:
 
 ## Cult Threads
 
+- [ ] Lore book entires from fighting Aspects / Followers
+	- [[Terra-Oblivia Lore Books Kanban]]
 - [ ] [[The Acolyte]]
 - [ ] [[Bellum Grail]]
 - [ ] [[Sana Black-Sky]]
@@ -45,9 +48,13 @@ tags:
 
 ## future prep
 
-- [ ] [[Nyra]]
+- [ ] [[Nyra Forge-Seeker]]
 - [ ] [[Julian Blackthorn]]
+	- fought Aspect of the Acolyte in ruins, went in with 2 other Pilgrim Knights (Kellan and Orwell), both died
+	- was injured, lost an arm, much weaker now
 - [ ] [[Ruman Castor]]
+	- when introduced make him afraid of The Acolyte, going to Basilisk Stone to hide
+	- knows of the stone King, knows it is a demon God of ancient times, and that the Acolyte is looking for it probably to steal its power for Kasayt
 - [ ] [[Amory Tau]]
 - [ ] Vial of Nightsong
 	- magical item, bottle of shadows that can make its wielder invisible

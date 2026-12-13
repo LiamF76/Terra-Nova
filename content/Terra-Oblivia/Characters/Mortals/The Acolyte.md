@@ -10,9 +10,8 @@ Created: 2026-10-19
 
 # The Acolyte
 
-| The Acolyte                              | Aspect                                   |
+| ![[The Acolyte-1792701908877.webp\|400]] | ![[The Acolyte-1796998989192.webp\|500]] |
 | ---------------------------------------- | ---------------------------------------- |
-| ![[The Acolyte-1792701908877.webp\|400]] | ![[The Acolyte-1793205839444.webp\|400]] |
 
 ---
 
@@ -32,7 +31,7 @@ The Acolyte whispers with the force of a Dragon's voice. He speaks with the powe
 > "So long as I carry Kasayt's flame, no man can kill me."
 
 > [!Quote]
-> "All power in this world belongs to those who can take it, and Kasayt shall have everything."
+> "In fire I am devotion. In shadow I am cunning. In blood I am glorious. In stone I am written. My Lord Kasayt, rise."
 
 ---
 

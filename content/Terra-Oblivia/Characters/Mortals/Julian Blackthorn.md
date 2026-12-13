@@ -10,8 +10,8 @@ Created: 2026-11-28
 
 # Julian Blackthorn
 
-| ![[Folan Blackthorn-1795913778067.webp\|300x472]] | ![[Folan Blackthorn-1795913787983.webp\|300x569]] |
-| ------------------------------------------------- | ------------------------------------------------- |
+| ![[Julian Blackthorn-1797041922010.webp\|400]] | ![[Julian Blackthorn-1797041929215.webp\|400]] |
+| ---------------------------------------------- | ---------------------------------------------- |
 
 ---
 
@@ -39,6 +39,7 @@ Physical forms and appearance
 
 ## Important Info
 - Member of the [[Pilgrim Knights]] in [[The Triarch]]
+- Has a loyal dire wolf named *Felwinter* who fights alongside him, pure white fur
 - Friend of [[Ruman Castor]] whom he often travels with.
 - Claims to be descended from an ancient family of Treefolk. This is supported by his faint magics, but still generally regarded as a fairytale.
 - Worked as a mercenary in Walima when he was younger, fought against a Blue Dragon whose teeth were coated in an extremely rare enchanted metal (Orichalcum). The Dragon kidnapped him and kept him as a prisoner, he was there so long he can recognize Orichalcum by its unique smell.

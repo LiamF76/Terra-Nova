@@ -6,12 +6,21 @@ tags:
 
 ---
 
-## Dragon's Rising
+## The Acolyte: Blessed to Burn
+
+- [x] [[The First Flame]]
+- [x] [[Shadow of Wings]]
+- [x] [[Ember of the Gods]]
+- [x] [[The Burning Throne]]
+
+
+## Reshaping
 
 - [ ] the reshaping lorebook
-- [ ] [[Death, Rebirth, and the Hours before Eternity]]
-- [ ] [[Reshaping]]
-- [ ] [[Rebirth, Death, and the Hours after Eternity]]
+- [ ] [[Reshaping Lore Book Storyboard.canvas]]
+- [x] [[Death, Rebirth, and the Hours before Eternity]]
+- [x] [[Reshaping]]
+- [x] [[Rebirth, Death, and the Hours after Eternity]]
 
 
 ## Tales from the Valley
@@ -39,14 +48,6 @@ tags:
 - [ ] [[O' Mother Mine]]
 - [ ] [[Scarlett Admonition]]
 - [ ] [[The Garden]]
-
-
-## The Acolyte: Blessed to Burn
-
-- [x] [[The First Flame]]
-- [x] [[Shadow of Wings]]
-- [x] [[Ember of the Gods]]
-- [x] [[The Burning Throne]]
 
 
 ## Sand from the Hourglass
