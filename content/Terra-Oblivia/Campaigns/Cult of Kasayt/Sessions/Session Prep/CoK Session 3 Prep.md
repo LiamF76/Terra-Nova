@@ -64,6 +64,7 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 
 **[[Flukosh]]**
 - Tea: It is traditional in Zarus to offer a tea by the road when you meet travelers. Flukosh has a fine black tea he offers to share
+- Came to the Triarch from the south, through a small hidden pass from the Rocan Empire. Very secretive only the Stormseers know they way through the mountains.
 - **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. There was a battle with some Pilgrim knights who were following the cultists, but only one escaped, he fled somewhere further south. (This was [[Julian Blackthorn]])
 	- The cultists whispered about a fragment of the King. They were led by a dark skinned Elf wearing a human head on their belt, they rode in on a twisted flying beast. ([[Sana Black-Sky]]) The cave is just before Orphan's Grove, on their way no matter which path they take.
 	- Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. 
