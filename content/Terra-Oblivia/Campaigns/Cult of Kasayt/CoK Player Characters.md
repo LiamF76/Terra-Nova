@@ -16,8 +16,9 @@ Backstory / Knives: https://docs.google.com/document/d/1cq2B456nO8AYB-jVD3L-Iu6Q
 - Dreams from Arzen: Warm light, screaming yelling voices muffled by the weather / sandstorms
 	- Figure calls out to you in a sandstorm. You cannot make out their voice, they are a silhouette of shadow, you cover your eyes as the storm rages around you. You move forwards and your feet sink into the sand as you step, dragging you down. The air burns, the sun is blotted out.
 - Dreams from Sathu-Dara: Pale cold light, numb and cold, feels like you are moving through water, voices are always a whisper
-	- You feel your body go numb and cold, like you have been shoved into a freezing river. The castle before you is in ruins, carved from black obsidian bricks and tattered banners run along the walls. A familiar voice, someone that you care about but do not recognize, whispers in your ear. "You were here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer."
-	- Dream on Nysria with magic jellyfish floating around thousands of elf corpses
+	- (SATHU) You feel your body go numb and cold, like you have been shoved into a freezing river. The castle before you is in ruins, carved from black obsidian bricks and tattered banners run along the walls. A familiar voice, someone that you care about but do not recognize, whispers in your ear. "You were here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer."
+	- (ARZEN) Dream meeting Arzen, never speaks but Finch can feel who he is. Can't talk but can communicate through moving his form. Points to Finch's amulet and moves the hands on a clock slowly, then faster, then impossibly fast, then it freezes and turns backwards. Arzen nods to Finch then destroys the clock. 
+	- (ARZEN) Dream on Nysria with magic jellyfish floating around thousands of elf corpses. Arzen is there but cannot speak, sitting on a rock. Writing in the sand of the yellow Moon, "Son of Khal. We are not alone."
 	  ![[CoK Player Characters-1793764883793.webp|300x448]]
 - Finch is 'Min Jadid' meaning the Reborn in celestial. Arzen Osiris is searching for this 'Min Jadid' as he believes it to be connected to his soul which is also 'Min Jadid'.
 - 
