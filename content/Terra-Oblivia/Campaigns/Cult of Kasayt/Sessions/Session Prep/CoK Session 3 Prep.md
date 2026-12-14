@@ -44,7 +44,7 @@ DM NOTE: The party is traveling south when they come across a lost horse, wander
 
 **CHOOSE A PATH**: There are 3 paths south to Orphan's Grove, you'll reach the fork in the road in a day's ride. The fork is marked on the map as just past an old bridge and shrine (Spirit unknown).
 - *Path 1, Gorion's Road*: An ancient path originally carved by giants, through the southern hills to Orphan's Grove. These hills are known for raiders, but it is much faster than going around the hills. (BANDITS)
-- *Path 2, The Weeping Fen*: A road through a bog. Takes days longer than the mountains. No raiders, as the Ashkari are afraid of the Spirits that live in the swamp. There is dangerous environmental conditions like leeches, heavy fog, bad water, and more. (TOUGH SKILL TESTS)
+- *Path 2, The Weeping Fen*: A road through a bog. Takes days longer than the mountains. No raiders, as the raiders are afraid of the Spirits that live in the swamp. There is dangerous environmental conditions like leeches, heavy fog, bad water, and more. (TOUGH SKILL TESTS)
 - *Path 3, Dagan's Pass*: Fastest path available. Once a dwarven mine but was abandoned when the silver resources ran out. Last word was that Pilgrim Knights had been using them to travel, but that there were small connections to Ungolaria's caves (dangerous Spider Spirit). Possible to quietly travel through without danger, but if you get noticed it could be deadly. (DUNGEON)
 
 As you ride south towards your goal, another approaches. A horse with no rider, beautiful golden coat, well groomed, and saddled, but entirely alone. Its reins hang loose as it aimlessly walks opposite you on the road, and grazes occasionally.
