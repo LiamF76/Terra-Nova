@@ -26,9 +26,6 @@ Welcome to Daraan's Worlds. These are my creations.
 > [!Note] Terra-Oblivia
 > ## [[Terra-Oblivia Wiki Homepage]]
 
-> [!Note] Pokemon
-> ## [[The Strand Scholarship Primer]]
-
 ---
 
 ## Links
