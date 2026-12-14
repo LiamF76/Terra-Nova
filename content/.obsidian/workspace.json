@@ -29,15 +29,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "a798c4d250c00306",
+    "id": "40cd9bebaab35c97",
     "type": "split",
     "children": [
       {
-        "id": "0cde21cccdd1e5bb",
+        "id": "49a13abadf283971",
         "type": "tabs",
         "children": [
           {
-            "id": "b06c7edb7279f7b3",
+            "id": "e34a2393bb44142e",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -52,7 +52,7 @@
             }
           },
           {
-            "id": "e7d78f8dc8c0790d",
+            "id": "7b55cf23085505ad",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -72,36 +72,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 288.078125
   },
   "right": {
-    "id": "269c7a0262f8b799",
+    "id": "c25d59f363de0017",
     "type": "split",
     "children": [
       {
-        "id": "087207ddd76fa4af",
+        "id": "05048378f5cdb68e",
         "type": "tabs",
         "children": [
           {
-            "id": "15c67821294eebab",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks"
-            }
-          },
-          {
-            "id": "1fbbbe141a885cbc",
+            "id": "82e16e8204e136ee",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -116,11 +98,12 @@
             }
           },
           {
-            "id": "ea247e2080c2f5a4",
+            "id": "fd2368f395de2c2b",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -128,8 +111,28 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "61f1c54cff9f68f2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -141,68 +144,76 @@
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
       "obsidian-kanban:Create new board": false,
       "homepage:Open homepage": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
       "calendarium:Open Calendarium": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Terra-Oblivia/Characters/Spirits/Shaj Alkhia.md",
-    "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-    "index.md",
-    "Terra-Oblivia/Religion/Terra-Oblivia Spirits.md",
-    "Terra-Oblivia/Characters/Spirits/Pax.md",
-    "Terra-Oblivia/Characters/Spirits/Astor.md",
-    "Terra-Oblivia/Characters/Spirits/Netri.md",
-    "Terra-Oblivia/Characters/Spirits/Calder.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+    "Terra-Oblivia/Characters/Spirits/Shaj Alkhia.md",
+    "Terra-Oblivia/Groups/Knight Orders/Pilgrim Knights.md",
+    "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
+    "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
+    "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
+    "Terra-Oblivia/Groups/Governments/The Devout Assembly.md",
+    "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
     "Dashboard.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/Characters/Spirits/Calder.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Rebirth, Death, and the Hours after Eternity.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Death, Rebirth, and the Hours before Eternity.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Tales from the Valley/Rising Son.md",
+    "Terra-Oblivia/Characters/Mortals/Amory Tau.md",
+    "Terra-Nova/Books/The Sparrow Knight/The Sparrow Knight Chapter 7.md",
+    "Terra-Oblivia/Species/Monsters/The Grim.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
+    "z Images/CoK Brainstorm-1797045046541.webp",
+    "z Images/Julian Blackthorn-1797041929215.webp",
+    "z Images/Julian Blackthorn-1797041922010.webp",
+    "Terra-Oblivia/Characters/Mortals/Nyra Forge-Seeker.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/The First Flame.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/The Burning Throne.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/Ember of the Gods.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
     "z Images/The Acolyte-1796998989192.webp",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
-    "z Images/Julian Blackthorn-1797041929215.webp",
-    "Terra-Oblivia/Characters/Mortals/Nyra Forge-Seeker.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/The Acolyte Character Analysis.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
-    "Terra-Oblivia/Species/Monsters/Fell Drakes.md",
     "z Images/Fell Drakes-1796952482282.webp",
     "z Images/Fell Drakes-1796952466260.webp",
     "z Images/Fell Drakes-1796952462291.webp",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
-    "Terra-Oblivia/Characters/Spirits/Ungolaria.md",
     "z Images/Fell Drakes-1796778895938.webp",
     "z Images/Fell Drakes-1796778856754.webp",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
-    "Terra-Nova/Characters/Demigods/Astarielle.md",
-    "Terra-Oblivia/Dungeons/The Caves of Ungol.md",
-    "Templates/Locations/5 Room Dungeon Template.md",
-    "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
-    "Terra-Oblivia/Characters/Mortals/Agu.md",
-    "Templates/Sessions/Session Prep Template.md",
-    "Templates/Sessions/Session Note Template.md",
     "Templates/Sessions",
-    "z Images/Shajalkhia-1796610475765.webp",
-    "z Images/Nyra-1796613743959.webp",
-    "Templates/Encounters",
     "Terra-Oblivia/Species/Monsters",
+    "Terra-Oblivia/Rules and Resources",
     "Terra-Oblivia/Groups/Companies",
+    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
     "GM Tools",
-    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
-    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
-    "Terra-Oblivia/History & Lore/Lore Books/Reshaping"
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping",
+    "Terra-Oblivia/Scratch/Reshaping Storyboard.canvas",
+    "Terra-Oblivia/Scratch/Order of Events.canvas",
+    "Terra-Oblivia/Geography/Terra-Oblivia Map (WIP).canvas",
+    "Terra-Oblivia/Groups/Governments/Ashkarad Government.canvas",
+    "Terra-Oblivia/Scratch/TO Workpad.canvas",
+    "Terra-Oblivia/Reshaping WIP/Reshaping Workpad.canvas",
+    "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
+    "Arkfall/Arkfall Books/Arkfall - Lattice and Dust/Space Western Storyboard.canvas"
   ]
 }
