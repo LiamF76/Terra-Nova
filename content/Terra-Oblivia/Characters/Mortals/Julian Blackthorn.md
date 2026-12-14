@@ -27,6 +27,9 @@ Julian is very friendly. He has lost some hearing in his adventures and doesn't 
 > [!quote]
 > "I was a bad man. murderer, liar, thief. Riven gave me more chances than I deserved and it saved my life. I owe the Pilgrims everything and I will be repaying that debt until I die."
 
+> [!quote]
+> "Being held prisoner by a mad tyrant dragon in a desert will make you appreciate rivers, and snow, and freedom. Not giving that up for anything, and I'm never letting a monster like that control me again."
+
 ---
 
 ## Description
