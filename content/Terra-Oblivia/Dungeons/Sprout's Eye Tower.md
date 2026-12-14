@@ -17,7 +17,7 @@ Brainstorm:
 - **ENTRANCE GUARDIAN:** bramble knights, living thorns that have infested armor remains of Green Knights.
 - **Salt Puzzle:** Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
 - **LOOT:** 'Vial of Nightsong', magic item for rogues, note sure what it does yet
-- 
+- Voice of Ryfon / Shaj Alkhia talks to party throughout the dungeon
 
 ## TBD
 #### **Room 1: Entrance Guardian**

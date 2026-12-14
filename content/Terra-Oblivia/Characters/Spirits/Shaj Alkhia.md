@@ -1,6 +1,6 @@
 ---
 publish: false
-title: Shajalkhia
+title: Shaj Alkhia
 aliases:
   - The Last Green Knight
   - Tree of Betrayal
@@ -9,13 +9,13 @@ tags:
 Created: 2026-12-06
 ---
 
-# Shajalkhia
+# Shaj Alkhia
 
 ![[Shajalkhia-1796610475765.webp|500]]
 
 ---
 
-## Shajalkhia
+## Shaj Alkhia
 **The Last Green Knight, Tree of Betrayal**
 *Pronouns*: he/him
 
