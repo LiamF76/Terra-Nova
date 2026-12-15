@@ -15,7 +15,7 @@
 		{"id":"9aef2c4c42838170","type":"text","text":"Shrine to Calder","x":-121,"y":-260,"width":166,"height":60},
 		{"id":"82f8d947c18b7c56","type":"text","text":"Citadel","x":-1240,"y":-53,"width":101,"height":60},
 		{"id":"e1a844098f907a7f","type":"text","text":"Sprout's Eye Tower\n- Green Knights lore / ruin","x":-1080,"y":-85,"width":189,"height":124},
-		{"id":"e44fb30f73248729","x":-860,"y":-83,"width":210,"height":122,"type":"text","text":"Encunter with Kasayt?\n- Shadow appears, dialogue only"}
+		{"id":"e44fb30f73248729","x":-860,"y":-140,"width":210,"height":235,"type":"text","text":"Encunter with Kasayt?\n- Shadow appears, dialogue only\n- summons minions to attack, party can defeat pretty easily"}
 	],
 	"edges":[
 		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
