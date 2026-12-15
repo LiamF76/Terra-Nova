@@ -26,6 +26,7 @@
           {
             "id": "2ed8ee6cee2c4a92",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "kanban",
               "state": {
@@ -44,6 +45,7 @@
                   ]
                 }
               },
+              "pinned": true,
               "icon": "lucide-trello",
               "title": "CoK Kanban"
             }
