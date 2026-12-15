@@ -21,6 +21,7 @@ Backstory / Knives: https://docs.google.com/document/d/1cq2B456nO8AYB-jVD3L-Iu6Q
 	- (ARZEN) Dream on Nysria with magic jellyfish floating around thousands of elf corpses. Arzen is there but cannot speak, sitting on a rock. Writing in the sand of the yellow Moon, "Children of Daraan."
 	  ![[CoK Player Characters-1793764883793.webp|300x448]]
 - Finch is 'Min Jadid' meaning the Reborn in celestial. Arzen Osiris is searching for this 'Min Jadid' as he believes it to be connected to his soul which is also 'Min Jadid'.
+- Arzen Osiris has sent cultists from his group, [[The Emissaries of Opus Dei]], to find Finch, they are not violent unless they believe Finch's life to be in danger from the party / his adventures. They implore Finch to come with them but they cannot tell him where they are going or why, and they will attempt to poison him to sleep when they get him to hide Arzen's location
 - 
 
 ---
