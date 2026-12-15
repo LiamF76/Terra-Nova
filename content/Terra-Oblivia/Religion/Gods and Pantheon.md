@@ -3,10 +3,7 @@ publish: true
 title: Terra-Oblivia Gods and Pantheon
 aliases:
   - Gods
-  - Religion
-  - Church
   - Pantheon
-  - 
 tags:
   - Terra-Oblivia
 ---
@@ -18,7 +15,7 @@ tags:
 | God                                                      | Domain          | Subsumes                                                                             |
 | -------------------------------------------------------- | --------------- | ------------------------------------------------------------------------------------ |
 | [[Lumena]]                                               | **Light**       | Light, life, hierarchy, and nature, superiority.                                     |
-| [[Terra-Oblivia/Characters/Gods/Balthazaar\|Balthazaar]] | **Darkness**    | Darkness, chaos, the occult.                                                         |
+| [[Terra-Oblivia/Characters/Gods/Balthazaar\|Balthazaar]] | **Darkness**    | Darkness, chaos, the occult, the Abyss.                                              |
 | [[Erasaad]]                                              | **Death**       | Death, the dead, sleep, dreams.                                                      |
 | [[Oa Maton]]                                             | **Balance**     | Balance, justice, revenge, punishment, penance, extremity.                           |
 | [[Rocan Ashar]]                                          | **War**         | War, fire, victory, wisdom, strategy, bravery, legacy.                               |
@@ -83,7 +80,7 @@ Nearly all Mortals worship the Gods in some manner, even if that worship is not 
 
 Gods are often given offerings as bargains. One example is the Warlords of Ashkarad, many of whom pay a blood tithe to Rocan Ashar and his war Spirits. In exchange for great deeds dedicated to the domain of War, Rocan or his Spirits may grant boons, strength, or insight to the faithful. Gods never give something for nothing though, all gifts have a price. This system is known as [[Tithe]].
 
-For more informations on specific worship practices and groups, see [[Terra-Oblivia Gods and Pantheon|Religion]].
+For more informations on specific worship practices and groups, see [[Gods and Pantheon|Religion]].
 
 ---
 
@@ -120,6 +117,6 @@ Worship of the Old Gods, who have no names, is heretical in all places and all r
 - [[Terra-Oblivia/Religion/Divine Champions.md|Divine Champions]]
 - [[The Law of Oblivion]]
 - [[Tithe]]
-- [[Terra-Oblivia Gods and Pantheon|Religion]]
+- [[Gods and Pantheon|Religion]]
 
 <!-- SerializedQuery END -->
