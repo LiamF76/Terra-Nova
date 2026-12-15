@@ -51,16 +51,16 @@
             }
           },
           {
-            "id": "935f027839708b9a",
+            "id": "cf68b408a78fb869",
             "type": "leaf",
             "state": {
               "type": "canvas",
               "state": {
                 "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
                 "viewState": {
-                  "x": 45.832600874225776,
-                  "y": -147.25045832113682,
-                  "zoom": 1
+                  "x": -595.3568637102583,
+                  "y": 33.714984996990665,
+                  "zoom": -0.4403207598036668
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -202,9 +202,11 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "935f027839708b9a",
+  "active": "cf68b408a78fb869",
   "lastOpenFiles": [
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Characters/Ur-Daraan/Orzul-Daraa.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Nova/Characters/Dragons/Ovosath.md",
@@ -223,7 +225,6 @@
     "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
     "Terra-Oblivia/Groups/Governments/The Devout Assembly.md",
     "Terra-Oblivia/Groups/Companies/The Feathered Crown Company.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/Characters/Spirits/Calder.md",
@@ -231,7 +232,6 @@
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Rebirth, Death, and the Hours after Eternity.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Death, Rebirth, and the Hours before Eternity.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Tales from the Valley/Rising Son.md",
     "z Images/CoK Brainstorm-1797045046541.webp",
     "z Images/Julian Blackthorn-1797041929215.webp",
     "z Images/Julian Blackthorn-1797041922010.webp",
