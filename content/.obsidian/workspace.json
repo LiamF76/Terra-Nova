@@ -49,9 +49,37 @@
               "icon": "lucide-trello",
               "title": "CoK Kanban"
             }
+          },
+          {
+            "id": "c3e69911dd7cd965",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CoK Player Characters"
+            }
+          },
+          {
+            "id": "a0d6d1c0fca5e854",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Groups/Cults/The Severed Vigil.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Severed Vigil"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -185,11 +213,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "2ed8ee6cee2c4a92",
+  "active": "a0d6d1c0fca5e854",
   "lastOpenFiles": [
-    "Dashboard.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Groups/Cults/The Emissaries of Opus Dei.md",
+    "Terra-Oblivia/Groups/Cults/The Severed Vigil.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Groups/Cults/The Cult of Kasayt.md",
+    "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
+    "Dashboard.md",
     "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
     "Terra-Oblivia/Characters/Mortals/Arzen Osiris.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
@@ -211,13 +243,9 @@
     "Terra-Oblivia/History & Lore/Lore Books/Tales from the Valley/Rising Son.md",
     "Terra-Oblivia/Characters/Mortals/Amory Tau.md",
     "Terra-Nova/Books/The Sparrow Knight/The Sparrow Knight Chapter 7.md",
-    "Terra-Oblivia/Species/Monsters/The Grim.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
     "z Images/CoK Brainstorm-1797045046541.webp",
     "z Images/Julian Blackthorn-1797041929215.webp",
     "z Images/Julian Blackthorn-1797041922010.webp",
-    "Terra-Oblivia/Characters/Mortals/Nyra Forge-Seeker.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Blessed to Burn/The First Flame.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
     "z Images/The Acolyte-1796998989192.webp",
     "z Images/Sprout's Eye Tower-1796958704388.webp",

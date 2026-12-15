@@ -31,7 +31,7 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 
 **Ideas**:
 - Where does Aren's divine power of the dead war god come from?
-	- Ancestral, one of Aren's ancestors drank the blood 
+	- Ancestral, one of Aren's ancestors drank the blood from Vulcan's severed hand, the hand that commanded the Jade Sword
 - Blood rituals
 - Divination by entrails
 - Cast bones into fire
@@ -40,7 +40,11 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 	- Or the other question, would vaguely be the nature of my relationship/connection to Finch: "Is it better to be a small peace of heaven, or all of yourself?"
 	- One question is vaguely, “trust” in regards to Julian Blackthorn, Lysander Grave, and Iseul
 		- Yes, No, Yes
-- 
+- The 4 Hands of Vulcan, each hand carried a unique sword, and each fragment is tied to that sword. Aren can kill or steal the power from those individuals, cult that worships Vulcan's severed hands: [[The Severed Vigil]]
+	- Jade: Aren
+	- Obsidian: ?
+	- Fire: ?
+	- Water: ?
 
 ---
 
