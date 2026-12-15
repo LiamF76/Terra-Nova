@@ -28,6 +28,9 @@ How they speak/communicate
 > [!quote]
 > "They have stolen from me. They have stolen my love, my life, MY MANTLE! It is debt, a debt owed to me and to the universe. We will be compensated fairly, with their death. It seems an endless cycle, the Gods must die."
 
+> [!quote]
+> "In order for some to live, others must die. What are you willing to kill to live? What are you willing to die to protect? Whatever you choose doesn't matter, it only matters that you must kill for it. In order for me to survive, the Gods must die again."
+
 ---
 
 ## Description
@@ -45,6 +48,6 @@ Physical forms and appearance
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[Orzul-Dara]]
+- [[Orzul-Daraa]]
 
 <!-- SerializedQuery END -->

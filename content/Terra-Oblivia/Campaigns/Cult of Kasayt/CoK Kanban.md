@@ -12,7 +12,7 @@ tags:
 - [ ] [[CoK Cold Open Brainstorm]]
 - [ ] [[CoK Player Characters]]
 - [ ] [[CoK Act 1 Pointcrawl.canvas]]
-- [ ] [[CoK Session 3 Prep]]
+- [x] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
 - [x] [[The Feathered Crown Company]]
 - [x] Circus Encounter
@@ -48,17 +48,20 @@ tags:
 
 ## future prep
 
-- [ ] [[Nyra Forge-Seeker]]
+- [ ] Vial of Nightsong
+	- magical item, bottle of shadows that can make its wielder invisible
 - [ ] [[Julian Blackthorn]]
 	- fought Aspect of the Acolyte in ruins, went in with 2 other Pilgrim Knights (Kellan and Orwell), both died
 	- was injured, lost an arm, much weaker now
+	- needs help getting to Calder's shrine for season offering (Finch and Aren should go too)
+	- needs party to stop Kasayt cultists in Caves
+- [ ] [[Nyra Forge-Seeker]]
+	 - Aren Kane, I am not making you a new sword, I am helping you find a sword you lost long ago, hidden in your soul. We shall forge it together
 - [ ] [[Ruman Castor]]
 	- when introduced make him afraid of The Acolyte, going to Basilisk Stone to hide
 	- knows of the stone King, knows it is a demon God of ancient times, and that the Acolyte is looking for it probably to steal its power for Kasayt
 - [ ] [[Amory Tau]]
 - [ ] [[Riven Kade]]
-- [ ] Vial of Nightsong
-	- magical item, bottle of shadows that can make its wielder invisible
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
 - [ ] [[Promise Gate]]

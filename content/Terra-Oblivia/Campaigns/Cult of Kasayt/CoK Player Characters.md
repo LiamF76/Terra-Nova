@@ -15,11 +15,13 @@ Backstory / Knives: https://docs.google.com/document/d/1cq2B456nO8AYB-jVD3L-Iu6Q
 - Dreams
 - Dreams from Arzen: Warm light, screaming yelling voices muffled by the weather / sandstorms
 	- Figure calls out to you in a sandstorm. You cannot make out their voice, they are a silhouette of shadow, you cover your eyes as the storm rages around you. You move forwards and your feet sink into the sand as you step, dragging you down. The air burns, the sun is blotted out.
-- Dreams from Sathu-Dara: Pale cold light, numb and cold, feels like you are moving through water, voices are always a whisper
-	- You feel your body go numb and cold, like you have been shoved into a freezing river. The castle before you is in ruins, carved from black obsidian bricks and tattered banners run along the walls. A familiar voice, someone that you care about but do not recognize, whispers in your ear. "You were here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer."
-	- Dream on Nysria with magic jellyfish floating around thousands of elf corpses
+- Dreams from Sathu-Daraa: Pale cold light, numb and cold, feels like you are moving through water, voices are always a whisper
+	- (SATHU-DARAA) You feel your body go numb and cold, like you have been shoved into a freezing river. The castle before you is in ruins, carved from black obsidian bricks and tattered banners run along the walls. A familiar voice, someone that you care about but do not recognize, whispers in your ear. "You were here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer."
+	- (ARZEN) Dream meeting Arzen, never speaks but Finch can feel who he is. Can't talk but can communicate through moving his form. Points to Finch's amulet and moves the hands on a clock slowly, then faster, then impossibly fast, then it freezes and turns backwards. Arzen nods to Finch then destroys the clock. 
+	- (ARZEN) Dream on Nysria with magic jellyfish floating around thousands of elf corpses. Arzen is there but cannot speak, sitting on a rock. Writing in the sand of the yellow Moon, "Children of Daraan."
 	  ![[CoK Player Characters-1793764883793.webp|300x448]]
 - Finch is 'Min Jadid' meaning the Reborn in celestial. Arzen Osiris is searching for this 'Min Jadid' as he believes it to be connected to his soul which is also 'Min Jadid'.
+- Arzen Osiris has sent cultists from his group, [[The Emissaries of Opus Dei]], to find Finch, they are not violent unless they believe Finch's life to be in danger from the party / his adventures. They implore Finch to come with them but they cannot tell him where they are going or why, and they will attempt to poison him to sleep when they get him to hide Arzen's location
 - 
 
 ---
@@ -30,7 +32,7 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 
 **Ideas**:
 - Where does Aren's divine power of the dead war god come from?
-	- Ancestral, one of Aren's ancestors drank the blood 
+	- Ancestral, one of Aren's ancestors drank the blood from Vulcan's severed hand, the hand that commanded the Jade Sword
 - Blood rituals
 - Divination by entrails
 - Cast bones into fire
@@ -39,7 +41,11 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 	- Or the other question, would vaguely be the nature of my relationship/connection to Finch: "Is it better to be a small peace of heaven, or all of yourself?"
 	- One question is vaguely, “trust” in regards to Julian Blackthorn, Lysander Grave, and Iseul
 		- Yes, No, Yes
-- 
+- The 4 Hands of Vulcan, each hand carried a unique sword, and each fragment is tied to that sword. Aren can kill or steal the power from those individuals, cult that worships Vulcan's severed hands: [[The Severed Vigil]]
+	- Jade: Aren
+	- Obsidian: ?
+	- Fire: ?
+	- Water: ?
 
 ---
 
