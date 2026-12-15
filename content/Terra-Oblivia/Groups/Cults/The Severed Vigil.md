@@ -12,16 +12,29 @@ Created: 2026-12-15
 
 The Severed Vigil is a cult of the Old Gods who worship fragments of the Old War God. Specifically they worship their God's severed Hands, all that remained of it after the New Gods rose.
 
+---
+
 ## The 4 Hands
 
-- **Jade**
-	- 
-- **Obsidian**
-	- 
-- **Fire**
-	- 
-- **Water**
-	- 
+### **Jade**
+
+*Fragment: Aren Kane*
+tbd
+
+### **Obsidian**
+
+*Fragment: Unknown*
+tbd
+
+### **Fire**
+
+*Fragment: Unknown*
+tbd
+
+### **Water**
+
+*Fragment: Unknown*
+tbd
 
 ---
 
