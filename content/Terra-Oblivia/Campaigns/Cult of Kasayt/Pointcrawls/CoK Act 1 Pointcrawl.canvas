@@ -10,11 +10,11 @@
 		{"id":"e9622b9fa210de8b","type":"text","text":"Basilisk Stone\n- safety\n- meet Ruman Castor","x":1860,"y":-104,"width":250,"height":127},
 		{"id":"28e4dfeaeeaa99ff","type":"text","text":"The Catwalk\n- path to Basilisk stone, dangerous mountain passes\n- hunted by Kasayt minions / monsters on the way","x":1580,"y":-160,"width":250,"height":236},
 		{"id":"44c9d9b6716b568b","type":"text","text":"Caves of Ungol (DUNGEON)\n- first encounter with Acolyte / Sana","x":140,"y":-23,"width":161,"height":233},
-		{"id":"9aef2c4c42838170","type":"text","text":"Shrine to Calder","x":137,"y":-128,"width":167,"height":60},
 		{"id":"f1cac9fedc08dfe3","type":"text","text":"The Promise Gate\n- Path to Basilisk Stone / Julian sends them because he can't activate it himself","x":580,"y":1,"width":250,"height":184},
 		{"id":"1f340b945f495dd8","type":"text","text":"The Silver Temple\n- Kasayt minions / Seeker sends them for material for Aren's sword, and something that can awaken Bael's memory","x":580,"y":-277,"width":250,"height":209},
 		{"id":"0d05ba38942ac22f","type":"text","text":"Orphan's Grove\n- Meet Julian and Forge-Seeker\n- Julian asks party to go stop Sana in Ungol","x":-120,"y":-153,"width":164,"height":260},
-		{"id":"781a97a75ada3cd7","type":"text","text":"Orphan's Grove","x":360,"y":-54,"width":164,"height":60}
+		{"id":"781a97a75ada3cd7","type":"text","text":"Orphan's Grove","x":360,"y":-54,"width":164,"height":60},
+		{"id":"9aef2c4c42838170","type":"text","text":"Shrine to Calder","x":-121,"y":-260,"width":166,"height":60}
 	],
 	"edges":[
 		{"id":"bbd92366248dcf71","fromNode":"82f8d947c18b7c56","fromSide":"right","toNode":"e1a844098f907a7f","toSide":"left"},
@@ -32,10 +32,10 @@
 		{"id":"c9907c2f7c4a3997","fromNode":"d25e7b0984b27f78","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"},
 		{"id":"53fe051021b15334","fromNode":"2b356050d6b325d6","fromSide":"right","toNode":"0d05ba38942ac22f","toSide":"left"},
 		{"id":"0d29fe539d9c0064","fromNode":"0d05ba38942ac22f","fromSide":"right","toNode":"44c9d9b6716b568b","toSide":"left"},
-		{"id":"1c8d513ff56b1c86","fromNode":"9aef2c4c42838170","fromSide":"left","toNode":"0d05ba38942ac22f","toSide":"top"},
 		{"id":"39ff6d1dc7c2406a","fromNode":"44c9d9b6716b568b","fromSide":"right","toNode":"781a97a75ada3cd7","toSide":"left"},
 		{"id":"f147740439bb218d","fromNode":"781a97a75ada3cd7","fromSide":"right","toNode":"1f340b945f495dd8","toSide":"left"},
 		{"id":"2ab4bbd1a0e9b0d7","fromNode":"781a97a75ada3cd7","fromSide":"right","toNode":"f1cac9fedc08dfe3","toSide":"left"},
-		{"id":"3a98c2fde9b2f5e1","fromNode":"0d05ba38942ac22f","fromSide":"top","toNode":"9aef2c4c42838170","toSide":"left"}
+		{"id":"c9def7640a8aacc5","fromNode":"9aef2c4c42838170","fromSide":"bottom","toNode":"0d05ba38942ac22f","toSide":"top"},
+		{"id":"e6e6c4fe3756e539","fromNode":"0d05ba38942ac22f","fromSide":"top","toNode":"9aef2c4c42838170","toSide":"bottom"}
 	]
 }

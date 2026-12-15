@@ -49,6 +49,7 @@ tags:
 ## future prep
 
 - [ ] [[Nyra Forge-Seeker]]
+	 - Aren Kane, I am not making you a new sword, I am helping you find a sword you lost long ago, hidden in your soul. We shall forge it together
 - [ ] [[Julian Blackthorn]]
 	- fought Aspect of the Acolyte in ruins, went in with 2 other Pilgrim Knights (Kellan and Orwell), both died
 	- was injured, lost an arm, much weaker now

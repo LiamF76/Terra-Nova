@@ -49,9 +49,26 @@
               "icon": "lucide-trello",
               "title": "CoK Kanban"
             }
+          },
+          {
+            "id": "935f027839708b9a",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 45.832600874225776,
+                  "y": -147.25045832113682,
+                  "zoom": 1
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -185,10 +202,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "2ed8ee6cee2c4a92",
+  "active": "935f027839708b9a",
   "lastOpenFiles": [
-    "Terra-Oblivia/Characters/Ur-Daraan/Orzul-Daraa.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Characters/Ur-Daraan/Orzul-Daraa.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Nova/Characters/Dragons/Ovosath.md",
     "Terra-Oblivia/Groups/Cults/The Severed Vigil.md",
