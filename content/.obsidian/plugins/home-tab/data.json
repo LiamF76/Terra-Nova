@@ -22,16 +22,7 @@
   "showShortcuts": true,
   "markdownOnly": false,
   "unresolvedLinks": false,
-  "recentFilesStore": [
-    {
-      "filepath": "Dashboard.md",
-      "timestamp": 1797460299100
-    },
-    {
-      "filepath": "Terra-Oblivia/Characters/Demons/Arkos.md",
-      "timestamp": 1797460298757
-    }
-  ],
+  "recentFilesStore": [],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,

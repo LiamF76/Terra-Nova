@@ -1,28 +1,22 @@
 ---
+
 kanban-plugin: board
 tags:
   - Terra-Oblivia
+
 ---
 
 ## PRIORITY
 
 - [x] [[Terra-Oblivia History]]
 	- event involving fire magic, reason it is outlawed and feared?
-- [x] [[Mortal Ancestries]]
-- [ ] [[Terra-Oblivia Magic]]
 
 
 ## Questions
 
 - [ ] [[Terra-Oblivia Wiki Homepage]]
 - [ ] [[TO Idea Dump]]
-- [ ] [[Terra-Oblivia GRAPES]]
-- [ ] Where do mortal races come from?
-	- elves were created to protect magic
-	- dwarves created to protect the earth
-	- humans created to evolve and face challenges they couldnt predict
-	- dragonborn created to rule
-	- Scarborn created as a warning
+- [ ] [[G.R.A.P.E.S. World-Building Checklist]]
 
 
 ## Major Factors
@@ -41,11 +35,8 @@ tags:
 	- how religion works, devotion, afterlife, favor, etc
 - [x] [[Tithe]]
 - [x] [[The Law of Oblivion]]
-- [ ] [[Terra-Oblivia/Religion/Spirits]]
+- [x] [[Terra-Oblivia/Religion/Spirits]]
 	- reference table of great spirits, domains, etc
-- [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
-- [ ] [[Terra-Oblivia/Species/Dragons]]
-- [ ] [[Dragonborn]]
 
 
 ## Magic

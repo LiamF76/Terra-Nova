@@ -1,49 +1,56 @@
 
-# God Name
-#### Titles: 
-**Domain**: 
-**One-line summary**: 
+# Name
+
+![[image.png|300]]
 
 ---
 
-## Nature
-**Dragon form**: (what they look like, and how their birth mutated them)
-**Temperament**: 
-**Manner of speech**: (when they speak at all)
-**What their birth left in them**: (traits from the Dragon, the Abyssal poison, and the Old Gods fused into them)
+## Name
+**titles, epithets** 
+*Pronouns*: 
+*Domain*: (one line, matches the Pantheon table)
 
 ---
 
-## Domain
-**What it covers in practice**: (beyond the one-line summary in the Pantheon table)
-**Edge cases and contradictions**: (what falls between this domain and another)
-**Symbols and omens**: 
+## Voice
+
+How they speak, and whether they speak at all
+
+> [!quote] 
+> "Quote"
+
+> [!quote] 
+> "Quote"
 
 ---
 
-## Realm
-**Their domain in the Heavens**: (what it looks like, and what rules it runs on)
-**Who they let in**: 
+## Description
+
+Dragon form, and how their birth mutated them. Temperament.
 
 ---
 
-## Relationships
-**Other Gods**: (one line each, such as allies, rivals, or those they defer to)
-**Role in divine disputes:** (how they behave when a dispute is settled by Spirits)
+## Important Info
+
+- **Domain in practice**: what it really covers, and where it blurs into another god's
+- **Birthright**: what the Dragon, the Abyssal poison, and the Old Gods left in them
+- **Realm**: their domain in the Heavens, its rules, and who they let in
+- **Relationships**: allies, rivals, those they defer to; how they act in Spirit-settled disputes
+- **Symbols and omens**: sacred signs and colors, and the portents that mark their attention
 
 ---
 
 ## Worship and the Tithe
-**Health of their worship**: (thriving, fading, or at risk of being forgotten)
-**What they ask of the faithful**: 
-**Gifts they grant, and the price of each**: 
-**Why people turn to them**: (circumstance and need, not race)
-**Where worship is strongest**: 
+
+- **Health of worship**: thriving, fading, or at risk of being forgotten
+- **Asks of the faithful**: offerings, vows, taboos, or acts of devotion, such as a burned first harvest or a vow of silence
+- **Gifts and their price**: each boon and what it costs, such as foresight paid for in sleepless nights
+- **Who turns to them, and where**: need and circumstance; strongest regions
 
 ---
 
 ## In Play
-**Signs of favor**: 
-**Signs of displeasure**: 
-**How they could shape a campaign**: 
-**Story hooks**: 
+
+- **Signs of favor**: how blessing shows itself, such as fair winds, a sacred animal's visit, or a dream of their realm
+- **Signs of displeasure**: how anger shows itself, such as spoiled offerings, silenced prayers, or a mark on the skin
+- **Story hooks**: including how they could shape a campaign

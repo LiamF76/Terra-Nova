@@ -4,13 +4,16 @@
 	- Deimos 
 	- Virgil
 	- Caspian
+	- Finch
 - ##### Audrey
 	- Ryfon
 	- Pontius
 	- Antigone
+	- Kori
 - #####  Hunter
 	- Locket
 	- Ivys
+	- Aren Kane
 - ##### Dawson
 	- Reister
 - ##### Ariana
@@ -18,3 +21,5 @@
 - ##### Hannah
 	- Ruby
 	- Owlin girl
+- Shawn
+	- Bael

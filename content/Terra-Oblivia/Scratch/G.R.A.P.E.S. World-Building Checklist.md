@@ -1,6 +1,6 @@
 ---
 publish: false
-title:
+title: G.R.A.P.E.S. World-Building Checklist
 aliases:
 tags:
   - Terra-Oblivia
