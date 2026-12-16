@@ -9,7 +9,7 @@ Created: 2026-12-15
 
 # Arkos
 
-![[image.png|300]]
+![[Arkos-1797384377859.webp|400]]
 
 ---
 
