@@ -22,6 +22,31 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "9cd014d2794afdd3",
+            "type": "leaf",
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "icon": "lucide-trello",
+              "title": "CoK Kanban"
+            }
           }
         ]
       }
@@ -159,6 +184,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Dashboard.md",
     "z Images/Kairos Bontell-1797375545551.webp",
     "z Images/Arkos-1797384377859.webp",
     "z Images/Amira-1797383468337.webp",
@@ -174,7 +201,6 @@
     "Terra-Oblivia/Characters/Demons/Ajax.md",
     "Terra-Oblivia/Characters/Demons",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Terra-Oblivia/Characters/Ur-Daraan/Orzul-Daraa.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
@@ -183,7 +209,6 @@
     "Terra-Oblivia/Groups/Cults/The Emissaries of Opus Dei.md",
     "Terra-Oblivia/Groups/Cults/The Cult of Kasayt.md",
     "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
-    "Dashboard.md",
     "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
     "Terra-Oblivia/Characters/Mortals/Arzen Osiris.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
@@ -198,7 +223,6 @@
     "z Images/The Acolyte-1796998989192.webp",
     "z Images/Sprout's Eye Tower-1796958704388.webp",
     "z Images/Fell Drakes-1796952482282.webp",
-    "z Images/Fell Drakes-1796952466260.webp",
     "Templates/Sessions",
     "Terra-Oblivia/Species/Monsters",
     "Terra-Oblivia/Rules and Resources",
