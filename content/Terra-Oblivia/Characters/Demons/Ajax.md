@@ -2,7 +2,7 @@
 publish: false
 title: Ajax
 aliases:
-  - Demon Prince of Fire
+  - The Demon Prince of Fire
 tags:
   - Terra-Oblivia
 Created: 2026-12-15
@@ -15,7 +15,7 @@ Created: 2026-12-15
 ---
 
 ## Ajax
-**Demon Prince of Fire**
+**The Demon Prince of Fire**
 *Pronouns*: he/him
 
 ---

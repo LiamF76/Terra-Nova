@@ -2,6 +2,7 @@
 publish: false
 title: Arkos
 aliases:
+  - The Demon Prince of Darkness
 tags:
   - Terra-Oblivia
 Created: 2026-12-15
@@ -14,7 +15,7 @@ Created: 2026-12-15
 ---
 
 ## Arkos
-**Demon Prince of Darkness**
+**The Demon Prince of Darkness**
 *Pronouns*: he/him
 
 ---

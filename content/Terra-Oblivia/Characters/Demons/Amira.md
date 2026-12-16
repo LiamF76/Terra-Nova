@@ -2,7 +2,7 @@
 publish: false
 title: Amira
 aliases:
-  - Demon Prince of Blood
+  - The Demon Prince of Blood
 tags:
   - Terra-Oblivia
 Created: 2026-12-15
@@ -15,7 +15,7 @@ Created: 2026-12-15
 ---
 
 ## Amira
-**Demon Prince of Blood**
+**The Demon Prince of Blood**
 *Pronouns*: she/her
 
 ---

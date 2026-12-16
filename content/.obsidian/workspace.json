@@ -82,7 +82,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -213,13 +213,13 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "d969d7417f854a4d",
+  "active": "4f328035c8ba1484",
   "lastOpenFiles": [
+    "Terra-Oblivia/Characters/Demons/Amira.md",
+    "Terra-Oblivia/Characters/Demons/Ajax.md",
     "Terra-Oblivia/Characters/Demons/Arkos.md",
     "Terra-Oblivia/Religion/Demons.md",
     "z Images/Arkos-1797384377859.webp",
-    "Terra-Oblivia/Characters/Demons/Ajax.md",
-    "Terra-Oblivia/Characters/Demons/Amira.md",
     "z Images/Amira-1797383468337.webp",
     "z Images/Ajax-1797382530851.webp",
     "Templates/God Template.md",
