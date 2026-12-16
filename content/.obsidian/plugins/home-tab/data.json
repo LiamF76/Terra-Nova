@@ -22,16 +22,7 @@
   "showShortcuts": true,
   "markdownOnly": true,
   "unresolvedLinks": false,
-  "recentFilesStore": [
-    {
-      "filepath": "Dashboard.md",
-      "timestamp": 1797431510291
-    },
-    {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-      "timestamp": 1797431510173
-    }
-  ],
+  "recentFilesStore": [],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,

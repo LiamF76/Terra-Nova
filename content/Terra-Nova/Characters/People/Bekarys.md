@@ -8,7 +8,7 @@ Voice: friendly wizard, "Greetings young wolves, welcome to my shop!"
 
 Description: 5'6 human, tan skin and black hair with golden red eyes that glow like small torches. Wears robes of fall colors that shines like stained glass, carries a lamp/ staff with a magical firefly inside it. Well trimmed beard and goatee.
 
-Important Info: Actually [[Kairos]] in disguise, owner of the Firefly's Emporium, childhood best friend of Elena Syrell.
+Important Info: Actually [[Terra-Nova/Characters/People/Kairos]] in disguise, owner of the Firefly's Emporium, childhood best friend of Elena Syrell.
 
 Statblock: [[bekarys.png]]
 

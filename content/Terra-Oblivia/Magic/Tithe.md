@@ -12,7 +12,7 @@ Created: 2026-10-10
 > [!Quote] An Unnamed Spirit of War, Child of Rocan Ashar
 > *"You kill in my father's name, and offer the heads of your enemies at my shrine. You pay in prayer and offerings, and I drink from that gift. I take what I need to live and a bit more to grow. The rest flows upwards to Rocan Ashar, and thus the Tithe is paid."*
 
-Tithe is the divine law of worship, the system that dictates how [[Terra-Oblivia Religion|Religion]]flows into the [[Spirit|Spirit]], and how that flows from the Spirits to the [[Terra-Oblivia Gods and Pantheon|Gods]]. This Tithe is not a spell to be cast or rule to be followed, it is a truth of the universe.
+Tithe is the divine law of worship, the system that dictates how [[Religion|Religion]]flows into the [[Spirit|Spirit]], and how that flows from the Spirits to the [[Gods and Pantheon|Gods]]. This Tithe is not a spell to be cast or rule to be followed, it is a truth of the universe.
 
 ## The Flow of Tithe
 
@@ -30,9 +30,9 @@ Mortal mages who are Spirit Bonded gain magic through this Tithe. If their Spiri
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[Terra-Oblivia Religion|Religion]]
+- [[Religion|Religion]]
 - [[Spirit|Spirit]]
-- [[Terra-Oblivia Gods and Pantheon|Gods]]
+- [[Gods and Pantheon|Gods]]
 - [[Terra-Oblivia Magic|Magic]]
 
 <!-- SerializedQuery END -->

@@ -9,13 +9,13 @@ tags:
 Created: 2026-09-21
 ---
 
-# Terra-Oblivia Spirits
+# Spirits
 
-Great Spirits are divine beings tied to a [[Terra-Oblivia Gods and Pantheon|Gods]] domain. Each one governs one narrow aspect of it, and mortals often pray to a Spirit more directly than to the God. Below the Great Spirits are Minor Spirits, who govern smaller or local things. These Spirits act as conduits for [[Terra-Oblivia Religion|Religious]] worship of the Gods through the [[Tithe]] system. 
+Great Spirits are divine beings tied to a [[Gods and Pantheon|Gods]] domain. Each one governs one narrow aspect of it, and mortals often pray to a Spirit more directly than to the God. Below the Great Spirits are Minor Spirits, who govern smaller or local things. These Spirits act as conduits for [[Religion|Religious]] worship of the Gods through the [[Tithe]] system. 
 
 Though Great Spirits are the main conduit of worship, they are rare to see, often times only attending gatherings or stopping at temples to gather their accumulated Tithe, and send it onwards to the heavens. It is a blessing to see a Great Spirit and an honor to speak with one. Many of the Great Spirits travel across the world, moving from temple to temple and rarely staying in one location for long, seeking to gather and guard as much of their domain as possible.
 
-When Spirits die the create a material called [[Celestial Gold]].
+When Spirits die the create a material called [[Celestial Gold]]. This can take the form of their flesh, bones, blood, or any other material from their body solidifying into Celestial Gold.
 
 Some Spirits may not be added to this list, see the Spirits folder under Terra-Oblivia -> Characters -> Spirits to see all Spirits in Terra-Oblivia.
 
@@ -41,12 +41,18 @@ The 4 Season Spirits are the religion of [[The Triarch]], where each season is t
 
 ---
 
+## Abyssal Spirits
+
+Spirits exist outside the Material Plane. Those who are related to the Abyss are known as [[Demons]].
+
+---
+
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[Terra-Oblivia Gods and Pantheon|Gods]]
-- [[Terra-Oblivia Religion|Religious]]
+- [[Gods and Pantheon|Gods]]
+- [[Religion|Religious]]
 - [[Tithe]]
 - [[Celestial Gold]]
 - [[The Triarch]]
