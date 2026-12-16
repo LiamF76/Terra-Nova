@@ -166,5 +166,7 @@
   "minimal-style@@tx3@@light": "#8C7559",
   "minimal-style@@code-background@@light": "#EFE4CB",
   "minimal-style@@code-normal@@light": "#7A3B2E",
-  "minimal-style@@checkbox-color@@light": "#8B3A2B"
+  "minimal-style@@checkbox-color@@light": "#8B3A2B",
+  "minimal-advanced@@font-ui-small": 15,
+  "minimal-advanced@@font-ui-smaller": 13
 }
