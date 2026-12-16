@@ -20,8 +20,8 @@ Demons are [[Terra-Oblivia/Religion/Spirits|Spirits]] of [[The Abyss]]. While th
 There are 3 Demon Princes, the 3 children of Balthazaar and Great Spirits of the Abyss. 
 
 - **The Demon Prince of Fire:** [[Ajax]]
-- **The Demon Prince of Blood:** Amira
-- **The Demon Prince of Darkness:** Arkos
+- **The Demon Prince of Blood:** [[Amira]]
+- **The Demon Prince of Darkness:** [[Arkos]]
 
 ---
 

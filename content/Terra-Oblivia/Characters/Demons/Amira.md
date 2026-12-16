@@ -10,7 +10,7 @@ Created: 2026-12-15
 
 # Amira
 
-![[image.png|300]]
+![[Amira-1797383468337.webp|400]]
 
 ---
 
