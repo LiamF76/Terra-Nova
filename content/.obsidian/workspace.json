@@ -24,24 +24,6 @@
             }
           },
           {
-            "id": "f43dbaf42bccaaae",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": []
-                }
-              },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "Terra-Oblivia Kanban"
-            }
-          },
-          {
             "id": "4d24a3b430c5b747",
             "type": "leaf",
             "pinned": true,
@@ -199,12 +181,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "f43dbaf42bccaaae",
+  "active": "4d24a3b430c5b747",
   "lastOpenFiles": [
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Terra-Oblivia/Species/Dragons.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Kanban.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Magic/The Sacrament of Oblivion.md",
+    "Terra-Oblivia/Magic/Tithe.md",
+    "Terra-Oblivia/Magic/Abyssal Storm.md",
+    "Terra-Oblivia/Species/Dragons.md",
     "Terra-Oblivia/Species/Dragonborn.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia GRAPES.md",
     "Terra-Oblivia/Magic/Terra-Oblivia Magic.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Dashboard.md",
@@ -229,10 +215,6 @@
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Nova/Characters/Dragons/Ovosath.md",
     "Terra-Oblivia/Groups/Cults/The Severed Vigil.md",
-    "Terra-Oblivia/Groups/Cults/The Emissaries of Opus Dei.md",
-    "Terra-Oblivia/Groups/Cults/The Cult of Kasayt.md",
-    "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
-    "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "z Images/CoK Brainstorm-1797045046541.webp",
     "z Images/Julian Blackthorn-1797041929215.webp",

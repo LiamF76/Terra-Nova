@@ -6,6 +6,7 @@ kanban-plugin: board
 
 ## Questions
 
+- [ ] [[Terra-Oblivia GRAPES]]
 - [ ] Where do souls go when they die?
 - [ ] Visualize Cosmology and relationship between planes
 
@@ -14,6 +15,9 @@ kanban-plugin: board
 
 - [ ] [[Terra-Oblivia Magic]]
 - [ ] [[Terra-Oblivia/Species/Dragons|Dragons]]
+- [ ] [[Abyssal Storm]]
+- [ ] [[Storm-Seer]]
+- [ ] [[Celestial Gold]]
 
 
 ## Mortals
@@ -32,6 +36,32 @@ kanban-plugin: board
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Dragonborn]]
 
+## Gods
+
+- [ ] [[Aevarus]]
+- [ ] [[Terra-Oblivia/Characters/Gods/Balthazaar|Balthazaar]]
+- [ ] [[Datura Ferhaus]]
+- [ ] [[Erasaad]]
+- [ ] [[Kamara Desos]]
+- [ ] [[Krokha Inam]]
+- [ ] [[Lumena]]
+- [ ] [[Miragrim Ysor]]
+- [ ] [[Oa Maton]]
+- [ ] [[Rocan Ashar]]
+- [ ] [[Vespar Telarum]]
+
+## Planes
+
+- [ ] [[Terra-Oblivia Planes.canvas]]
+- [ ] [[Temporal Plane]]
+- [ ] [[The Infinite Road]]
+- [ ] [[The Primordium]]
+- [ ] [[The Heavens]]
+- [ ] [[The Dream Plane]]
+- [ ] [[The Ascendant Plane]]
+- [ ] [[The Material Plane]]
+- [ ] [[The Abyss]]
+- [ ] [[The Deep]]
 
 
 

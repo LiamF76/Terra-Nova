@@ -37,7 +37,6 @@ tags:
 - [x] [[The Law of Oblivion]]
 - [x] [[Terra-Oblivia/Religion/Spirits]]
 	- reference table of great spirits, domains, etc
-- [ ] [[Dragonborn]]
 
 
 ## Magic
