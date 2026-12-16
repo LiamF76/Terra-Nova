@@ -46,6 +46,7 @@ kanban-plugin: board
 
 ## Gods
 
+- [ ] Redo all with new template
 - [ ] [[Aevarus]]
 - [ ] [[Terra-Oblivia/Characters/Gods/Balthazaar|Balthazaar]]
 - [ ] [[Datura Ferhaus]]
