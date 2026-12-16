@@ -16,7 +16,7 @@ tags:
 
 - [ ] [[Terra-Oblivia Wiki Homepage]]
 - [ ] [[TO Idea Dump]]
-- [ ] [[Terra-Oblivia GRAPES]]
+- [ ] [[G.R.A.P.E.S. World-Building Checklist]]
 
 
 ## Major Factors

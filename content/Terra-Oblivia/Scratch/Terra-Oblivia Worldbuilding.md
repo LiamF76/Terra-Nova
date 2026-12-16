@@ -6,7 +6,13 @@ kanban-plugin: board
 
 ## Questions
 
-- [ ] [[Terra-Oblivia GRAPES]]
+- [ ] [[G.R.A.P.E.S. World-Building Checklist]]
+	- Geography
+	- Religion
+	- Achievements
+	- Politics
+	- Economics
+	- Social Structure
 - [ ] Where do souls go when they die?
 - [ ] Visualize Cosmology and relationship between planes
 
@@ -35,6 +41,8 @@ kanban-plugin: board
 
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Dragonborn]]
+- [ ] Holidays
+
 
 ## Gods
 
@@ -50,6 +58,7 @@ kanban-plugin: board
 - [ ] [[Rocan Ashar]]
 - [ ] [[Vespar Telarum]]
 
+
 ## Planes
 
 - [ ] [[Terra-Oblivia Planes.canvas]]
@@ -62,6 +71,7 @@ kanban-plugin: board
 - [ ] [[The Material Plane]]
 - [ ] [[The Abyss]]
 - [ ] [[The Deep]]
+
 
 
 
