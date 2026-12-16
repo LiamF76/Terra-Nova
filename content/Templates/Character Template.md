@@ -1,9 +1,3 @@
----
-publish: false
-title:
-aliases:
-tags:
----
 
 # Name
 
