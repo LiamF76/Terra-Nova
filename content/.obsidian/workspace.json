@@ -24,19 +24,34 @@
             }
           },
           {
-            "id": "9cd014d2794afdd3",
+            "id": "f43dbaf42bccaaae",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "kanban",
               "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": []
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "Terra-Oblivia Kanban"
+            }
+          },
+          {
+            "id": "4d24a3b430c5b747",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
                 "kanbanViewState": {
                   "kanban-plugin": "board",
                   "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
                     false,
                     false,
                     false,
@@ -44,11 +59,13 @@
                   ]
                 }
               },
+              "pinned": true,
               "icon": "lucide-trello",
-              "title": "CoK Kanban"
+              "title": "Terra-Oblivia Worldbuilding"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -182,10 +199,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "f43dbaf42bccaaae",
   "lastOpenFiles": [
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Species/Dragons.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Kanban.md",
+    "Terra-Oblivia/Species/Dragonborn.md",
+    "Terra-Oblivia/Magic/Terra-Oblivia Magic.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Dashboard.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "z Images/Kairos Bontell-1797375545551.webp",
     "z Images/Arkos-1797384377859.webp",
     "z Images/Amira-1797383468337.webp",
@@ -210,11 +233,6 @@
     "Terra-Oblivia/Groups/Cults/The Cult of Kasayt.md",
     "Terra-Oblivia/Religion/Terra-Oblivia Religion.md",
     "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
-    "Terra-Oblivia/Characters/Mortals/Arzen Osiris.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "Terra-Oblivia/Characters/Spirits/Shaj Alkhia.md",
-    "Terra-Oblivia/Groups/Knight Orders/Pilgrim Knights.md",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "z Images/CoK Brainstorm-1797045046541.webp",
     "z Images/Julian Blackthorn-1797041929215.webp",
