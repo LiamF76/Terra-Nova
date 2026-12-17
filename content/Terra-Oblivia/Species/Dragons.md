@@ -9,9 +9,9 @@ Created: 2026-09-01
 
 # Dragons, The New Gods
 
-The New Gods are dragons, and Dragons are divine. Many dragons are worshipped like living Gods, respected and feared in all lands and cultures. Even those who do not worship or revere Dragons still recognize their divine might, and know they must defend themselves against it.
+The [[Gods and Pantheon|Gods]] are Dragons, and Dragons are Divine. Many dragons are worshipped like living Gods, respected and feared in all lands and cultures. Even those who do not worship or revere Dragons still recognize their divine might, and know they must defend themselves against it.
 
-All the [[Gods and Pantheon|Gods]] are Dragons, born from their scaled forms, but the Dragons that inhabit Terra-Oblivia today are not literal Gods. Technically they are [[Terra-Oblivia/Religion/Spirits|Spirits]], as they are the descendants of Gods, but they are held in their own category due to their unique power, freedom, and closer relation to the Gods.
+The Dragons that inhabit Terra-Oblivia today are not literal Gods. Technically they are [[Terra-Oblivia/Religion/Spirits|Spirits]], as they are the descendants of Gods, but they are held in their own category due to their unique power, freedom, and closer relation to the Gods.
 
 ---
 
@@ -20,6 +20,8 @@ All the [[Gods and Pantheon|Gods]] are Dragons, born from their scaled forms, bu
 Some religions view Dragons as the Divine test of mortal strength. To honor their Gods, followers must do battle against the Dragons and prove their worth. 
 
 Others believe Dragons should never be fought at all, only served or appeased. In this view, mortal strength was never meant to be proven against the divine, only offered up to it. Warlords who pay tribute to dragons (as in Ashkarad) are not seen as cowards, but as the truly devout — those wise enough to recognize their place beneath a god, rather than presuming to test themselves against one.
+
+Many Dragons receive worship, such as those who rule as Dragon Kings in Ashkarad, but they do not pay this Tithe upwards to a specific God. Tithe and worship given to Dragons is paid upwards between all the Gods, sustaining the idea and concept of Draconic Divinity instead of a singular God.
 
 ---
 
