@@ -11,11 +11,13 @@ Created: 2026-09-01
 
 The New Gods are dragons, and Dragons are divine. Many dragons are worshipped like living Gods, respected and feared in all lands and cultures. Even those who do not worship or revere Dragons still recognize their divine might, and know they must defend themselves against it.
 
+All the [[Gods and Pantheon|New Gods]] are Dragons, born from their scaled forms, but the Dragons that inhabit Terra-Oblivia today are not literal Gods. Technically they are Spirits, as they are the descendants of Gods, but they are held in their own category due to their unique power, freedom, and closer relation to the Gods.
+
 ---
 
 ## Religious Views on Dragons
 
-Some religions view Dragons as the Divine test of mortal strength. To honor their Gods, followers must do battle against the Dragons and prove their worth.
+Some religions view Dragons as the Divine test of mortal strength. To honor their Gods, followers must do battle against the Dragons and prove their worth. 
 
 Others believe Dragons should never be fought at all, only served or appeased. In this view, mortal strength was never meant to be proven against the divine, only offered up to it. Warlords who pay tribute to dragons (as in Ashkarad) are not seen as cowards, but as the truly devout — those wise enough to recognize their place beneath a god, rather than presuming to test themselves against one.
 
@@ -31,11 +33,11 @@ The prevailing wisdom is not to fight or oppose dragons, and to seek to appease 
 
 ## The Three Kinds of Dragons
 
-| Type                  | Rarity                      | Traits                          |
-| --------------------- | --------------------------- | ------------------------------- |
-| **Chromatic Dragons** | Rare                        | Powerful, violent, rulers       |
-| **Metallic Dragons**  | Extremely rare              | Powerful, honorable, protectors |
-| **Wish Dragons**      | One lives on each continent | Secretive, tricksters           |
+| Type                  | Rarity                      | Traits                       |
+| --------------------- | --------------------------- | ---------------------------- |
+| **Chromatic Dragons** | Rare                        | Powerful, violent, rulers    |
+| **Metallic Dragons**  | Extremely rare              | Regal, honorable, protectors |
+| **Wish Dragons**      | One lives on each continent | Secretive, tricksters        |
 
 ---
 
