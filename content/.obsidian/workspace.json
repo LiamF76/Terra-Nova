@@ -22,32 +22,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "4d24a3b430c5b747",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "Terra-Oblivia Worldbuilding"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -181,10 +157,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "4d24a3b430c5b747",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Templates/Party Role Template.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Templates/Party Role Template.md",
     "Terra-Oblivia/Characters/Gods/Balthazaar.md",
     "Terra-Oblivia/Characters/Gods/Vespar Telarum.md",
     "Terra-Oblivia/Characters/Gods/Aevarus.md",
