@@ -45,6 +45,7 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 	- Jade: Aren
 	- Obsidian: ?
 	- Fire: ?
+	- ![[CoK Player Characters-1797537760472.webp|300x319]]
 	- Water: ?
 
 ---
