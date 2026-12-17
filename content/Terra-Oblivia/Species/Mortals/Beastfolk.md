@@ -12,7 +12,7 @@ Brainstorm:
 - Each kind of Beastfolk keeps its own customs, and many live in tribes or clans in the wild places of Terra-Oblivia. 
 - Their magic is often instinctive and tied to the land rather than to bloodlines. 
 - In cities they are common enough, but they often face suspicion and are treated as “lesser” by Humans and Dragonborn alike.
-
+ 
 # Beastfolk
 
 tbd
