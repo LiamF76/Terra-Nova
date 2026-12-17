@@ -11,9 +11,6 @@ tags:
 Created: 2026-10-11
 ---
 
-**Dragon form**: 
-**Temperament**: Aevarus is as wild as his domain, often flipping between periods of great calm and violent rampages and rage. If you find Aevarus in a good mood, he is likely to grant your wishes, but catch him in a hunt, and you will likely be hunted next. His mood is often influenced by those around him, especially his children. When surrounded by his monstrous sons like the Hydra and Trolls, he will be quick to anger. When laying in the sun with the horses and rabbits, he will have not an ounce of energy to do anything but bask.
-**Manner of speech**: Aevarus speaks with a whisper and a roar, a scream and a sob all at once. His voice is ever changing in tone, pitch, gender, and pattern. Nothing is consistent, and all are terrifying.
 **What their birth left in them**: Aevarus golds the poison of the Abyss and Old Gods in his bones. All animals are the world's children, and monsters are born from the fusion of Abyssal corruption and the Old Gods influence. His body is twisted and shows that corruption in his monstrous forms.
 **What it covers in practice**: Beasts, monsters, wild animals, trickery, shape-changing, sky. Aevarus is the protector of monsters and animals alike, and the keeper of their forms. Shape-changers, druids, and all how transform are considered his children. He leads creatures of the land and sea, but his domain is the sky, and Aevarus is master to the clouds and great blue expanse, the winds answer his call.
 **Symbols and omens**: Aevarus's symbols are a winged horse, and a paw print. An omen in the worship of Aevarus is animals vacating the land, or monsters acting strangely. Additionally Aevarus is known to be more likely to appear under the light of a full-moon, thought to be tied to the shape-changers who shift under the same conditions.
@@ -24,7 +21,7 @@ Created: 2026-10-11
 
 **Health of their worship**: Aevarus's worship is an overflowing wellspring. He is not a God worshipped in prayer and temples, but in living, which animals and monsters do with no instruction. What shrines his more intelligent monster followers erect receive ample worship. 
 
-# Name
+# Aevarus
 
 ![[Aevarus-1797534223228.webp|500]]
 
@@ -39,7 +36,7 @@ Created: 2026-10-11
 
 ## Voice
 
-How they speak, and whether they speak at all
+Aevarus speaks with a whisper and a roar, a scream and a sob all at once. His voice is ever changing in tone, pitch, gender, and pattern. Nothing is consistent, and all are terrifying.
 
 > [!quote] 
 > "Quote"
@@ -53,6 +50,8 @@ How they speak, and whether they speak at all
 
 Dragon form, and how their birth mutated them. Temperament.
 Aevarus takes many forms. His most common form is that of a feathered dragon. He has bird-like wings and a long neck with beautiful red plumage against white scales. He is also known to appear as a Lion with the horns and wings of a dragon, fur spotted and painted like a tapestry. This form often looks nearly as monstrous as those monsters he calls children on the Material world. 
+
+Aevarus is as wild as his domain, often flipping between periods of great calm and violent rampages and rage. If you find Aevarus in a good mood, he is likely to grant your wishes, but catch him in a hunt, and you will likely be hunted next. His mood is often influenced by those around him, especially his children. When surrounded by his monstrous sons like the Hydra and Trolls, he will be quick to anger. When laying in the sun with the horses and rabbits, he will have not an ounce of energy to do anything but bask.
 
 ---
 
