@@ -22,7 +22,7 @@ Mortals worship their Gods through the Spirits, making their offerings and praye
 
 ## Mortal Tithe
 
-Mortal mages who are Spirit Bonded gain magic through this Tithe. If their Spirit grows stronger, the mortal mage can receive greater [[Terra-Oblivia Magic|Magic]]. It is beneficial to these mages to spread their Spirit's greatness to gain might themselves.
+Mortal mages who are Spirit Bonded gain magic through this Tithe. If their Spirit grows stronger, the mortal mage can receive greater [[Magic|Magic]]. It is beneficial to these mages to spread their Spirit's greatness to gain might themselves.
 
 ---
 
@@ -33,6 +33,6 @@ Mortal mages who are Spirit Bonded gain magic through this Tithe. If their Spiri
 - [[Religion|Religion]]
 - [[Spirit|Spirit]]
 - [[Gods and Pantheon|Gods]]
-- [[Terra-Oblivia Magic|Magic]]
+- [[Magic|Magic]]
 
 <!-- SerializedQuery END -->

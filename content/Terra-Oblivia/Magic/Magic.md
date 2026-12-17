@@ -1,14 +1,36 @@
 ---
 publish: false
-title:
+title: Magic
 aliases:
+  - The Dragon's Breath
 tags:
   - Terra-Oblivia
+Created: 2026-09-01
 ---
 
 # Magic
 
 Magic is the lifeblood of Terra-Oblivia. Magic is how the Gods of this world were born, and how the Old world ended. It is the foundation of the building, and the hammer that tears it down. As magic faded from the world, the future faded, but now Magic has reached a somewhat stable point.
+
+Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. 
+
+---
+
+## Magical Materials
+
+tbd
+
+---
+
+## Magic Sources
+
+tbd
+
+---
+
+## Types of Mages
+
+tbd
 
 ---
 
@@ -42,3 +64,9 @@ Magic is the lifeblood of Terra-Oblivia. Magic is how the Gods of this world wer
 	- *How does it work*: 
 		- 
 - 
+
+---
+
+## Links
+
+<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
