@@ -1,6 +1,6 @@
 ---
 publish: true
-title: Terra-Oblivia Gods and Pantheon
+title: Gods and Pantheon
 aliases:
   - Gods
   - Pantheon
