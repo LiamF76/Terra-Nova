@@ -11,7 +11,7 @@ Created: 2026-09-01
 
 The New Gods are dragons, and Dragons are divine. Many dragons are worshipped like living Gods, respected and feared in all lands and cultures. Even those who do not worship or revere Dragons still recognize their divine might, and know they must defend themselves against it.
 
-All the [[Gods and Pantheon|New Gods]] are Dragons, born from their scaled forms, but the Dragons that inhabit Terra-Oblivia today are not literal Gods. Technically they are Spirits, as they are the descendants of Gods, but they are held in their own category due to their unique power, freedom, and closer relation to the Gods.
+All the [[Gods and Pantheon|New Gods]] are Dragons, born from their scaled forms, but the Dragons that inhabit Terra-Oblivia today are not literal Gods. Technically they are [[Terra-Oblivia/Religion/Spirits|Spirits]], as they are the descendants of Gods, but they are held in their own category due to their unique power, freedom, and closer relation to the Gods.
 
 ---
 
@@ -38,6 +38,12 @@ The prevailing wisdom is not to fight or oppose dragons, and to seek to appease 
 | **Chromatic Dragons** | Rare                        | Powerful, violent, rulers    |
 | **Metallic Dragons**  | Extremely rare              | Regal, honorable, protectors |
 | **Wish Dragons**      | One lives on each continent | Secretive, tricksters        |
+
+---
+
+## Draconic Power and Tithe
+
+Dragons are unique amongst Spirits and Gods, because they do not require [[Tithe]] from other beings to survive.
 
 ---
 
