@@ -40,7 +40,7 @@ kanban-plugin: board
 
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Dragonborn]]
-- [ ] [[Terra-Oblivia/Species/Dragons|Dragons]]
+- [ ] [[Terra-Oblivia/Species/Monsters/Dragons|Dragons]]
 - [ ] Holidays
 
 

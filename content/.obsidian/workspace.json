@@ -47,7 +47,7 @@
             }
           },
           {
-            "id": "8f239078334be289",
+            "id": "3853262b0a616a83",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -59,9 +59,23 @@
               "icon": "lucide-file",
               "title": "Peoples of Terra-Oblivia"
             }
+          },
+          {
+            "id": "6f0f44d586e47ea7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Species/Mortals/Beastfolk.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Beastfolk"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -195,12 +209,22 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "8f239078334be289",
+  "active": "6f0f44d586e47ea7",
   "lastOpenFiles": [
-    "index.md",
     "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
+    "Terra-Oblivia/Species/Mortals/Constructs.md",
+    "Terra-Oblivia/Species/Mortals/Beastfolk.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Terra-Oblivia/Species/Dragons.md",
+    "Terra-Oblivia/Species/Mortals/Scarborn.md",
+    "Terra-Oblivia/Species/Mortals/Humans.md",
+    "Terra-Oblivia/Species/Mortals/Goblinoids.md",
+    "Terra-Oblivia/Species/Mortals/Giants.md",
+    "Terra-Oblivia/Species/Mortals/Dwarves.md",
+    "Terra-Oblivia/Geography/Terra-Oblivia Map (WIP).canvas",
+    "Terra-Oblivia/Species/Mortals/Dragonborn.md",
+    "Terra-Oblivia/Species/Mortals",
+    "index.md",
+    "Terra-Oblivia/Species/Monsters/Dragons.md",
     "Terra-Oblivia/Groups/Cults/The Severed Vigil.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "z Images/The Severed Vigil-1797547912597.webp",
@@ -224,14 +248,6 @@
     "z Old/OLD GAMES/one-shots/The Festival of Daraan/Characters Played.md",
     "Terra-Oblivia/Scratch/G.R.A.P.E.S. World-Building Checklist.md",
     "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Kanban.md",
-    "Terra-Oblivia/Magic/The Sacrament of Oblivion.md",
-    "Terra-Oblivia/Magic/Tithe.md",
-    "Terra-Oblivia/Magic/Abyssal Storm.md",
-    "Terra-Oblivia/Species/Dragonborn.md",
-    "Terra-Oblivia/Magic/Terra-Oblivia Magic.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "z Images/Kairos Bontell-1797375545551.webp",
     "z Images/Arkos-1797384377859.webp",
     "Terra-Oblivia/Characters/Demons",
@@ -245,10 +261,8 @@
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",
-    "GM Tools",
     "Terra-Oblivia/Scratch/Reshaping Storyboard.canvas",
     "Terra-Oblivia/Scratch/Order of Events.canvas",
-    "Terra-Oblivia/Geography/Terra-Oblivia Map (WIP).canvas",
     "Terra-Oblivia/Groups/Governments/Ashkarad Government.canvas",
     "Terra-Oblivia/Scratch/TO Workpad.canvas",
     "Terra-Oblivia/Reshaping WIP/Reshaping Workpad.canvas",
