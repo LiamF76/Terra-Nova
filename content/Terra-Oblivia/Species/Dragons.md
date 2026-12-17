@@ -23,8 +23,7 @@ Others believe Dragons should never be fought at all, only served or appeased. I
 
 ## General Sentiment
 
-The prevailing wisdom is not to fight or oppose dragons, and to seek to appease them instead:
-
+The prevailing wisdom is not to fight or oppose dragons, and to seek to appease them. There are generally two sentiments towards Dragon in Terra-Oblivia from those who are not outright worshippers:
 - If you do not worship them, you are respectful and avoidant.
 - If you are not respectful and avoidant, then you have a death wish.
 
