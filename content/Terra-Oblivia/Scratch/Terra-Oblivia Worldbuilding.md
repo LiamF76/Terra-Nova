@@ -20,7 +20,6 @@ kanban-plugin: board
 ## Magic
 
 - [ ] [[Magic]]
-- [ ] [[Terra-Oblivia/Species/Dragons|Dragons]]
 - [ ] [[Abyssal Storm]]
 - [ ] [[Storm-Seer]]
 - [ ] [[Celestial Gold]]
@@ -41,6 +40,7 @@ kanban-plugin: board
 
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Dragonborn]]
+- [ ] [[Terra-Oblivia/Species/Dragons|Dragons]]
 - [ ] Holidays
 
 
