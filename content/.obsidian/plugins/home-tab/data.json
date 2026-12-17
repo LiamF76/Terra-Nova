@@ -22,7 +22,24 @@
   "showShortcuts": true,
   "markdownOnly": false,
   "unresolvedLinks": false,
-  "recentFilesStore": [],
+  "recentFilesStore": [
+    {
+      "filepath": "Terra-Oblivia/Magic/Magic.md",
+      "timestamp": 1797470316208
+    },
+    {
+      "filepath": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+      "timestamp": 1797470314613
+    },
+    {
+      "filepath": "Terra-Oblivia/Characters/Gods/Aevarus.md",
+      "timestamp": 1797470267771
+    },
+    {
+      "filepath": "Dashboard.md",
+      "timestamp": 1797460327991
+    }
+  ],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,

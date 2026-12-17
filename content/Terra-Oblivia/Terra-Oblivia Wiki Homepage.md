@@ -73,7 +73,7 @@ Far to the south is the island of Iramo. Iramo is not a naturally formed island,
 
 > [!faq]
 > - [[Gods and Pantheon]]
-> - [[Terra-Oblivia Magic]]
+> - [[Magic]]
 > - [[Terra-Oblivia History]]
 > - [[Terra-Oblivia Characters]]
 > - [[Mortal Ancestries]]
@@ -86,7 +86,7 @@ Far to the south is the island of Iramo. Iramo is not a naturally formed island,
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[Terra-Nova Wiki Homepage|Terra-Nova]]
 - [[Gods and Pantheon]]
-- [[Terra-Oblivia Magic]]
+- [[Magic]]
 - [[Terra-Oblivia History]]
 - [[Terra-Oblivia Characters]]
 - [[Mortal Ancestries]]

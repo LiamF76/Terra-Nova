@@ -19,7 +19,7 @@ kanban-plugin: board
 
 ## Magic
 
-- [ ] [[Terra-Oblivia Magic]]
+- [ ] [[Magic]]
 - [ ] [[Terra-Oblivia/Species/Dragons|Dragons]]
 - [ ] [[Abyssal Storm]]
 - [ ] [[Storm-Seer]]
