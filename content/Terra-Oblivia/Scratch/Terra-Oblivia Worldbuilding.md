@@ -27,7 +27,7 @@ kanban-plugin: board
 
 ## Mortals
 
-- [ ] [[Mortal Ancestries]]
+- [ ] [[Peoples of Terra-Oblivia]]
 - [ ] Where do mortal races come from?
 	- elves were created to protect magic
 	- dwarves created to protect the earth

@@ -1,16 +1,16 @@
 ---
-publish: true
-title: Mortal Ancestries
+publish: false
+title: Peoples of Terra-Oblivia
 aliases:
-  - Mortal
   - Races
   - Lineages
+  - Mortals
 tags:
   - Terra-Oblivia
 Created: 2026-08-29
 ---
 
-# Mortal Ancestries
+# Peoples of Terra-Oblivia
 
 This is a list of the mortal ancestries in Terra-Oblivia. This is a WIP, a rough list is available at the bottom of this note with any that have not been added yet.
 

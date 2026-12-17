@@ -76,7 +76,7 @@ Far to the south is the island of Iramo. Iramo is not a naturally formed island,
 > - [[Magic]]
 > - [[Terra-Oblivia History]]
 > - [[Terra-Oblivia Characters]]
-> - [[Mortal Ancestries]]
+> - [[Peoples of Terra-Oblivia]]
 
 ---
 
@@ -89,6 +89,6 @@ Far to the south is the island of Iramo. Iramo is not a naturally formed island,
 - [[Magic]]
 - [[Terra-Oblivia History]]
 - [[Terra-Oblivia Characters]]
-- [[Mortal Ancestries]]
+- [[Peoples of Terra-Oblivia]]
 
 <!-- SerializedQuery END -->
