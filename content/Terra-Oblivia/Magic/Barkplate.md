@@ -9,7 +9,8 @@ Created: 2026-12-18
 
 # Barkplate
 
-![[Barkplate-1797609446339.webp|400]]
+| ![[Barkplate-1797609446339.webp\|400]] | ![[Barkplate-1797613388116.webp\|400]] |
+| -------------------------------------- | -------------------------------------- |
 
 Barkplate is the ancient weapon of [[The Green Knights]]. Suits of armor forged from Heartwood trees, these massive weapons were used to defend the balance of nature and gave mortals the strength to combat [[Terra-Oblivia/Species/Monsters/Dragons|Dragons]].
 
