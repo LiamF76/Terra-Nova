@@ -61,7 +61,7 @@
             }
           },
           {
-            "id": "6f0f44d586e47ea7",
+            "id": "ba972cc5cc00fea1",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -75,21 +75,21 @@
             }
           },
           {
-            "id": "da9604c7c11bfc27",
+            "id": "6f0f44d586e47ea7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Religion/Religion.md",
+                "file": "Templates/Lineage Template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Religion"
+              "title": "Lineage Template"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -138,7 +138,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 288.078125
+    "width": 288.078125,
+    "collapsed": true
   },
   "right": {
     "id": "c25d59f363de0017",
@@ -223,10 +224,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "da9604c7c11bfc27",
+  "active": "3853262b0a616a83",
   "lastOpenFiles": [
     "Terra-Oblivia/Species/Mortals/Beastfolk.md",
+    "z Images/Beastfolk-1797552154033.webp",
+    "z Images/Beastfolk-1797552091945.webp",
+    "z Images/Beastfolk-1797552059487.webp",
     "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
+    "Templates/Lineage Template.md",
+    "Templates/5e Race Template.md",
+    "Terra-Oblivia/Religion/Religion.md",
     "Terra-Oblivia/Species/Mortals/Constructs.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Species/Mortals/Scarborn.md",
@@ -250,20 +257,13 @@
     "z Images/CoK Player Characters-1797537760472.webp",
     "Terra-Oblivia/Religion/Gods and Pantheon.md",
     "Terra-Oblivia/Characters/Gods/Aevarus.md",
-    "z Images/Aevarus-1797534223228.webp",
     "Terra-Oblivia/Religion/Spirits.md",
     "Dashboard.md",
     "Terra-Oblivia/Magic/Magic.md",
     "Templates/Party Role Template.md",
     "Terra-Oblivia/Characters/Gods/Balthazaar.md",
     "Terra-Oblivia/Characters/Gods/Vespar Telarum.md",
-    "Templates/Character Template.md",
-    "Templates/God Template.md",
-    "z Old/OLD GAMES/one-shots/The Festival of Daraan/Characters Played.md",
-    "Terra-Oblivia/Scratch/G.R.A.P.E.S. World-Building Checklist.md",
     "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
-    "z Images/Kairos Bontell-1797375545551.webp",
-    "z Images/Arkos-1797384377859.webp",
     "Terra-Oblivia/Characters/Demons",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",

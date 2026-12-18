@@ -14,7 +14,6 @@ Created: 2026-08-29
 
 This is a list of the mortal peoples in Terra-Oblivia. This is a WIP, the world is ever expanding and changing as we explore it together.
 
-
 | Lineage        | Homeland           | Common Faith | Population |
 | -------------- | ------------------ | ------------ | ---------- |
 | [[Beastfolk]]  | [[Wahellia]]       |              | Large      |
