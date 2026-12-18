@@ -22,32 +22,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "e0072ae21bb5166f",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "Terra-Oblivia Worldbuilding"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -182,11 +158,11 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e0072ae21bb5166f",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
     "Terra-Oblivia/Species/Mortals/Beastfolk.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Templates/Lineage Template.md",
     "z Images/Beastfolk-1797552154033.webp",
     "z Images/Beastfolk-1797552091945.webp",
