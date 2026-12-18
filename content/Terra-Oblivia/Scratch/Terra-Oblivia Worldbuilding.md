@@ -21,7 +21,6 @@ kanban-plugin: board
 ## Magic
 
 - [ ] [[Magic]]
-- [ ] [[Terra-Oblivia/Species/Dragons|Dragons]]
 - [ ] [[Abyssal Storm]]
 - [ ] [[Storm-Seer]]
 - [ ] [[Celestial Gold]]
@@ -29,19 +28,28 @@ kanban-plugin: board
 
 ## Mortals
 
-- [ ] [[Mortal Ancestries]]
+- [ ] [[Peoples of Terra-Oblivia]]
 - [ ] Where do mortal races come from?
 	- elves were created to protect magic
 	- dwarves created to protect the earth
 	- humans created to evolve and face challenges they couldnt predict
 	- dragonborn created to rule
 	- Scarborn created as a warning
+- [ ] [[Beastfolk]]
+- [ ] [[Constructs]]
+- [ ] [[Dragonborn]]
+- [ ] [[Dwarves]]
+- [ ] [[Giants]]
+- [ ] [[Goblinoids]]
+- [ ] [[Humans]]
+- [ ] [[Scarborn]]
 
 
 ## Religion
 
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Dragonborn]]
+- [ ] [[Terra-Oblivia/Species/Monsters/Dragons|Dragons]]
 - [ ] Holidays
 
 

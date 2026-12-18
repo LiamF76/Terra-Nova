@@ -12,7 +12,7 @@ Created: 2026-12-15
 
 The Severed Vigil is a cult of the Old Gods who worship fragments of the Old War God. Specifically they worship their God's severed hands, all that remained of it after the New Gods rose.
 
-The Severed seek to bring the power of the 4 Hands together, having found the Obsidian Hand first. The founding Obsidian Hand had a deep connection to the Dead God, and was able to divine the truth of the 4 Hands, and that they were tied to other mortals across Terra-Oblivia.
+The Severed seek to bring the power of the 4 Hands together, having found the Obsidian Hand first. The founding Hand of Fire had a deep connection to the Dead God, and was able to divine the truth of the 4 Hands, and that they were tied to other mortals across Terra-Oblivia.
 
 The Severed seek to unite the power of the Hands and use it to retake the seat of War God from Rocan Ashar.
 
@@ -22,22 +22,34 @@ The Severed seek to unite the power of the Hands and use it to retake the seat o
 
 ### **Jade**
 
-*Fragment: Aren Kane*
+*Fragment: [[CoK Player Characters|Aren Kane]]*
 tbd
+
+---
 
 ### **Obsidian**
 
-*Fragment: Unknown*
+![[The Severed Vigil-1797547837667.webp|300x395]]
+
+*Fragment: The Blade-Gate*
 tbd
+
+---
 
 ### **Fire**
 
-*Fragment: Unknown*
+![[The Severed Vigil-1797547895434.webp|300x319]]
+
+*Fragment: The Cult Leader*
 tbd
+
+---
 
 ### **Water**
 
-*Fragment: Unknown*
+![[The Severed Vigil-1797547912597.webp|300x291]]
+
+*Fragment: The Drowned Raider*
 tbd
 
 ---

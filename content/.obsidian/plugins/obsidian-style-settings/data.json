@@ -149,9 +149,7 @@
   "primary-theme@@colorful-folders_inherit-color": false,
   "primary-theme@@h1-text-transform": "normal",
   "minimal-style@@h5-color@@dark": "#C9B2DE",
-  "minimal-style@@ax2@@light": "#C0441F",
-  "minimal-style@@ax3@@light": "#4A6250",
-  "minimal-style@@sp1@@light": "#4A6250",
+  "minimal-style@@ax2@@light": "#D6C59F",
   "minimal-style@@link-color@@light": "#A8321C",
   "minimal-style@@link-color-hover@@light": "#C0441F",
   "minimal-style@@link-external-color@@light": "#4A6250",
@@ -168,5 +166,7 @@
   "minimal-style@@code-normal@@light": "#7A3B2E",
   "minimal-style@@checkbox-color@@light": "#8B3A2B",
   "minimal-advanced@@font-ui-small": 15,
-  "minimal-advanced@@font-ui-smaller": 13
+  "minimal-advanced@@font-ui-smaller": 13,
+  "minimal-style@@ax3@@light": "#E2D3B0",
+  "minimal-style@@sp1@@light": "#A8321C"
 }

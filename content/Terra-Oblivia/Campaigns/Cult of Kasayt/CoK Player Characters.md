@@ -43,9 +43,9 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 		- Yes, No, Yes
 - The 4 Hands of Vulcan, each hand carried a unique sword, and each fragment is tied to that sword. Aren can kill or steal the power from those individuals, cult that worships Vulcan's severed hands: [[The Severed Vigil]]
 	- Jade: Aren
-	- Obsidian: ?
-	- Fire: ?
-	- Water: ?
+	- Obsidian: No sentient being, just the full true size of Vulcan's blade which has been added to a White Dragon's horde.
+	- Fire: Cult leader
+	- Water: A Northern raider sea captain who drowned, his corpse carries the blade and must be defeated to earn it.
 
 ---
 

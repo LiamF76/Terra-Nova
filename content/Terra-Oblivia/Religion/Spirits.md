@@ -1,8 +1,7 @@
 ---
 publish: true
-title: Terra-Oblivia Great Spirits
+title: Spirits
 aliases:
-  - Spirits
   - Great Spirits
 tags:
   - Terra-Oblivia

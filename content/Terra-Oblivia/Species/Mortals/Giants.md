@@ -1,13 +1,11 @@
 ---
 publish: false
-title:
+title: Giants
 aliases:
 tags:
   - Terra-Oblivia
-Created: 2026-10-12
+Created: 2026-12-17
 ---
-
-write here
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 publish: true
-title: Terra-Oblivia Religion
+title: Religion
 aliases:
   - Religion
   - Church
