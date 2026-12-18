@@ -16,6 +16,7 @@ kanban-plugin: board
 - [ ] [[TO Idea Dump]]
 - [ ] Where do souls go when they die?
 - [ ] Visualize Cosmology and relationship between planes
+- [ ] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
 
 
 ## Magic
