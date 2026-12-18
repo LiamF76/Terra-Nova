@@ -16,7 +16,7 @@ kanban-plugin: board
 - [ ] [[TO Idea Dump]]
 - [ ] Where do souls go when they die?
 - [ ] Visualize Cosmology and relationship between planes
-- [ ] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
+- [x] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
 
 
 ## Magic
@@ -25,7 +25,7 @@ kanban-plugin: board
 - [ ] [[Abyssal Storm]]
 - [ ] [[Storm-Seer]]
 - [ ] [[Celestial Gold]]
-- [ ] Barkplate
+- [ ] [[Barkplate]]
 
 
 ## Mortals
@@ -85,10 +85,17 @@ kanban-plugin: board
 - [ ] [[The Deep]]
 
 
+## Factions
+
+- [ ] [[The Pilgrim Knights]]
+- [ ] [[The Green Knights]]
+- [ ] [[The Ironwing Order]]
+
+
 
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false]}
 ```
 %%

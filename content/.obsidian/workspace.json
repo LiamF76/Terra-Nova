@@ -26,6 +26,7 @@
           {
             "id": "68a7e6924cb355de",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "kanban",
               "state": {
@@ -36,26 +37,28 @@
                     false,
                     false,
                     false,
+                    false,
                     false
                   ]
                 }
               },
+              "pinned": true,
               "icon": "lucide-trello",
               "title": "Terra-Oblivia Worldbuilding"
             }
           },
           {
-            "id": "d9b3427f4863619f",
+            "id": "2b71b92bd49cc4ca",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Rules and Resources/Languages.md",
+                "file": "Terra-Oblivia/Magic/Barkplate.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Languages"
+              "title": "Barkplate"
             }
           }
         ],
@@ -108,8 +111,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 288.078125,
-    "collapsed": true
+    "width": 288.078125
   },
   "right": {
     "id": "c25d59f363de0017",
@@ -194,9 +196,16 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "d9b3427f4863619f",
+  "active": "2b71b92bd49cc4ca",
   "lastOpenFiles": [
+    "Terra-Oblivia/Religion/Gods and Pantheon.md",
+    "Terra-Oblivia/Magic/Barkplate.md",
+    "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Factions/Knight Orders/The Green Knights.md",
+    "Terra-Oblivia/Factions/Knight Orders/The Ironwing Order.md",
+    "z Images/Barkplate-1797609446339.webp",
+    "Terra-Oblivia/Rules and Resources/Languages.md",
     "Dashboard.md",
     "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
     "Terra-Oblivia/Species/Mortals/Beastfolk.md",
@@ -217,7 +226,7 @@
     "Terra-Oblivia/Species/Mortals",
     "index.md",
     "Terra-Oblivia/Species/Monsters/Dragons.md",
-    "Terra-Oblivia/Groups/Cults/The Severed Vigil.md",
+    "Terra-Oblivia/Factions/Cults/The Severed Vigil.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "z Images/The Severed Vigil-1797547912597.webp",
     "z Images/The Severed Vigil-1797547895434.webp",
@@ -225,14 +234,8 @@
     "z Images/The Severed Vigil-1797547834997.webp",
     "z Images/CoK Player Characters-1797541713510.webp",
     "z Images/CoK Player Characters-1797541233640.webp",
-    "z Images/CoK Player Characters-1797537760472.webp",
-    "Terra-Oblivia/Religion/Gods and Pantheon.md",
     "Terra-Oblivia/Characters/Gods/Aevarus.md",
     "Terra-Oblivia/Religion/Spirits.md",
-    "Terra-Oblivia/Magic/Magic.md",
-    "Templates/Party Role Template.md",
-    "Terra-Oblivia/Characters/Gods/Balthazaar.md",
-    "Terra-Oblivia/Characters/Gods/Vespar Telarum.md",
     "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
     "Terra-Oblivia/Characters/Demons",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
@@ -241,7 +244,7 @@
     "Templates/Sessions",
     "Terra-Oblivia/Species/Monsters",
     "Terra-Oblivia/Rules and Resources",
-    "Terra-Oblivia/Groups/Companies",
+    "Terra-Oblivia/Factions/Companies",
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
     "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "GM Tools/Sounds",

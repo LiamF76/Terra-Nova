@@ -40,7 +40,7 @@ How they speak/communicate
 ## Important Info
 - High Pilgrim of [[Gate]]
 - Member of [[The Triarch Council]]
-- Former [[Pilgrim Knights|Pilgrim Knight]]
+- Former [[The Pilgrim Knights|Pilgrim Knight]]
 - 
 
 ---
@@ -51,6 +51,6 @@ How they speak/communicate
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 - [[Gate]]
 - [[The Triarch Council]]
-- [[Pilgrim Knights|Pilgrim Knight]]
+- [[The Pilgrim Knights|Pilgrim Knight]]
 
 <!-- SerializedQuery END -->
