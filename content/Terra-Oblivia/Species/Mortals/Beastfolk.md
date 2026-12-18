@@ -24,9 +24,11 @@ Brainstorm:
 ## Beastfolk
 
 **what they call themselves, and what others call them** 
-*Homeland*: Wahellia
-*Population*: Large
-*Common faith*: 
+*Homeland*: where they come from
+*Found today*: where they actually live now, if different
+*Population*: amount / how common they are to see
+*Common faith*: gods / churches they usually follow
+*Lifespan*: life length in years (average)
 
 ---
 
@@ -37,11 +39,14 @@ Two or three sentences on who they are and how others see them.
 > [!quote] 
 > "A saying or proverb"
 
+> [!quote] 
+> "What outsiders say about them"
+
 ---
 
 ## Description
 
-Appearance, such as height, build, and features that mark them at a glance
+Appearance, such as height, build, coloring, and features that mark them at a glance
 
 ---
 
@@ -62,9 +67,3 @@ Appearance, such as height, build, and features that mark them at a glance
 
 - **Subgroups**: regional or cultural branches, such as sea-dwelling or exiled lines
 - **Mixed heritage**: how those of mixed blood are seen and treated
-
----
-
-## Links
-
-<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->

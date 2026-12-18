@@ -45,51 +45,9 @@
               "icon": "lucide-trello",
               "title": "Terra-Oblivia Worldbuilding"
             }
-          },
-          {
-            "id": "3853262b0a616a83",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Peoples of Terra-Oblivia"
-            }
-          },
-          {
-            "id": "ba972cc5cc00fea1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Species/Mortals/Beastfolk.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Beastfolk"
-            }
-          },
-          {
-            "id": "6f0f44d586e47ea7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Templates/Lineage Template.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lineage Template"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -138,8 +96,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 288.078125,
-    "collapsed": true
+    "width": 288.078125
   },
   "right": {
     "id": "c25d59f363de0017",
@@ -224,18 +181,18 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "ba972cc5cc00fea1",
+  "active": "e0072ae21bb5166f",
   "lastOpenFiles": [
     "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
     "Terra-Oblivia/Species/Mortals/Beastfolk.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Templates/Lineage Template.md",
     "z Images/Beastfolk-1797552154033.webp",
     "z Images/Beastfolk-1797552091945.webp",
     "z Images/Beastfolk-1797552059487.webp",
-    "Templates/Lineage Template.md",
     "Templates/5e Race Template.md",
     "Terra-Oblivia/Religion/Religion.md",
     "Terra-Oblivia/Species/Mortals/Constructs.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Species/Mortals/Scarborn.md",
     "Terra-Oblivia/Species/Mortals/Humans.md",
     "Terra-Oblivia/Species/Mortals/Goblinoids.md",

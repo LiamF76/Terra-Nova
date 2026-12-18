@@ -34,6 +34,14 @@ kanban-plugin: board
 	- humans created to evolve and face challenges they couldnt predict
 	- dragonborn created to rule
 	- Scarborn created as a warning
+- [ ] [[Beastfolk]]
+- [ ] [[Constructs]]
+- [ ] [[Dragonborn]]
+- [ ] [[Dwarves]]
+- [ ] [[Giants]]
+- [ ] [[Goblinoids]]
+- [ ] [[Humans]]
+- [ ] [[Scarborn]]
 
 
 ## Religion
