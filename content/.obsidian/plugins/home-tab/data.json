@@ -20,22 +20,18 @@
   "showPath": true,
   "selectionHighlight": "default",
   "showShortcuts": true,
-  "markdownOnly": false,
+  "markdownOnly": true,
   "unresolvedLinks": false,
-<<<<<<< HEAD
   "recentFilesStore": [
+    {
+      "filepath": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+      "timestamp": 1797603153025
+    },
     {
       "filepath": "Dashboard.md",
       "timestamp": 1797603136498
-    },
-    {
-      "filepath": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-      "timestamp": 1797603136414
     }
   ],
-=======
-  "recentFilesStore": [],
->>>>>>> origin/Main
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,

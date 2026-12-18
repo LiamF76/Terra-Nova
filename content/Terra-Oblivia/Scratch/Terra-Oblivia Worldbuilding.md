@@ -24,6 +24,7 @@ kanban-plugin: board
 - [ ] [[Abyssal Storm]]
 - [ ] [[Storm-Seer]]
 - [ ] [[Celestial Gold]]
+- [ ] Barkplate
 
 
 ## Mortals
