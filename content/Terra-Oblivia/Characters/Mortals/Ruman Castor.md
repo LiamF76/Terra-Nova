@@ -39,7 +39,7 @@ Physical forms and appearance
 
 ## Important Info
 - Last Mage to study at the ancient magical vault of Tamora and the last student of Astarielle Veil
-- Magus who travels the Triarch alongside different [[Pilgrim Knights]]
+- Magus who travels the Triarch alongside different [[The Pilgrim Knights]]
 - 
 
 ---

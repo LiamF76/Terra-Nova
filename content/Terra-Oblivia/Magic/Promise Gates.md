@@ -1,13 +1,13 @@
 ---
 publish: false
-title: Promise Gate
+title: Promise Gates
 aliases:
   - Oath Road
 tags:
 Created: 2026-11-25
 ---
 
-# Promise Gate
+# Promise Gates
 
 ![[Promise Gates-1795646273073.webp|400]]
 

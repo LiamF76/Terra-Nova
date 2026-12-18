@@ -1,6 +1,6 @@
 ---
 publish: false
-title:
+title: Abyssal Storms
 aliases:
 tags:
   - Terra-Oblivia
@@ -15,7 +15,7 @@ Abyssal Storms are a dangerous weather event in Terra-Oblivia's [[The Material P
 
 Areas closer to where the Abyssal Scars once were are much more likely to have Abyssal Storms, but they are technically possibly anywhere. Some areas have never experienced one, but it is not impossible if enough Abyssal magic was concentrated on an area to create one or make them more common in that area.
 
-Abyssal Storms are a serious danger to travelers, and need to be properly navigated to avoid death or massive delay. [[Storm-Seer]] Mages are able to navigate and predict these storms, making them exceedingly valuable to trade caravans, armies, and adventurers.
+Abyssal Storms are a serious danger to travelers, and need to be properly navigated to avoid death or massive delay. [[Storm-Seers]] Mages are able to navigate and predict these storms, making them exceedingly valuable to trade caravans, armies, and adventurers.
 
 ## Abyssal Storm Magic Effects
 
@@ -39,6 +39,6 @@ It is not known how these beasts are pulled to the Material Plane from the Abyss
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[Storm-Seer]]
+- [[Storm-Seers]]
 
 <!-- SerializedQuery END -->

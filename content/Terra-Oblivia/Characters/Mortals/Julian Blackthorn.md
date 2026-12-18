@@ -39,7 +39,7 @@ Always beside Julian is *Felwinter*, his loyal dire wolf that he raised. Felwint
 ---
 
 ## Important Info
-- Member of the [[Pilgrim Knights]] in [[The Triarch]]
+- Member of the [[The Pilgrim Knights]] in [[The Triarch]]
 - Has a loyal dire wolf named *Felwinter* who fights alongside him, pure white fur
 - Friend of [[Ruman Castor]] whom he often travels with.
 - Claims to be descended from an ancient family of Treefolk. This is supported by his faint magics, but still generally regarded as a fairytale.
@@ -51,7 +51,7 @@ Always beside Julian is *Felwinter*, his loyal dire wolf that he raised. Felwint
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[Pilgrim Knights]]
+- [[The Pilgrim Knights]]
 - [[The Triarch]]
 - [[Ruman Castor]]
 

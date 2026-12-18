@@ -64,7 +64,7 @@ tags:
 - [ ] [[Riven Kade]]
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
-- [ ] [[Promise Gate]]
+- [ ] [[Promise Gates]]
 - [ ] [[Celestial Gold]]
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]

@@ -41,9 +41,9 @@ tags:
 
 ## Magic
 
-- [ ] [[Abyssal Storm]]
+- [ ] [[Abyssal Storms]]
 - [ ] [[Spirit|Spirit]]
-- [ ] [[Storm-Seer]]
+- [ ] [[Storm-Seers]]
 
 
 ## Gods
@@ -97,8 +97,8 @@ tags:
 
 ## Triarch Culture / Groups
 
-- [ ] [[Pilgrim Knights]]
-- [ ] [[Ironwing Order]]
+- [ ] [[The Pilgrim Knights]]
+- [ ] [[The Ironwing Order]]
 	- Griffin Knights
 	- 'Ironwings'
 - [ ] [[The Devout Assembly]]
