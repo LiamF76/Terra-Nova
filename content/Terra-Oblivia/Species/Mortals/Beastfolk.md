@@ -47,12 +47,14 @@ Appearance, such as height, build, and features that mark them at a glance
 
 ## Important Info
 
-- **Origins**: who made them and what shaped them, such as the Old Gods or the Abyssal poison
-- **Homeland**: where and how they live, such as mountain holds or nomadic camps
-- **Faith**: which gods they favor, and whether they worship, appease, or fight dragons
-- **Society**: who leads, and what earns honor or shame
-- **Known for**: crafts, trade, or achievements
-- **Relations**: allies, rivals, and how outsiders see them
+- **Origins**: who made them and what shaped them, such as the Old Gods or the Abyssal poison; key events like migrations, wars, or exiles; and what they believe about their own beginning
+- **Homeland**: land and climate, resources they have or lack, and how they live, such as mountain holds or nomadic camps
+- **Faith**: which gods they favor and why; rites of passage, holy days, and how they honor the dead; whether they worship, appease, or fight dragons
+- **Society**: who leads and how power passes; who matters most and least; what earns honor, shame, or exile; how families are organized and names given
+- **Known for**: crafts, art, or achievements, and what they trade and how they pay, such as coin, barter, or favors
+- **Relations**: allies, rivals, and old grudges; how outsiders see them and what they get wrong
+- **Common roles**: what they often become, such as smiths, mercenaries, or priests
+- **Story hooks**: conflicts, secrets, or questions they could bring to a campaign
 
 ---
 
