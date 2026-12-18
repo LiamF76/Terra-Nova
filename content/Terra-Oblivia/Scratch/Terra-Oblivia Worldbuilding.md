@@ -13,6 +13,7 @@ kanban-plugin: board
 	- Politics
 	- Economics
 	- Social Structure
+- [ ] [[TO Idea Dump]]
 - [ ] Where do souls go when they die?
 - [ ] Visualize Cosmology and relationship between planes
 
