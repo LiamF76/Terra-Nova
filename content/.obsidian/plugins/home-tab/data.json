@@ -20,8 +20,9 @@
   "showPath": true,
   "selectionHighlight": "default",
   "showShortcuts": true,
-  "markdownOnly": true,
+  "markdownOnly": false,
   "unresolvedLinks": false,
+<<<<<<< HEAD
   "recentFilesStore": [
     {
       "filepath": "Dashboard.md",
@@ -32,6 +33,9 @@
       "timestamp": 1797603136414
     }
   ],
+=======
+  "recentFilesStore": [],
+>>>>>>> origin/Main
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,
