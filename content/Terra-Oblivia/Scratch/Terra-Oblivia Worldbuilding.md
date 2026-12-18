@@ -22,10 +22,12 @@ kanban-plugin: board
 ## Magic
 
 - [ ] [[Magic]]
-- [ ] [[Abyssal Storm]]
-- [ ] [[Storm-Seer]]
-- [ ] [[Celestial Gold]]
 - [ ] [[Barkplate]]
+- [ ] [[Wyrmwood Trees]]
+- [ ] [[Promise Gates]]
+- [ ] [[Abyssal Storms]]
+- [ ] [[Storm-Seers]]
+- [ ] [[Celestial Gold]]
 
 
 ## Mortals

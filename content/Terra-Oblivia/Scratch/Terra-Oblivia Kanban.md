@@ -41,9 +41,9 @@ tags:
 
 ## Magic
 
-- [ ] [[Abyssal Storm]]
+- [ ] [[Abyssal Storms]]
 - [ ] [[Spirit|Spirit]]
-- [ ] [[Storm-Seer]]
+- [ ] [[Storm-Seers]]
 
 
 ## Gods
