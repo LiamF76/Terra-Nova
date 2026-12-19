@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiTentTree",
       "LiBook",
       "LiSword",
       "LiDoorOpen",
-      "LiOrbit",
-      "LiPen"
+      "LiOrbit"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -62,5 +62,6 @@
   "Terra-Nova/Creatures": "LiCat",
   "Writing Tips": "LiPen",
   "Terra-Oblivia": "LiSword",
-  "Outside Worlds": "LiDoorOpen"
+  "Outside Worlds": "LiDoorOpen",
+  "The Door in the Woods": "LiDoorOpen"
 }
