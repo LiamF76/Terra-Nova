@@ -16,13 +16,13 @@ Magic is an inherently Divine force. It comes from the Gods and the Heavens. As 
 
 ---
 
-## Magical Materials
+## Magic Sources
 
 tbd
 
 ---
 
-## Magic Sources
+## Magical Materials
 
 tbd
 

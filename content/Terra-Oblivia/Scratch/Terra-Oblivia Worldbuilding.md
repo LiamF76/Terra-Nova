@@ -16,7 +16,6 @@ kanban-plugin: board
 - [ ] [[TO Idea Dump]]
 - [ ] Where do souls go when they die?
 - [ ] Visualize Cosmology and relationship between planes
-- [x] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
 
 
 ## Magic
@@ -32,6 +31,7 @@ kanban-plugin: board
 
 ## Mortals
 
+- [x] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
 - [ ] [[Peoples of Terra-Oblivia]]
 - [ ] Where do mortal races come from?
 	- elves were created to protect magic
