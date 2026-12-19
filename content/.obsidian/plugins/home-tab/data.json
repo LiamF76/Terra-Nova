@@ -20,16 +20,29 @@
   "showPath": true,
   "selectionHighlight": "default",
   "showShortcuts": true,
-  "markdownOnly": true,
+  "markdownOnly": false,
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
+<<<<<<< HEAD
       "filepath": "Dashboard.md",
       "timestamp": 1797638792650
     },
     {
       "filepath": "Terra-Oblivia/Magic/Barkplate.md",
       "timestamp": 1797638792578
+=======
+      "filepath": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+      "timestamp": 1797626846860
+    },
+    {
+      "filepath": "Terra-Oblivia/Magic/Magic.md",
+      "timestamp": 1797626845646
+    },
+    {
+      "filepath": "Dashboard.md",
+      "timestamp": 1797626830933
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],
