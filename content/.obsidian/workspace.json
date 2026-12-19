@@ -22,8 +22,33 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "24293850f843e6b2",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "Terra-Oblivia Worldbuilding"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -154,9 +179,11 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "24293850f843e6b2",
   "lastOpenFiles": [
+    "Terra-Oblivia/Magic/Magic.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Dashboard.md",
     "Storm-Seers.md",
     "z Images/Barkplate-1797613388116.webp",
     "z Images/Barkplate-1797613210531.webp",
@@ -177,7 +204,6 @@
     "Terra-Oblivia/Factions/Companies",
     "Terra-Oblivia/Factions/Cults",
     "Terra-Oblivia/Factions",
-    "Dashboard.md",
     "Terra-Oblivia/Species/Mortals/Scarborn.md",
     "Terra-Oblivia/Species/Mortals/Goblinoids.md",
     "Terra-Oblivia/Species/Mortals/Humans.md",
@@ -191,7 +217,6 @@
     "Templates/Lineage Template.md",
     "Templates/5e Race Template.md",
     "Terra-Oblivia/Scratch/TO Idea Dump.md",
-    "Terra-Oblivia/Magic/Magic.md",
     "z Images/Arkos-1797384377859.webp",
     "z Images/Amira-1797383468337.webp",
     "z Images/Ajax-1797382530851.webp",
