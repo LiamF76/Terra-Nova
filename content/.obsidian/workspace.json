@@ -51,6 +51,23 @@
             }
           },
           {
+            "id": "fdac501143aa01de",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 218.01355565596702,
+                  "y": 159.82979562334438,
+                  "zoom": -0.22356741396897378
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
+            }
+          },
+          {
             "id": "686789766cb84109",
             "type": "leaf",
             "state": {
@@ -210,10 +227,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "686789766cb84109",
+  "active": "fdac501143aa01de",
   "lastOpenFiles": [
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Characters/Constructs/Raldonn.md",
     "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
@@ -246,8 +265,6 @@
     "Terra-Oblivia/Species/Mortals/Goblinoids.md",
     "Terra-Oblivia/Species/Mortals/Humans.md",
     "Terra-Oblivia/Species/Mortals/Dwarves.md",
-    "Terra-Oblivia/Species/Mortals/Dragonborn.md",
-    "Terra-Oblivia/Species/Mortals/Giants.md",
     "Terra-Oblivia/Species/Mortals",
     "z Images/Arkos-1797384377859.webp",
     "z Images/Amira-1797383468337.webp",

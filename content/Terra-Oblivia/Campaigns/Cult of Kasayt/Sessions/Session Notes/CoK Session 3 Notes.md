@@ -14,8 +14,6 @@ Session Date:
 
 ## Session Threads
 
-- Who is King Garael, and why did this green knight knife have a carving calling for his death
-- map leading to a Green Knight watch tower / vial of nightsong
 - 
 
 ---
