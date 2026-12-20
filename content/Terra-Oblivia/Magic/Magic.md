@@ -10,11 +10,9 @@ Created: 2026-09-01
 
 # Magic
 
-- Magic is known as the divine language and the dragon's breath. Magic is tied to dragons at its core, its origins being connected to dragons who slew the old Gods, using their remains to sustain the world, and breeding with mortals to give them magic. It is believed Dragons are the first source of mortal magic, Elves dispute this and believe they were born with magic Dragons stole.
-
 Magic is the lifeblood of Terra-Oblivia. Magic is how the Gods of this world were born, and how the Old world ended. It is the foundation of the building, and the hammer that tears it down. As magic faded from the world, the future faded, but now Magic has reached a somewhat stable point.
 
-Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. After the New Gods killed the Old Gods, they scattered the remains across Terra-Oblivia, seeding divine magic throughout the land. Dragons are the source of mortal magics
+Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. After the New Gods killed the Old Gods, they scattered the remains across Terra-Oblivia, seeding divine magic throughout the land. Dragons are the source of mortal magics, though Elves contend that they were once born with magic in the time of the Old Gods, but none can remember it, and it is considered heresy.
 
 ---
 
