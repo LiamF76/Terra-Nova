@@ -27,6 +27,8 @@ kanban-plugin: board
 - [ ] [[Abyssal Storms]]
 - [ ] [[Storm-Seers]]
 - [ ] [[Celestial Gold]]
+- [ ] [[The Rite of Stone]]
+- [ ] [[Tena]]
 
 
 ## Mortals
