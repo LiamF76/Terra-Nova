@@ -13,7 +13,7 @@ The Rite of Stone is an ancient magical ritual tied to [[The Pilgrim Knights]]. 
 
 The Rite involves turning the heart of the subject to an enchanted stone. This applies many benefits including a longer lifespan, enhanced strength, and sometimes unique magical abilities. The benefits are balanced by the drawbacks, including your appearance and body slowly turning to stone as you age and use the power, and losing memory when your mind begins to calcify. Eventually, all who undergo the Rite turn entirely to stone, and are essentially statues.
 
-The Rite has been abandonned by modern Pilgrim Knights, only 1 living member, ([[Inayet Sparrow]]) still carries its power. The past pilgrim Knights believed it had become more of a curse than a benefit, and as peace grew in the Triarch after Kasayt and other threats had been defeated, they sought to be free of it.
+The Rite has been abandoned by modern Pilgrim Knights, only 1 living member, ([[Inayet Sparrow]]) still carries its power. The past pilgrim Knights believed it had become more of a curse than a benefit, and as peace grew in the Triarch after Kasayt and other threats had been defeated, they sought to be free of it.
 
 ---
 
