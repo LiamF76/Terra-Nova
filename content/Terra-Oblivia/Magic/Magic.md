@@ -10,21 +10,30 @@ Created: 2026-09-01
 
 # Magic
 
-- Magic is known as the divine language and the dragon's breath. Magic is tied to dragons at its core, its origins being connected to dragons who slew the old Gods, using their remains to sustain the world, and breeding with mortals to give them magic. It is believed Dragons are the first source of mortal magic, Elves dispute this and believe they were born with magic Dragons stole.
-
 Magic is the lifeblood of Terra-Oblivia. Magic is how the Gods of this world were born, and how the Old world ended. It is the foundation of the building, and the hammer that tears it down. As magic faded from the world, the future faded, but now Magic has reached a somewhat stable point.
 
-Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. After the New Gods killed the Old Gods, they scattered the remains across Terra-Oblivia, seeding divine magic throughout the land. Dragons are the source of mortal magics
+Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. After the New Gods killed the Old Gods, they scattered the remains across Terra-Oblivia, seeding divine magic throughout the land. 
+
+The Dragon Gods are the source of mortal magics, though Elves contend that they were once born with magic in the time of the Old Gods, but none can remember it, and it is considered heresy.
 
 ---
 
 ## Magic Sources
+### **Divine Bonding (Pact)**
 
-- Where does magic come from?
-	- **Divine Bonding (Pact)**: Deal with a divine or spirit. Can be religious, a contract, shared goals, or even a genuine friendship / love. Whatever it is grants you magic in an exchange of services or loyalty. Mage is granted access to mana and spells from the divine or spirit. Nature of pact magic is based on who you bond with. 
-	- **Divine blood (Ancestry)**: Born with innate magical ability to draw upon a specific domain related to your ancestry. Most status-dependent magic, hoarded to noble bloodlines and cults. Most common magical origin. 
-	- **Artifice (Alchemy / Wizardry)**: Requires use of mana rich materials, formulas and transmutations to create magical effects. Mages pay full price either entirely in mana or in their own life force to cast every spell as they have no other source to draw from. Takes dedicated study and understanding of magical spells and materials to do safely. 
-	- **Old Rites (Forbidden / Relic)**: Magic drawn from rituals to forgotten deities and ancient relics that predate the Reshaping.
+Deal with a Spirit or Dragon. This deal can be of many natures, religious, a contract, shared goals, or even a genuine affection. Whatever it is grants magic in an exchange of services or loyalty. The mage is granted access to mana and spells from the divine or spirit. The nature of bonded magic is based on the source of the bond. Some examples include a Red Dragon usually granting fire magic, or an ocean Spirit granting storm magic.
+
+### **Divine blood (Ancestry)**
+
+Divine Blood blesses those born with innate magical ability to draw upon a specific domain related to their ancestry. This is the most status-dependent magic, hoarded to noble bloodlines and cults. This is the most common magical origin, as other magic sources are less available. These divine ancestries can come from different sources, such as sahring blood with a Spirit many generations past, 
+
+### **Artifice (Alchemy / Wizardry)**
+
+Requires use of mana rich materials, formulas and transmutations to create magical effects. Mages pay full price either entirely in mana or in their own life force to cast every spell as they have no other source to draw from. Takes dedicated study and understanding of magical spells and materials to do safely. 
+
+### **Old Rites (Forbidden / Relic)**
+
+Magic drawn from rituals to forgotten deities and ancient relics that predate the Reshaping.
 
 ---
 

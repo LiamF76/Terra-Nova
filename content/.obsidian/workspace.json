@@ -22,22 +22,66 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+<<<<<<< HEAD
           }
         ]
+=======
+          },
+          {
+            "id": "8ed01f9b3e361ce6",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "Terra-Oblivia Worldbuilding"
+            }
+          },
+          {
+            "id": "bc4433b5a4d702df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Magic/Magic.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Magic"
+            }
+          }
+        ],
+        "currentTab": 2
+>>>>>>> origin/Main
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "a798c4d250c00306",
+    "id": "40cd9bebaab35c97",
     "type": "split",
     "children": [
       {
-        "id": "0cde21cccdd1e5bb",
+        "id": "49a13abadf283971",
         "type": "tabs",
         "children": [
           {
-            "id": "b06c7edb7279f7b3",
+            "id": "e34a2393bb44142e",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -52,7 +96,7 @@
             }
           },
           {
-            "id": "e7d78f8dc8c0790d",
+            "id": "7b55cf23085505ad",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -72,36 +116,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.5
+    "width": 228.57421875
   },
   "right": {
-    "id": "269c7a0262f8b799",
+    "id": "c25d59f363de0017",
     "type": "split",
     "children": [
       {
-        "id": "087207ddd76fa4af",
+        "id": "05048378f5cdb68e",
         "type": "tabs",
         "children": [
           {
-            "id": "15c67821294eebab",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks"
-            }
-          },
-          {
-            "id": "1fbbbe141a885cbc",
+            "id": "82e16e8204e136ee",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -116,11 +142,12 @@
             }
           },
           {
-            "id": "ea247e2080c2f5a4",
+            "id": "fd2368f395de2c2b",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -128,8 +155,28 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "61f1c54cff9f68f2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": true,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -141,68 +188,91 @@
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
       "obsidian-kanban:Create new board": false,
       "homepage:Open homepage": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "templater-obsidian:Templater": false,
       "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "pdf-plus:PDF++: Toggle auto-copy": false,
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
       "calendarium:Open Calendarium": false
     }
   },
+<<<<<<< HEAD
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Dashboard.md",
     "Terra-Oblivia/Magic/Tena.md",
     "Terra-Oblivia/Magic/Magic.md",
+=======
+  "active": "bc4433b5a4d702df",
+  "lastOpenFiles": [
+>>>>>>> origin/Main
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Terra-Oblivia/Magic/The Rite of Stone.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Kanban.md",
+    "Terra-Oblivia/Species/Monsters/The Grim.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-    "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
+    "Terra-Oblivia/Magic/The Rite of Stone.md",
+    "Terra-Oblivia/Magic/Magic.md",
+    "Dashboard.md",
     "z Images/Inayet Sparrow-1797786876452.webp",
     "z Images/Inayet Sparrow-1797786866378.webp",
     "z Images/Inayet Sparrow-1797786044934.webp",
-    "Terra-Nova/Characters/People/Inayet.md",
+    "Terra-Oblivia/Magic/Tena.md",
     "Templates/1A Universal Template.md",
+<<<<<<< HEAD
     "Terra-Oblivia/Characters/Constructs/Raldonn.md",
     "Terra-Oblivia/Rules and Resources/Languages.md",
     "The Door in the Woods/The Door in the Woods  Brainstorm.md",
+=======
+>>>>>>> origin/Main
     "The Door in the Woods/Holidays.md",
+    "The Door in the Woods/The Door in the Woods  Brainstorm.md",
     "The Door in the Woods",
-    "Storm-Seers.md",
+    "Terra-Oblivia/Magic/Barkplate.md",
     "z Images/Barkplate-1797613388116.webp",
     "z Images/Barkplate-1797613210531.webp",
-    "z Images/Barkplate-1797609446339.webp",
-    "Terra-Oblivia/Factions/Noble Families/Noble Houses of the Triarch.md",
-    "Terra-Oblivia/Factions/Cults/The Severed Vigil.md",
+    "Terra-Oblivia/Magic/Wyrmwood Trees.md",
+    "Terra-Oblivia/Magic/Tithe.md",
+    "Terra-Oblivia/Magic/The Sacrament of Oblivion.md",
+    "Terra-Oblivia/Magic/Storm-Seers.md",
+    "Terra-Oblivia/Magic/Promise Gates.md",
+    "Terra-Oblivia/Magic/Celestial Gold.md",
+    "Terra-Oblivia/Magic/Abyssal Storms.md",
+    "Terra-Oblivia/Religion/Gods and Pantheon.md",
+    "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
     "Terra-Oblivia/Factions/Knight Orders/The Green Knights.md",
     "Terra-Oblivia/Factions/Knight Orders/The Ironwing Order.md",
-    "Terra-Oblivia/Factions/Governments/The Triarch Council.md",
-    "Terra-Oblivia/Factions/Companies/The Feathered Crown Company.md",
-    "Terra-Oblivia/Factions/Governments/The Devout Assembly.md",
-    "Terra-Oblivia/Factions/Noble Families",
-    "Terra-Oblivia/Factions/Knight Orders",
-    "Terra-Oblivia/Factions/Governments",
-    "Terra-Oblivia/Factions/Companies",
-    "Terra-Oblivia/Factions/Cults",
-    "Terra-Oblivia/Factions",
+    "z Images/Barkplate-1797609446339.webp",
+    "Terra-Oblivia/Rules and Resources/Languages.md",
+    "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
+    "Terra-Oblivia/Species/Mortals/Beastfolk.md",
+    "Templates/Lineage Template.md",
+    "z Images/Beastfolk-1797552154033.webp",
+    "z Images/Beastfolk-1797552091945.webp",
+    "z Images/Beastfolk-1797552059487.webp",
+    "Terra-Oblivia/Geography/Terra-Oblivia Map (WIP).canvas",
     "Terra-Oblivia/Species/Mortals",
-    "z Images/Arkos-1797384377859.webp",
-    "z Images/Amira-1797383468337.webp",
-    "z Images/Ajax-1797382530851.webp",
+    "z Images/The Severed Vigil-1797547912597.webp",
+    "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
     "Terra-Oblivia/Characters/Demons",
-    "z Images/Kairos Bontell-1797375545551.webp",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
-    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas"
+    "Templates/Sessions",
+    "Terra-Oblivia/Species/Monsters",
+    "Terra-Oblivia/Rules and Resources",
+    "Terra-Oblivia/Factions/Companies",
+    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
+    "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
+    "Terra-Oblivia/Scratch/Reshaping Storyboard.canvas",
+    "Terra-Oblivia/Scratch/Order of Events.canvas",
+    "Terra-Oblivia/Groups/Governments/Ashkarad Government.canvas",
+    "Terra-Oblivia/Scratch/TO Workpad.canvas",
+    "Terra-Oblivia/Reshaping WIP/Reshaping Workpad.canvas",
+    "Arkfall/Arkfall Books/Arkfall - Lattice and Dust/Space Western Storyboard.canvas"
   ]
 }
