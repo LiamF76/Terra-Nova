@@ -23,7 +23,7 @@ Backstory / Knives: https://docs.google.com/document/d/1cq2B456nO8AYB-jVD3L-Iu6Q
 - Finch is 'Min Jadid' meaning the Reborn in celestial. Arzen Osiris is searching for this 'Min Jadid' as he believes it to be connected to his soul which is also 'Min Jadid'.
 - Arzen Osiris has sent cultists from his group, [[The Emissaries of Opus Dei]], to find Finch, they are not violent unless they believe Finch's life to be in danger from the party / his adventures. They implore Finch to come with them but they cannot tell him where they are going or why, and they will attempt to poison him to sleep when they get him to hide Arzen's location
 - FINCH AND JULIAN BLACKTHORN: Get Finch alone in Basilisk Stone, Julian shows up, ominous, fully armored, "I knew I could smell it. The day I met you. That metal... the metal from that dragon beyond the stars, a dragon from beyond time. I can smell it when nobody else can. It's your amulet, Orichalcum, and it's dangerous Finch. You need to give it to me. Now."
-- 
+- Finch commune with Ayla to understand visions, bene geserit type stuff “TELL ME WHAT YOU SEE” has to use one of Bael’s bones to do it
 
 ---
 
