@@ -62,7 +62,8 @@ tags:
 	- knows of the stone King, knows it is a demon God of ancient times, and that the Acolyte is looking for it probably to steal its power for Kasayt
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
-- [ ] Inayet Sparrow
+- [ ] [[Inayet Sparrow]]
+	- captured a servant of Kasayt to interrogate
 - [ ] [[Shaj Alkhia]]
 - [ ] [[Riven Kade]]
 - [ ] [[Amory Tau]]

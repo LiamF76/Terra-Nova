@@ -44,6 +44,7 @@ tags:
 - [ ] [[Abyssal Storms]]
 - [ ] [[Spirit|Spirit]]
 - [ ] [[Storm-Seers]]
+- [ ] [[The Rite of Stone]]
 
 
 ## Gods
