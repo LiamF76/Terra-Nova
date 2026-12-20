@@ -1,0 +1,50 @@
+---
+publish: false
+title: Inayet Sparrow
+aliases:
+  - Sparrow Knight
+tags:
+  - Terra-Oblivia
+Created: 2026-12-20
+---
+
+# Inayet Sparrow
+
+| ![[Inayet Sparrow-1797786866378.webp\|300x518]] | ![[Inayet Sparrow-1797786876452.webp\|300x435]] |
+| ----------------------------------------------- | ----------------------------------------------- |
+
+---
+
+## Inayet Sparrow
+**Sparrow Knight**
+*Pronouns*: he/him
+
+---
+
+## Voice
+Inayet has a soft and calming voice. He is kind, and patient, and always willing to listen. His pitch is deep and rooted, like a heavy stone you can trust to lean against.
+
+> [!quote]
+> "The sparrow thing was a joke that stuck, though I do quite like birds, and they like me well enough back."
+
+> [!quote]
+> "The Rite of Stone is an old tradition. Better left behind, trust me. The Pilgrims of today are better off without this curse."
+
+---
+
+## Description
+Physical forms and appearance
+
+---
+
+## Important Info
+- Domain/role
+- Origin, purpose, or key lore
+- Relationships or cosmological significance
+- 
+
+---
+
+## Links
+
+<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->

@@ -60,17 +60,18 @@ tags:
 - [ ] [[Ruman Castor]]
 	- when introduced make him afraid of The Acolyte, going to Basilisk Stone to hide
 	- knows of the stone King, knows it is a demon God of ancient times, and that the Acolyte is looking for it probably to steal its power for Kasayt
-- [ ] [[Amory Tau]]
-- [ ] [[Riven Kade]]
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
+- [ ] Inayet Sparrow
+- [ ] [[Shaj Alkhia]]
+- [ ] [[Riven Kade]]
+- [ ] [[Amory Tau]]
 - [ ] [[Promise Gates]]
 - [ ] [[Celestial Gold]]
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
 - [ ] [[Ghunn]]
 - [ ] [[Ungolaria]]
-- [ ] [[Shaj Alkhia]]
 
 
 ## Dungeons
