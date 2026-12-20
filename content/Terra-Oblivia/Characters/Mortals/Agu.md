@@ -32,7 +32,7 @@ Agu is quiet, speaks slowly, and is a careful listener. He rarely raises his voi
 ---
 
 ## Description
-6'1 Beastfolk Ape. Agu has pure white fur and pinkish red skin. He wears a molded bronze belt and gauntlets. 
+6'8 Beastfolk Ape. Agu has pure white fur and pinkish red skin. He wears a molded bronze belt and gauntlets. 
 
 ---
 
