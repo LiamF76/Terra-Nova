@@ -25,7 +25,7 @@ Deal with a Spirit or Dragon. This deal can be of many natures, religious, a con
 
 ### **Divine blood (Ancestry)**
 
-Born with innate magical ability to draw upon a specific domain related to your ancestry. Most status-dependent magic, hoarded to noble bloodlines and cults. This is the most common magical origin. 
+Divine Blood blesses those born with innate magical ability to draw upon a specific domain related to their ancestry. This is the most status-dependent magic, hoarded to noble bloodlines and cults. This is the most common magical origin, as other magic sources are less available. These divine ancestries can come from different sources, such as sahring blood with a Spirit many generations past, 
 
 ### **Artifice (Alchemy / Wizardry)**
 
