@@ -47,12 +47,13 @@ tags:
 	- fought Aspect of the Acolyte in ruins, went in with 2 other Pilgrim Knights (Kellan and Orwell), both died
 	- was injured, lost an arm, much weaker now
 	- needs help getting to Calder's shrine for season offering (Finch and Aren should go too)
-	- needs party to stop Kasayt cultists in Caves
+	- needs party to stop Kasayt cultists in Caves, Sana has a Min Jadid reborn captive for some ritual
 - [ ] [[Nyra Forge-Seeker]]
 	 - Aren Kane, I am not making you a new sword, I am helping you find a sword you lost long ago, hidden in your soul. We shall forge it together
 - [ ] [[Ruman Castor]]
 	- when introduced make him afraid of The Acolyte, going to Basilisk Stone to hide
 	- knows of the stone King, knows it is a demon God of ancient times, and that the Acolyte is looking for it probably to steal its power for Kasayt
+	- need to understand / be able to explain the party's specific involvement
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
 - [ ] [[Inayet Sparrow]]
@@ -75,6 +76,7 @@ tags:
 - [ ] [[The Caves of Ungol]]
 	- Acolyte Cultists found fragment of Stone King
 	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
+	- captured another Reborn, using them for something (ties Finch and Aren in)
 - [ ] [[Woodland Rest]]
 
 

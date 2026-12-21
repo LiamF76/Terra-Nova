@@ -83,35 +83,38 @@
             }
           },
           {
-            "id": "9e994e878c9d1511",
+            "id": "40a94b32a41c34a6",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "markdown",
               "state": {
-                "url": "https://2e.aonprd.com/Monsters.aspx?ID=3118",
-                "title": "Ogre Warrior - Monsters - Archives of Nethys: Pathfinder 2nd Edition Database",
-                "mode": "webview"
+                "file": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "globe-2",
-              "title": "Ogre Warrior - Monsters - Archives of Nethys: Pathfinder 2nd Edition Database"
+              "icon": "lucide-file",
+              "title": "Sprout's Eye Tower"
             }
           },
           {
-            "id": "428f07a327fd6654",
+            "id": "0f80f450b65b9ed4",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "canvas",
               "state": {
-                "url": "https://2e.aonprd.com/Conditions.aspx",
-                "title": "Conditions - Archives of Nethys: Pathfinder 2nd Edition Database",
-                "mode": "webview"
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+                "viewState": {
+                  "x": 97.22997569166466,
+                  "y": 98.43549255168924,
+                  "zoom": -0.5532483528429739
+                }
               },
-              "icon": "globe-2",
-              "title": "Conditions - Archives of Nethys: Pathfinder 2nd Edition Database"
+              "icon": "lucide-layout-dashboard",
+              "title": "CoK Act 1 Pointcrawl"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -160,7 +163,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 265.5
+    "width": 294.5
   },
   "right": {
     "id": "269c7a0262f8b799",
@@ -242,12 +245,14 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "90dfea729034b719",
+  "active": "0f80f450b65b9ed4",
   "lastOpenFiles": [
-    "Terra-Oblivia/Items/Magic Items/The Orichalcum Hourglass.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Dashboard.md",
+    "Terra-Oblivia/Items/Magic Items/The Orichalcum Hourglass.md",
     "Terra-Oblivia/Rules and Resources/Languages.md",
     "Templates/Locations/5 Room Dungeon Template.md",
     "Templates/Encounters/Blank Encounter Template.md",
@@ -256,7 +261,6 @@
     "Terra-Oblivia/Characters/Mortals/Sana Black-Sky.md",
     "pathfinder cheat sheet.png",
     "Terra-Oblivia/Characters/Mortals/Agu.md",
-    "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Oblivia/Magic/Tena.md",
     "Terra-Oblivia/Magic/Magic.md",
@@ -275,7 +279,6 @@
     "The Door in the Woods/The Door in the Woods  Brainstorm.md",
     "The Door in the Woods/Holidays.md",
     "The Door in the Woods",
-    "Storm-Seers.md",
     "z Images/Barkplate-1797613388116.webp",
     "z Images/Barkplate-1797613210531.webp",
     "z Images/Barkplate-1797609446339.webp",

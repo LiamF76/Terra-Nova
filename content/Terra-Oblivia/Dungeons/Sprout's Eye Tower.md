@@ -22,7 +22,7 @@ Brainstorm:
 ## TBD
 #### **Room 1: Entrance Guardian**
 
-DM NOTE: Fight, first floor of the tower. Bramble Wolves, ruins of the tower battlemap
+DM NOTE: Fight, first floor of the tower. Bramble Wolves, ruins of the tower battlemap. Large stone block engraved with the name *"Sprout's Eye Tower"*. 
 
 *Set the Scene*: TBD
 
