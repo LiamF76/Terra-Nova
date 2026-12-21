@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: The Vial of Nightsong
 aliases:
 tags:
