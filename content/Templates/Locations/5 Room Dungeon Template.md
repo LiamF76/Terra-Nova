@@ -17,6 +17,9 @@ TBD
 
 **Enemies**: 
 
+**HP**:
+-  Enemy Name: `50/50` 
+
 ---
 
 ## TBD
@@ -51,6 +54,9 @@ DM NOTE: Describe the encounter / overview of the room
 TBD
 
 **Enemies**: 
+
+**HP**:
+-  Enemy Name: `50/50` 
 
 ---
 

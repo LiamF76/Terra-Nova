@@ -91,8 +91,11 @@ DM NOTE: fight against a troll at a bridge, classic fantasy, beneath bridge is a
 
 Opposite you across the bridge sits a very large creature! Covered in green like the bridge is a large Troll, its right arm shielded by makeshift wooden armor, its left hardened like stone, and skulls hanging from its belt. It has massive fangs, and a horned head with chains hanging from its left ear like an earring. As you approach it bellows and charges you! Roll initiative!
 
-**Enemies**: 1x [Ogre Warrior](https://2e.aonprd.com/Monsters.aspx?ID=3118)
+**Enemies**: 1x [Ogre Warrior](https://2e.aonprd.com/Monsters.aspx?ID=3118) 
 ![[CoK Session 3 Prep-1796616610329.webp|300]]
+
+**HP**:
+- Ogre Warrior: `0/50` 
 
 ---
 
@@ -104,12 +107,13 @@ DM NOTE: Troll had a small treasure cave beneath the bridge.
 *Set the Scene*: The smell of rot fills the cave, it is filled with bones and viscera, a makeshift bed of hay, and a large wooden chest with no lock.
 
 *Loot*: 
-- Map to Green Knights Watchtower (it's just past the bridge, through what looks like thorn bushes, not a long walk at all) There is a drawing of small glass vial labeled in fine handwriting *'The Vial of Nightsong'*. 
-- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"Death to King Garael"*. Worth 900GP at least. It is a feather dagger of the Green Knights.
-	- The name Garael gives Bael a sense of deja vu
-	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
+- Map to Green Watchtower (it's just past the bridge, through what looks like thorn bushes, not a long walk at all) There is a drawing of small glass vial labeled in fine handwriting *'The Vial of Nightsong'*. 
+- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"Death to King Garael"*. Worth 900GP at least. 
+  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
 - Golden Elk statue, worth 250GP (1ft tall)
-- A large bone that has spines and is hollow, looks like a dragon bone, possible from a wing. The bone is pristine, perfectly cleaned and maintained.
+- A large bone that has spines and is hollow, looks like a dragon bone, possibly from a wing. The bone is pristine, perfectly cleaned and maintained.
+
+The name Garael gives Bael a sense of deja vu, as if he has heard it before, and gives him both a sense of shame and pride at once.
 
 ---
 
@@ -127,10 +131,10 @@ Behind her, a wall of brambles rises higher than any rider. It's dense, black, a
 
 **The Statue**:
 - **The moss robes** aren't random growth. They hang in deliberate folds and grow only where cloth would be. Nature has been tending this statue for centuries.
-- **The pedestal inscription** is under the moss and becomes legible if someone clears it away. It's in old Common or Celestial: _"What the Mother gives, the Knight protects. What the Knight protects, the Mother restores."_ A Religion or Society check recognizes it as a Green Knights creed about balance: knights as shepherds, not conquerors. This is a very different interpretation of Knights than what the Triarch has today.
-- **Old offerings** are scattered at her feet, buried in moss: a rusted spur, a child's carved acorn, a dried wreath. People once came here to pray. A successful Perception check finds them.
+- **The pedestal inscription** is under the moss and becomes legible if someone clears it away. It's in old Common or Celestial: *"What the Mother gives, the Knight protects. What the Knight protects, the Mother restores."* A Religion or Society check recognizes it as a creed about balance: knights as shepherds, not conquerors. This is a very different interpretation of Knights than what the Triarch has today.
+- **Old offerings** are scattered at her feet, buried in moss: a rusted spur, a child's carved acorn, a dried wreath. 
 - **A feather-shaped notch** is set into the base, between her feet. The Silver Knife from under the bridge fits it perfectly. A Green Knight's feather dagger would have been the key here (see the Bramble Wall).
-- **Bael's memory** (consider passing this as a note): _A statue just like this one. Smoke in the air. His own boot slamming into her chest, the stone toppling, her face cracking against the floor. Someone behind him laughing. Then nothing._ Don't explain it. Let it sit with him.
+- **Bael's memory** (consider passing this as a note): *A statue just like this one. Smoke in the air. Your own boot slamming into her chest, the stone toppling, her face cracking against the floor. Someone behind him laughing. Then nothing.*
 
 **The Bramble Wall**:
 - **Description:** The thorns are as long as fingers and black as iron. Cutting or burning it doesn't work. Every cut branch regrows within moments, and fire smolders out against green wood that won't catch.
@@ -141,7 +145,8 @@ Behind her, a wall of brambles rises higher than any rider. It's dense, black, a
 
 The ground ahead is grey and dead, a wide circle of bare, cracked earth where nothing grows. No grass, no moss, not even a weed between the stones. The air is still and dry, and the edge of the circle is as sharp as if someone had drawn it with a blade. In its center stands the remains of a tower, lain low and in ruins. Ivy has climbed toward it from every direction and stopped dead at the edge of the circle, as though afraid to go any further. [[Sprout's Eye Tower]] awaits you. 
 
-That is where we end tonight's session!
+That is where we end tonight's session! 
+Now that we are done if people have time, I would like to discuss how we feel Pathfinder / the campaign is going. Mainly the system but anything you guys would like to discuss.
 
 ---
 

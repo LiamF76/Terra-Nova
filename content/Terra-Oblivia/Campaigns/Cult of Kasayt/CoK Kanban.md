@@ -12,15 +12,8 @@ tags:
 - [ ] [[CoK Act 1 Pointcrawl.canvas]]
 - [ ] [[CoK Player Characters]]
 - [ ] [[CoK Cold Open Brainstorm]]
-- [x] [[CoK Session 3 Prep]]
 - [ ] [[CoK Session 3 Notes]]
-- [x] [[The Feathered Crown Company]]
-- [x] Circus Encounter
-- [x] [[Flukosh]]
-- [x] [[Agu]]
-- [x] troll bridge battlemap
-- [x] Troll Encounter
-- [x] Statue Encounter
+- [x] [[CoK Session 3 Prep]]
 
 
 ## Party Threads
@@ -153,6 +146,12 @@ tags:
 - [ ] [[Parosh White-Pelt]]
 - [ ] [[Marosh the Spotted]]
 - [ ] [[Akacita]]
+- [x] Troll Encounter
+- [x] troll bridge battlemap
+- [x] [[Agu]]
+- [x] [[Flukosh]]
+- [x] Circus Encounter
+- [x] [[The Feathered Crown Company]]
 
 %% kanban:settings
 ```
