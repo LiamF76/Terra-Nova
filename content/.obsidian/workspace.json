@@ -56,12 +56,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+                "file": "Terra-Oblivia/Items/Magic Items/The Vial of Nightsong.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sprout's Eye Tower"
+              "title": "The Vial of Nightsong"
             }
           }
         ],
@@ -114,7 +114,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 228.57421875
+    "width": 343.1875
   },
   "right": {
     "id": "c25d59f363de0017",
@@ -201,11 +201,26 @@
   },
   "active": "f6470b441efbf29b",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "Dashboard.md",
+    "Terra-Oblivia/Items/Magic Items/The Vial of Nightsong.md",
+    "Terra-Oblivia/Items/Magic Items/The Vial of Nightsong.md",
+    "Templates/Items/PF2e Magic Item Template.md",
+    "Templates/Worldbuilding/Org Chart Template.md",
+    "Templates/Tablet Template.md",
+    "Templates/Statblock Template.md",
+    "Templates/Worldbuilding/Lineage Template.md",
+    "Templates/Worldbuilding/Ancestry Template.md",
+    "Templates/Worldbuilding/Diety Template.md",
+    "Templates/Worldbuilding",
+    "Templates/Items",
+    "Templates/Items/5e Magic Item Template.md",
+    "Terra-Oblivia/Items/Magic Items/The Orichalcum Hourglass.md",
+    "Templates/Worldbuilding/Character Template.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 4 Notes.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Dashboard.md",
     "Terra-Oblivia/Magic/Magic.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Species/Monsters/The Grim.md",
@@ -217,22 +232,9 @@
     "Terra-Oblivia/Magic/Tena.md",
     "Templates/1A Universal Template.md",
     "The Door in the Woods/Holidays.md",
-    "The Door in the Woods/The Door in the Woods  Brainstorm.md",
     "The Door in the Woods",
-    "Terra-Oblivia/Magic/Barkplate.md",
     "z Images/Barkplate-1797613388116.webp",
     "z Images/Barkplate-1797613210531.webp",
-    "Terra-Oblivia/Magic/Wyrmwood Trees.md",
-    "Terra-Oblivia/Magic/Tithe.md",
-    "Terra-Oblivia/Magic/The Sacrament of Oblivion.md",
-    "Terra-Oblivia/Magic/Storm-Seers.md",
-    "Terra-Oblivia/Magic/Promise Gates.md",
-    "Terra-Oblivia/Magic/Celestial Gold.md",
-    "Terra-Oblivia/Magic/Abyssal Storms.md",
-    "Terra-Oblivia/Religion/Gods and Pantheon.md",
-    "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
-    "Terra-Oblivia/Factions/Knight Orders/The Green Knights.md",
-    "Terra-Oblivia/Factions/Knight Orders/The Ironwing Order.md",
     "z Images/Barkplate-1797609446339.webp",
     "z Images/Beastfolk-1797552154033.webp",
     "z Images/Beastfolk-1797552091945.webp",
@@ -249,8 +251,6 @@
     "Terra-Oblivia/Species/Monsters",
     "Terra-Oblivia/Rules and Resources",
     "Terra-Oblivia/Factions/Companies",
-    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations",
-    "GM Tools/Sounds/Nazgul Scream - Woodrow Lloyd.mp3",
     "Terra-Oblivia/Scratch/Reshaping Storyboard.canvas",
     "Terra-Oblivia/Scratch/Order of Events.canvas",
     "Terra-Oblivia/Groups/Governments/Ashkarad Government.canvas",

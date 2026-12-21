@@ -16,6 +16,7 @@ tags:
 - [ ] [[CoK Session 4 Notes]]
 - [ ] [[Sprout's Eye Tower]]
 	- Green Knights tower ruins
+- [ ] Increase GM mic volume on recording
 
 
 ## Party Threads
@@ -27,6 +28,7 @@ tags:
 	([[The Grim]])
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
+- [ ] Sana Black-Sky in Caves of Ungolaria with Rowan's head and cultists
 
 
 ## Cult Threads
