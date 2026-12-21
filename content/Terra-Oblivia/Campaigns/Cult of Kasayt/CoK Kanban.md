@@ -39,8 +39,8 @@ tags:
 - [ ] [[Bellum Grail]]
 - [ ] [[Sana Black-Sky]]
 - [ ] Aspects looking for Party / Rowan Amulet
-- [ ] Sana looking for the Stone King
-- [ ] Bellum looking for demonic tome
+- [ ] Sana looking for the Stone King (hidden in Bastion vaults)
+- [ ] Bellum looking for demonic tome (in Green Knights Vault)
 
 
 ## future prep
