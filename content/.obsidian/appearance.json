@@ -1,6 +1,6 @@
 {
   "accentColor": "#8b3a2b",
-  "cssTheme": "Primary",
+  "cssTheme": "Primary Simplified",
   "theme": "obsidian",
   "showRibbon": true,
   "nativeMenus": false,
@@ -8,5 +8,8 @@
   "baseFontSize": 20,
   "textFontFamily": "",
   "monospaceFontFamily": "",
-  "baseFontSizeAction": false
+  "baseFontSizeAction": false,
+  "enabledCssSnippets": [
+    "primaryCanvasFix"
+  ]
 }

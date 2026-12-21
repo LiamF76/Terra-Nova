@@ -22,8 +22,36 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "254ebc5afeab579c",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "CoK Kanban"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -154,8 +182,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "254ebc5afeab579c",
   "lastOpenFiles": [
+    "Dashboard.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Items/Magic Items/The Vial of Nightsong.md",
     "Templates/Worldbuilding/Timeline Event Template.md",
     "Templates/Worldbuilding/Org Chart Template.md",
@@ -172,20 +204,15 @@
     "Templates/Items/5e Magic Item Template.md",
     "Templates/Items",
     "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 4 Notes.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Untitled",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
     "Terra-Oblivia/Items/Magic Items/The Orichalcum Hourglass.md",
     "Terra-Oblivia/Rules and Resources/Languages.md",
     "Templates/Locations/5 Room Dungeon Template.md",
-    "Templates/Encounters/Blank Encounter Template.md",
     "pathfinder cheat sheet.png",
     "z Images/Inayet Sparrow-1797786876452.webp",
     "z Images/Inayet Sparrow-1797786866378.webp",
