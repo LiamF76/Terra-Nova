@@ -24,25 +24,16 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-<<<<<<< HEAD
       "filepath": "Dashboard.md",
-      "timestamp": 1797860042464
+      "timestamp": 1797860103405
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+      "timestamp": 1797860081842
     },
     {
       "filepath": "Terra-Oblivia/Magic/Magic.md",
       "timestamp": 1797860042384
-=======
-      "filepath": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-      "timestamp": 1797830757248
-    },
-    {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1797830755107
-    },
-    {
-      "filepath": "Dashboard.md",
-      "timestamp": 1797830745822
->>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],
