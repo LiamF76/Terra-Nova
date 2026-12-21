@@ -79,6 +79,20 @@
             }
           },
           {
+            "id": "428f07a327fd6654",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://2e.aonprd.com/Conditions.aspx",
+                "title": "Conditions - Archives of Nethys: Pathfinder 2nd Edition Database",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Conditions - Archives of Nethys: Pathfinder 2nd Edition Database"
+            }
+          },
+          {
             "id": "35a80ee854ca5b7b",
             "type": "leaf",
             "state": {
@@ -226,8 +240,8 @@
   },
   "active": "9e994e878c9d1511",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
     "Terra-Oblivia/Characters/Mortals/Flukosh.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Magic/Abyssal Storms.md",
