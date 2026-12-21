@@ -9,8 +9,8 @@ Created: 2026-12-21
 
 # The Vial of Nightsong
 
-**Item [Level]** · `Rarity` `Magical` `Invested` `Trait`
-**Price** 90 gp · **Usage** worn necklace / held in 1 hand · **Bulk** TBD
+**Item [3]** · `Uncommon` `Magical` `Occult` `Invested` `Illusion`
+**Price** 60 gp · **Usage** worn necklace / held in 1 hand · **Bulk** TBD
 
 > *A thumb-sized vial of smoky blue glass, stoppered with black wax. Hold it to your ear and you can hear a city asleep: distant dogs, a creaking sign, someone humming three streets away.*
 
@@ -22,18 +22,16 @@ Created: 2026-12-21
 ## Mechanics
 **Passive:** While you wear the vial, you gain a +1 item bonus to Stealth checks.
 
-**Activate** — ◆ (concentrate, manipulate)
+**Activate — Hush** ⟲ (concentrate)
 - **Frequency** once per day
-- **Trigger** (reactions/free actions only)
-- **Requirements**: 
-- **Effect**: 
+- **Trigger** A creature you're hidden or undetected by uses the Seek action in an area that includes you.
+- **Effect** The vial swallows every sound you make. The creature takes a -2 circumstance penalty to its Perception check against you for this Seek.
 
-**Charges** (staves/wands only): Max TBD · Refresh at daily preparations
+| Type              | Level | Price  | Upgrade                                                                            |
+| ----------------- | ----- | ------ | ---------------------------------------------------------------------------------- |
+| Vial of Nightsong | 3     | 60 gp  | As above                                                                           |
+| Greater           | 9     | 650 gp | +2 item bonus to Stealth; the emanation is 20 feet; you can use Hush twice per day |
 
-| Type | Level | Price | Upgrade |
-| ---- | ----- | ----- | ------- |
-| Lesser |  |  |  |
-| Greater |  |  |  |
 
 **Craft Requirements:** 
 
