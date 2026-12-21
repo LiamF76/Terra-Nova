@@ -9,9 +9,7 @@ Created: 2026-11-25
 
 # CoK Cold Open Brainstorm
 
-## TBD
-
-TBD
+- 
 
 ---
 

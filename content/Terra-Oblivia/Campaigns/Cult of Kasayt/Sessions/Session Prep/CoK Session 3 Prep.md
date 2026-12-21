@@ -39,7 +39,7 @@ For the first time in four hundred years, the first time since the Old Gods were
 
 DM NOTE: The party is traveling south when they come across a lost horse, wandering the road aimlessly, it is well groomed and fed, meaning it belongs to someone and was lost.
 
-*Set the Scene*: The road ahead of you stretches south, and you are able to see the snow capped Sky-Cutter Peaks ahead, reaching so high they pierce the clouds, living up to their name. After fleeing from Iseul's glade you continued south, following her guidance towards the village of Orphan's Grove. Plumes of smoke rise from the west of the valley, massive fires burn in Bastion. As you ride alone, Kori fiddles with a map, as you all discuss the path to take towards Orphan's Grove, which you will reach in the coming days. 
+*Set the Scene*: The road ahead of you stretches south, and you are able to see the snow capped Sky-Cutter Peaks ahead, reaching so high they pierce the clouds, living up to their name. After fleeing from Iseul's glade you continued south, following her guidance towards the village of Orphan's Grove. Plumes of smoke rise from the west of the valley, massive fires burn in Bastion. As you ride along, Kori fiddles with a map, as you all discuss the path to take towards Orphan's Grove, which you will reach in the coming days. 
 
 **CHOOSE A PATH**: There are 3 paths south to Orphan's Grove, you'll reach the fork in the road in a day's ride. The fork is marked on the map as just past an old bridge and shrine (Spirit unknown).
 - *Path 1, Gorion's Road*: An ancient path originally carved by giants, through the southern hills to Orphan's Grove. These hills are known for raiders, but it is much faster than going around the hills. (BANDITS)
@@ -59,7 +59,7 @@ DM NOTE: Party encounters a circus from Zarus, [[The Feathered Crown Company]], 
 Agu dropped his lucky headband down a very small crevice, and when he was trying to reach it his horse wandered off. (This is the horse from the last encounter.) Someone small could go in the cave and grab the headband.
 The troupe had an encounter with a group of cultists to the south recently, where they had to hide in the forest. The Cultists were entering a cave and they overheard something about "a shard of the Stone King". (The Caves of Ungol)
 
-*Set the Scene*: Ahead on the road is a vibrant sight. A pair of Beastfolk, a crow and an pale ape, standing beside a horse with beautiful silk blankets and many implements along its saddle. They hate a small camp with a fire and a cooking pot, boiling water and giving off a distinct smell, something delicious. As you approach they wave and beckon you to come forward.
+*Set the Scene*: Ahead on the road is a vibrant sight. A pair of Beastfolk, a crow and an pale ape, standing beside a horse with beautiful silk blankets and many implements along its saddle. They have a small camp with a fire and a cooking pot, boiling water and giving off a distinct smell, something delicious. As you approach they wave and beckon you to come forward.
 
 **[[Flukosh]]**
 - Tea: It is traditional in Zarus to offer a tea by the road when you meet travelers. Flukosh has a fine black tea he offers to share
@@ -67,9 +67,9 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 - Traveled through Orphan's Grove and stopped at a Shrine to [[Calder]], made an offering for protection during the end of the fall season. They were blessed by Calder to not be caught by the masked figures at the cave (continued below)
 - **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. There was a battle with some Pilgrim knights who were following the cultists, but only one escaped, he fled somewhere further south. (This was [[Julian Blackthorn]])
 	- The cultists whispered about a fragment of the King. They were led by a dark skinned Elf wearing a human head on their belt, they rode in on a twisted scaled flying beast. ([[Sana Black-Sky]]) The cave is just before Orphan's Grove, on their way no matter which path they take.
-	- Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. 
+	- Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children.
 - *Tales from the Circus*
-	- Performed for the Sultans of Miracle Cove, they were the kindest rulers Flukosh has ever met. One of them gifted Agu with his enchanted gauntlets
+	- Performed for the Sultans of Miracle Cove, they were the kindest rulers Flukosh has ever met. One of them gifted Agu with his enchanted gauntlets.
 	- Once visited the ancient throne of the Lazuran. The ancient mythical hero who stories say discovered the continent of Zarus, and taught the beasts to speak as mortals did. They say his skin was solid gold and he could fly like an eagle.
 	- Once were contracted for a joint performance with an acrobat, the acrobat had pale skin and wore a mask, and performed to strange music from the Abyss.
 	- Traveled from the Triarch across Ashkarad to Liberos 5 years ago. Abyssal storms were the most terrifying thing Flukosh has ever seen. Blood rain, demons attacking, burning air and flaming sand, one of their caravan guards literally exploded when he touched the wrong plant. Never travel without a Stormseer, they will save your life. It took a week to escape one of the storms they were trapped in.
@@ -91,8 +91,11 @@ DM NOTE: fight against a troll at a bridge, classic fantasy, beneath bridge is a
 
 Opposite you across the bridge sits a very large creature! Covered in green like the bridge is a large Troll, its right arm shielded by makeshift wooden armor, its left hardened like stone, and skulls hanging from its belt. It has massive fangs, and a horned head with chains hanging from its left ear like an earring. As you approach it bellows and charges you! Roll initiative!
 
-**Enemies**: 1x [Ogre Warrior](https://2e.aonprd.com/Monsters.aspx?ID=3118)
+**Enemies**: 1x [Ogre Warrior](https://2e.aonprd.com/Monsters.aspx?ID=3118) 
 ![[CoK Session 3 Prep-1796616610329.webp|300]]
+
+**HP**:
+- Ogre Warrior: `0/50` 
 
 ---
 
@@ -104,12 +107,13 @@ DM NOTE: Troll had a small treasure cave beneath the bridge.
 *Set the Scene*: The smell of rot fills the cave, it is filled with bones and viscera, a makeshift bed of hay, and a large wooden chest with no lock.
 
 *Loot*: 
-- Map to Green Knights Watchtower (it's just past the bridge, through what looks like thorn bushes, not a long walk at all) There is a drawing of small glass vial labeled in fine handwriting *'The Vial of Nightsong'*. 
-- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, in common it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"Death to King Garael"*. Worth 900GP at least. It is a feather dagger of the Green Knights.
-	- The name Garael gives Bael a sense of deja vu
-	  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
+- Map to Green Watchtower (it's just past the bridge, through what looks like thorn bushes, not a long walk at all) There is a drawing of small glass vial labeled in fine handwriting *'The Vial of Nightsong'*. 
+- [Silver Knife (Standard-Grade)](https://2e.aonprd.com/Equipment.aspx?ID=2860): A Silver Knife engraved with Celestial writing, it reads *"Gift of the Silver Hawk"*, the wooden handle has a phrase written on it crudely, *"Death to King Garael"*. Worth 900GP at least. 
+  ![[CoK Session 3 Prep-1796667447721.webp|300x300]]
 - Golden Elk statue, worth 250GP (1ft tall)
-- A large bone that has spines and is hollow, looks like a dragon bone, possible from a wing. The bone is pristine, perfectly cleaned and maintained.
+- A large bone that has spines and is hollow, looks like a dragon bone, possibly from a wing. The bone is pristine, perfectly cleaned and maintained.
+
+The name Garael gives Bael a sense of deja vu, as if he has heard it before, and gives him both a sense of shame and pride at once.
 
 ---
 
@@ -127,10 +131,10 @@ Behind her, a wall of brambles rises higher than any rider. It's dense, black, a
 
 **The Statue**:
 - **The moss robes** aren't random growth. They hang in deliberate folds and grow only where cloth would be. Nature has been tending this statue for centuries.
-- **The pedestal inscription** is under the moss and becomes legible if someone clears it away. It's in old Common or Celestial: _"What the Mother gives, the Knight protects. What the Knight protects, the Mother restores."_ A Religion or Society check recognizes it as a Green Knights creed about balance: knights as shepherds, not conquerors. This is a very different interpretation of Knights than what the Triarch has today.
-- **Old offerings** are scattered at her feet, buried in moss: a rusted spur, a child's carved acorn, a dried wreath. People once came here to pray. A successful Perception check finds them.
+- **The pedestal inscription** is under the moss and becomes legible if someone clears it away. It's in old Common or Celestial: *"What the Mother gives, the Knight protects. What the Knight protects, the Mother restores."* A Religion or Society check recognizes it as a creed about balance: knights as shepherds, not conquerors. This is a very different interpretation of Knights than what the Triarch has today.
+- **Old offerings** are scattered at her feet, buried in moss: a rusted spur, a child's carved acorn, a dried wreath. 
 - **A feather-shaped notch** is set into the base, between her feet. The Silver Knife from under the bridge fits it perfectly. A Green Knight's feather dagger would have been the key here (see the Bramble Wall).
-- **Bael's memory** (consider passing this as a note): _A statue just like this one. Smoke in the air. His own boot slamming into her chest, the stone toppling, her face cracking against the floor. Someone behind him laughing. Then nothing._ Don't explain it. Let it sit with him.
+- **Bael's memory** (consider passing this as a note): *A statue just like this one. Smoke in the air. Your own boot slamming into her chest, the stone toppling, her face cracking against the floor. Someone behind him laughing. Then nothing.*
 
 **The Bramble Wall**:
 - **Description:** The thorns are as long as fingers and black as iron. Cutting or burning it doesn't work. Every cut branch regrows within moments, and fire smolders out against green wood that won't catch.
@@ -141,7 +145,8 @@ Behind her, a wall of brambles rises higher than any rider. It's dense, black, a
 
 The ground ahead is grey and dead, a wide circle of bare, cracked earth where nothing grows. No grass, no moss, not even a weed between the stones. The air is still and dry, and the edge of the circle is as sharp as if someone had drawn it with a blade. In its center stands the remains of a tower, lain low and in ruins. Ivy has climbed toward it from every direction and stopped dead at the edge of the circle, as though afraid to go any further. [[Sprout's Eye Tower]] awaits you. 
 
-That is where we end tonight's session!
+That is where we end tonight's session! 
+Now that we are done if people have time, I would like to discuss how we feel Pathfinder / the campaign is going. Mainly the system but anything you guys would like to discuss.
 
 ---
 

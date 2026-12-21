@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: Abyssal Storms
 aliases:
 tags:
@@ -29,7 +29,7 @@ Abyssal Storms are a serious danger to travelers, and need to be properly naviga
 
 ## Abyssal Storm Enemies
 
-Small storms are not strong enough to pull Demons into the material world, but anything other than the weakest of storms will summon some. These dangers can range anywhere from the weakest Demons to the most leath forces of the Abyss. 
+Small storms are not strong enough to pull Demons into the material world, but anything other than the weakest of storms will summon some. These dangers can range anywhere from the weakest Demons to the most leathal forces of the Abyss. 
 
 It is not known how these beasts are pulled to the Material Plane from the Abyss, but they arrive, and they attack with deadly intent.
 
