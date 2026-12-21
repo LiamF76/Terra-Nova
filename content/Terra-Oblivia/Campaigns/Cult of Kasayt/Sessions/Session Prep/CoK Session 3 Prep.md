@@ -67,9 +67,9 @@ The troupe had an encounter with a group of cultists to the south recently, wher
 - Traveled through Orphan's Grove and stopped at a Shrine to [[Calder]], made an offering for protection during the end of the fall season. They were blessed by Calder to not be caught by the masked figures at the cave (continued below)
 - **[[The Caves of Ungol]]**: The Company recently had to hide from a group of cloaked figures they thought were dangerous. They were entering a forbidden cave system known as The Caves of Ungol. There was a battle with some Pilgrim knights who were following the cultists, but only one escaped, he fled somewhere further south. (This was [[Julian Blackthorn]])
 	- The cultists whispered about a fragment of the King. They were led by a dark skinned Elf wearing a human head on their belt, they rode in on a twisted scaled flying beast. ([[Sana Black-Sky]]) The cave is just before Orphan's Grove, on their way no matter which path they take.
-	- Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children. 
+	- Ungolaria is a Great Spider Spirit, and these caves are her domain protected by one of her children.
 - *Tales from the Circus*
-	- Performed for the Sultans of Miracle Cove, they were the kindest rulers Flukosh has ever met. One of them gifted Agu with his enchanted gauntlets
+	- Performed for the Sultans of Miracle Cove, they were the kindest rulers Flukosh has ever met. One of them gifted Agu with his enchanted gauntlets.
 	- Once visited the ancient throne of the Lazuran. The ancient mythical hero who stories say discovered the continent of Zarus, and taught the beasts to speak as mortals did. They say his skin was solid gold and he could fly like an eagle.
 	- Once were contracted for a joint performance with an acrobat, the acrobat had pale skin and wore a mask, and performed to strange music from the Abyss.
 	- Traveled from the Triarch across Ashkarad to Liberos 5 years ago. Abyssal storms were the most terrifying thing Flukosh has ever seen. Blood rain, demons attacking, burning air and flaming sand, one of their caravan guards literally exploded when he touched the wrong plant. Never travel without a Stormseer, they will save your life. It took a week to escape one of the storms they were trapped in.
