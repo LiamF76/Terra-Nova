@@ -15,6 +15,7 @@ Session Date:
 - Set the scene, don't say YOU see a dragon skeleton, say A dragon skeleton dominates the clearing
 
 **Brainstorm:**
+- Night time open, first encounter is evening before they explore the tower, let Finch and Bael RP
 - 
 
 ## Cold Open

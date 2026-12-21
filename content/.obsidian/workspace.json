@@ -51,70 +51,21 @@
             }
           },
           {
-            "id": "35a80ee854ca5b7b",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "CoK Session 3 Notes"
-            }
-          },
-          {
-            "id": "90dfea729034b719",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "CoK Session 3 Prep"
-            }
-          },
-          {
-            "id": "40a94b32a41c34a6",
+            "id": "bc7e5e8951610326",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sprout's Eye Tower"
-            }
-          },
-          {
-            "id": "0f80f450b65b9ed4",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-                "viewState": {
-                  "x": 97.22997569166466,
-                  "y": 98.43549255168924,
-                  "zoom": -0.5532483528429739
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "CoK Act 1 Pointcrawl"
+              "title": "CoK Cold Open Brainstorm"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -245,12 +196,17 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "0f80f450b65b9ed4",
+  "active": "bc7e5e8951610326",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 4 Notes.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Untitled",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 3 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/CoK Session 3 Notes.md",
     "Dashboard.md",
     "Terra-Oblivia/Items/Magic Items/The Orichalcum Hourglass.md",
     "Terra-Oblivia/Rules and Resources/Languages.md",
@@ -268,16 +224,12 @@
     "Terra-Oblivia/Magic/The Rite of Stone.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
     "z Images/Inayet Sparrow-1797786876452.webp",
     "z Images/Inayet Sparrow-1797786866378.webp",
     "z Images/Inayet Sparrow-1797786044934.webp",
     "Terra-Nova/Characters/People/Inayet.md",
     "Templates/1A Universal Template.md",
-    "Terra-Oblivia/Characters/Constructs/Raldonn.md",
-    "The Door in the Woods/The Door in the Woods  Brainstorm.md",
-    "The Door in the Woods/Holidays.md",
     "The Door in the Woods",
     "z Images/Barkplate-1797613388116.webp",
     "z Images/Barkplate-1797613210531.webp",
@@ -293,7 +245,6 @@
     "z Images/Amira-1797383468337.webp",
     "z Images/Ajax-1797382530851.webp",
     "Terra-Oblivia/Characters/Demons",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas"
   ]
 }

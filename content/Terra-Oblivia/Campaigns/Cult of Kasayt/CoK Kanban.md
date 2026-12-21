@@ -12,8 +12,10 @@ tags:
 - [ ] [[CoK Act 1 Pointcrawl.canvas]]
 - [ ] [[CoK Player Characters]]
 - [ ] [[CoK Cold Open Brainstorm]]
-- [ ] [[CoK Session 3 Notes]]
-- [x] [[CoK Session 3 Prep]]
+- [ ] [[CoK Session 4 Prep]]
+- [ ] [[CoK Session 4 Notes]]
+- [ ] [[Sprout's Eye Tower]]
+	- Green Knights tower ruins
 
 
 ## Party Threads
@@ -71,8 +73,6 @@ tags:
 
 ## Dungeons
 
-- [ ] [[Sprout's Eye Tower]]
-	- Green Knights tower ruins
 - [ ] [[The Caves of Ungol]]
 	- Acolyte Cultists found fragment of Stone King
 	- Sana there, Aspect there, aspect sees party in boss room and fades, telling Sana to destroy them and return with the fragment
@@ -154,6 +154,8 @@ tags:
 - [x] [[Flukosh]]
 - [x] Circus Encounter
 - [x] [[The Feathered Crown Company]]
+- [x] [[CoK Session 3 Notes]]
+- [x] [[CoK Session 3 Prep]]
 
 %% kanban:settings
 ```
