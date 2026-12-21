@@ -9,15 +9,17 @@ Created: 2026-12-09
 
 Brainstorm:
 - former Green Knight watchtower
-- the tower is connected to a Heartwood Tree, a sacred magical tree.
-- An iron obelisk driven through the tower's foundation into the old grove's Heartwood
-- The entire ruin is haunted by corrupted living plants, brambles and thorns left behind by the Heartwood tree Guardian
+- the tower is connected to a WyrmwoodTree, a sacred magical tree.
+- An iron obelisk driven through the tower's foundation into the old grove's Wyrmwood Tree
+- The entire ruin is filled with brambles and thorns left behind by the Wyrmwood Tree
 - This obelisk corrupted the tower's guardian, making it violent, its spawn wander the tower ruins and surrounding area
+- Memory Root, a magical root of that speaks with the voice of Ryfon / Shaj Alkhia throughout the dungeon, narration / lore dumps
+- Tower ruins have been invaded by minions of The Acolyte, a shadow of the Acolyte is at the heart of the dungeon communing, trying to force the Spirit of Shaj Alkhia to give it the location of the Stone King
 - **ENTRANCE GUARDIAN:** 
 - **Salt Puzzle:** Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
 - **BOSS:** 
 - **LOOT:** 'Vial of Nightsong', magic item for rogues, note sure what it does yet
-- Voice of Ryfon / Shaj Alkhia talks to party throughout the dungeon
+- 
 
 ## TBD
 #### **Room 1: Entrance Guardian**

@@ -16,6 +16,7 @@ Session Date:
 
 **Brainstorm:**
 - Night time open, first encounter is evening before they explore the tower, let Finch and Bael RP
+- [[Sprout's Eye Tower]]
 - 
 
 ## Cold Open

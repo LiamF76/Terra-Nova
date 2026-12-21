@@ -14,6 +14,7 @@ tags:
   - Deadlock
   - Pokemon
   - The-Door-in-the-Woods
+  - The-Sparrow-Knight
 Created: 2026-08-26
 ---
 
