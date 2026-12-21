@@ -17,7 +17,8 @@ Brainstorm:
 - **Salt Puzzle:** Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
 - **BOSS:** 
 - **LOOT:** 'Vial of Nightsong', magic item for rogues, note sure what it does yet
-- Voice of Ryfon / Shaj Alkhia talks to party throughout the dungeon
+- Voice of Ryfon / Shaj Alkhia talks to party throughout the 1wasw```#e
+  ```
 
 ## TBD
 #### **Room 1: Entrance Guardian**
