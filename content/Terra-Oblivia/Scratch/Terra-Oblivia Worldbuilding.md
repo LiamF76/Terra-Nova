@@ -21,6 +21,7 @@ kanban-plugin: board
 ## Magic
 
 - [ ] [[Magic]]
+- [ ] [[Shadewalk]]
 - [ ] [[Barkplate]]
 - [ ] [[Wyrmwood Trees]]
 - [ ] [[Promise Gates]]
