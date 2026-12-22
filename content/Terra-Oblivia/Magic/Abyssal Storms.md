@@ -17,27 +17,22 @@ These storms pose a serious danger to travelers and must be properly navigated t
 
 ## Abyssal Storm Magic Effects
 
-| Effect | Description |
-| --- | --- |
-| Violent weather | Blood-red rain and powerful winds that have lifted wagons and horses. |
-| Heat, lightning, and dust | Dangerous heat, loud and deadly strikes of red Abyssal lightning, and red dust clouds that greatly reduce visibility. |
-| Time and direction disorientation | Compasses and clocks do not function. Time passes at random, exponential rates: one hour in a storm may be one hour outside, or it could be two days. |
-| Visions | Abyssal landscapes and structures appear, along with hallucinations. |
-| Sound distortion | Voices may carry the wrong distances, screams may turn out to be the wind, and the eye of the storm may hold an unsettling silence. |
-| Physical tolls | Exhaustion, nightmares, prolonged hallucinations, and, rarely, a strange desire to return to a storm. |
-| Abyssal Eye tint | Affects anyone who passes through a storm. The whites of the eyes slowly turn red and bloodshot, worsening with longer exposure. Blindness has been documented after months of exposure. The tint fades within 1–2 weeks. |
-
----
-
-## Abyssal Storm Enemies
-
-Small storms are not strong enough to pull Demons into the material world, but all except the weakest storms will summon some. These dangers range from the weakest Demons to the most lethal forces of the Abyss.
-
-No one knows how these beasts are pulled from the Abyss to the Material Plane, but they arrive, and they attack with deadly intent.
+| Effect                            | Description                                                                                                                                                                                                                                                                     |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Violent weather                   | Blood-red rain and powerful winds that have lifted wagons and horses.                                                                                                                                                                                                           |
+| Heat, lightning, and dust         | Dangerous heat, loud and deadly strikes of red Abyssal lightning, and red dust clouds that greatly reduce visibility.                                                                                                                                                           |
+| Time and direction disorientation | Compasses and clocks do not function. Time passes at random, exponential rates: one hour in a storm may be one hour outside, or it could be two days.                                                                                                                           |
+| Visions                           | Abyssal landscapes and structures appear, along with hallucinations.                                                                                                                                                                                                            |
+| Sound distortion                  | Voices may carry the wrong distances, screams may turn out to be the wind, and the eye of the storm may hold an unsettling silence.                                                                                                                                             |
+| Physical tolls                    | Exhaustion, nightmares, prolonged hallucinations, and, rarely, a strange desire to return to a storm.                                                                                                                                                                           |
+| Abyssal Eye tint                  | Affects anyone who passes through a storm. The whites of the eyes slowly turn red and bloodshot, worsening with longer exposure. Blindness has been documented after months of exposure. The tint fades within 1–2 weeks.                                                       |
+| Demon Invasions                   | Small Abyssal Storms are not strong enough to pull Demons into the Material Plane, but larger ones are. Demons of varying strength and intent appear, and can make their way into the world through the Storms. Often they choose to hunt in the Storm, hoping to find mortals. |
 
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
 <!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+- [[The Abyss|Abyssal]]
+- [[Demons]]
 
 <!-- SerializedQuery END -->
