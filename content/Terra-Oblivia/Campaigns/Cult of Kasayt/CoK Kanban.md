@@ -61,6 +61,7 @@ tags:
 	- need to understand / be able to explain the party's specific involvement
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
+- [ ] [[Hallad]]
 - [ ] [[Inayet Sparrow]]
 	- captured a servant of Kasayt to interrogate
 - [ ] [[Shaj Alkhia]]

@@ -38,9 +38,7 @@ Physical forms and appearance
 ---
 
 ## Important Info
-- Domain/role
-- Origin, purpose, or key lore
-- Relationships or cosmological significance
+- Guide for lost dreamers and souls, [[Terra-Oblivia/Religion/Spirits|Spirit]] of [[Erasaad]]
 - 
 
 ---
