@@ -19,7 +19,7 @@ Brainstorm:
 - **Salt Puzzle:** Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
 - **BOSS:** Shadowed-Flame Knight of Kasayt. Minion of the Acolyte, has fire and shadow abilities. 
 - ![[Sprout's Eye Tower-1797917089321.webp|300x420]]
-- **LOOT:** 'Vial of Nightsong', magic item for rogues, note sure what it does yet
+- **LOOT:** 'Vial of Nightsong', magic item for rogues, was stored in the watchtower because it was dangerous, small magical vault?
 - 
 
 ## TBD
