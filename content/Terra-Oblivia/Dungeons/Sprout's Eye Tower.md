@@ -22,7 +22,7 @@ Brainstorm:
 - **LOOT:** 'Vial of Nightsong', magic item for rogues, was stored in the watchtower because it was dangerous, small magical vault?
 - 
 
-## Kasayt's Raiders
+## Cultists Await
 #### **Room 1: Entrance Guardian**
 
 DM NOTE: Entrance guardian fight against bandits from the Cult of Kasayt.
