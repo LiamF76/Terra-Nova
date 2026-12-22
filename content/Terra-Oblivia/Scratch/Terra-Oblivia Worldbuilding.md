@@ -57,6 +57,7 @@ kanban-plugin: board
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Dragonborn]]
 - [ ] [[Terra-Oblivia/Species/Monsters/Dragons|Dragons]]
+- [ ] [[The Tree of Silver Wings]]
 - [ ] Holidays
 
 
