@@ -15,7 +15,7 @@
               "type": "markdown",
               "state": {
                 "file": "Dashboard.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "pinned": true,
@@ -24,34 +24,7 @@
             }
           },
           {
-            "id": "3bdef923c1d1fb20",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "CoK Kanban"
-            }
-          },
-          {
-            "id": "962e3a2457a63efc",
+            "id": "5b195f70928ae334",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -75,21 +48,21 @@
             }
           },
           {
-            "id": "0d1e029fd7e71ee6",
+            "id": "df7046236a7ef41e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Magic/Shadewalk.md",
+                "file": "Terra-Oblivia/Characters/Spirits/Hallad.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Shadewalk"
+              "title": "Hallad"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -220,10 +193,14 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "3bdef923c1d1fb20",
+  "active": "df7046236a7ef41e",
   "lastOpenFiles": [
-    "Dashboard.md",
+    "z Images/TBD Erasaad Spirit-1797918936382.webp",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Characters/Spirits/Hallad.md",
+    "Dashboard.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Magic/Shadewalk.md",
     "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
     "Terra-Oblivia/Cosmology/Constellations.md",
@@ -249,11 +226,7 @@
     "Terra-Nova/Geography/Space/Cosmology.md",
     "Terra-Oblivia/Religion/Gods and Pantheon.md",
     "z Images/Shadewalk-1797916198620.webp",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
-    "Templates/Worldbuilding/Character Template.md",
-    "Terra-Nova/Characters/People/Inayet.md",
     "Untitled.base",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
     "Templates/Worldbuilding",

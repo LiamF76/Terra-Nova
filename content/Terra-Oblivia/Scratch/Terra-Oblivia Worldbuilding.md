@@ -21,7 +21,6 @@ kanban-plugin: board
 ## Magic
 
 - [ ] [[Magic]]
-- [ ] [[Shadewalk]]
 - [ ] [[Barkplate]]
 - [ ] [[Wyrmwood Trees]]
 - [ ] [[Promise Gates]]
@@ -98,7 +97,11 @@ kanban-plugin: board
 - [ ] [[The Ironwing Order]]
 
 
+***
 
+## Archive
+
+- [x] [[Shadewalk]]
 
 %% kanban:settings
 ```
