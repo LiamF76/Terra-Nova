@@ -26,6 +26,7 @@
           {
             "id": "962e3a2457a63efc",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "kanban",
               "state": {
@@ -41,6 +42,7 @@
                   ]
                 }
               },
+              "pinned": true,
               "icon": "lucide-trello",
               "title": "Terra-Oblivia Worldbuilding"
             }
@@ -58,23 +60,9 @@
               "icon": "lucide-file",
               "title": "Shadewalk"
             }
-          },
-          {
-            "id": "69df2a2e05ec15db",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Magic/Shadewalk.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Shadewalk"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -205,16 +193,19 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "69df2a2e05ec15db",
+  "active": "c462818f9587f8ac",
   "lastOpenFiles": [
-    "Terra-Oblivia/Religion/Gods and Pantheon.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Magic/Shadewalk.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+    "z Images/Sprout's Eye Tower-1797917089321.webp",
+    "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
+    "Terra-Nova/Geography/Space/Cosmology.md",
+    "Terra-Oblivia/Religion/Gods and Pantheon.md",
     "Terra-Oblivia/Characters/Gods/Erasaad.md",
     "z Images/Shadewalk-1797916198620.webp",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
     "Templates/Worldbuilding/Character Template.md",
@@ -236,8 +227,6 @@
     "Templates/Worldbuilding",
     "Templates/Items/5e Magic Item Template.md",
     "Templates/Items",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Untitled",
     "pathfinder cheat sheet.png",
     "z Images/Inayet Sparrow-1797786876452.webp",
@@ -253,7 +242,6 @@
     "Terra-Oblivia/Factions/Companies",
     "Terra-Oblivia/Factions/Cults",
     "z Images/Arkos-1797384377859.webp",
-    "z Images/Amira-1797383468337.webp",
     "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas"
   ]
 }
