@@ -32,23 +32,6 @@ Created: 2026-12-21
 | Vial of Nightsong | 3     | 60 gp  | As above                                                                           |
 | Greater           | 9     | 650 gp | +2 item bonus to Stealth; the emanation is 20 feet; you can use Hush twice per day |
 
-
-**Craft Requirements:** 
-
----
-
-> [!danger]- Curse
-> **Effect:** 
-> **Discovery:** 
-> **Removal:** 
-
-> [!abstract]- Intelligent Item
-> **Edicts/Anathema:** · **Perception** +__ (senses) · **Communication** 
-> **Skills** · **Int** +__ **Wis** +__ **Cha** +__ · **Will** +__
-> **Personality/Goals:** 
-> **Ego/Pushes wielder to:**
-
-
 ---
 
 ## Links
