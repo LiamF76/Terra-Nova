@@ -29,6 +29,7 @@ tags:
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
 - [ ] Sana Black-Sky in Caves of Ungolaria with Rowan's head and cultists
+- [ ] Finch wants to talk to Rowan in the afterlife as a part of becoming stronger/more resolved ([[Shadewalk]])
 
 
 ## Cult Threads

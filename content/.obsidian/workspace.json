@@ -24,6 +24,33 @@
             }
           },
           {
+            "id": "3bdef923c1d1fb20",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "CoK Kanban"
+            }
+          },
+          {
             "id": "962e3a2457a63efc",
             "type": "leaf",
             "pinned": true,
@@ -62,7 +89,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -193,9 +220,11 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "0d1e029fd7e71ee6",
+  "active": "3bdef923c1d1fb20",
   "lastOpenFiles": [
+    "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Magic/Shadewalk.md",
     "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
     "Terra-Oblivia/Cosmology/Constellations.md",
     "Terra-Oblivia/Cosmology/Planes/The Primordium.md",
@@ -212,7 +241,6 @@
     "Terra-Oblivia/Dungeons/Woodland Rest.md",
     "Terra-Oblivia/Dungeons/The Stone King's Tomb.md",
     "z Images/The Stone King's Tomb-1797918218427.webp",
-    "Terra-Oblivia/Magic/Shadewalk.md",
     "z Images/The Tree of Silver Wings-1797917417108.webp",
     "Terra-Oblivia/Religion/Untitled",
     "Terra-Oblivia/Characters/Gods/Erasaad.md",
@@ -221,7 +249,6 @@
     "Terra-Nova/Geography/Space/Cosmology.md",
     "Terra-Oblivia/Religion/Gods and Pantheon.md",
     "z Images/Shadewalk-1797916198620.webp",
-    "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
