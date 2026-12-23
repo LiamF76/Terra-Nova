@@ -45,7 +45,7 @@ TBD
 ## TBD
 #### **Room 2: Puzzle or Roleplaying Challenge**
 
-DM NOTE: Chapel, lore room. North wall is covered in brambles, any investigation of it notices that there is another room behind the thorns. Statue holds branch of wood with 3 small leaves, still alive despite not being attached to a tree.
+DM NOTE: Chapel, lore room. North wall is covered in brambles, any investigation of it notices that there is another room behind the thorns. Statue holds branch of wood with 3 small leaves, still alive despite not being attached to a tree. [[The Root of Memory]]
 
 *Set the Scene*: TBD
 
