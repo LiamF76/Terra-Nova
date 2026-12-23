@@ -41,7 +41,7 @@ TBD
 ## TBD
 #### **Room 2: Puzzle or Roleplaying Challenge**
 
-DM NOTE: Describe the encounter / overview of the room
+DM NOTE: Chapel, lore room. North wall is covered in brambles, any investigation of it notices that there is another room behind the thorns. 
 
 *Set the Scene*: TBD
 
