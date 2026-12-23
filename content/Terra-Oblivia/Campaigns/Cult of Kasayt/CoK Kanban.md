@@ -22,6 +22,7 @@ tags:
 
 ## Party Threads
 
+- [ ] Sana Black-Sky in Caves of Ungolaria with Rowan's head and cultists
 - [ ] Party find Julian Blackthorn in Orphan's Grove
 - [ ] Party find Ruman Castor for information on Stone King
 - [ ] Aren searching for the Forge-Seeker in Orphan's Grove
@@ -29,7 +30,6 @@ tags:
 	([[The Grim]])
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
-- [ ] Sana Black-Sky in Caves of Ungolaria with Rowan's head and cultists
 - [ ] Finch wants to talk to Rowan in the afterlife as a part of becoming stronger/more resolved ([[Shadewalk]])
 
 
