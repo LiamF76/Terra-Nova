@@ -15,7 +15,7 @@ Brainstorm:
 - This obelisk corrupted the tower's guardian, making it violent, its spawn wander the tower ruins and surrounding area
 - Memory Root, a magical root of that speaks with the voice of Ryfon / Shaj Alkhia throughout the dungeon, narration / lore dumps
 - Tower ruins have been invaded by minions of The Acolyte, a servant of the Acolyte is at the heart of the dungeon communing, trying to force the Spirit of Shaj Alkhia to give it the secret of how to open the vault to the Stone King in Bastion
-- **ENTRANCE GUARDIAN:** 
+- **ENTRANCE GUARDIAN:** cultist bandit raiders, not a complicated combat
 - **Salt Puzzle:** Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
 - **BOSS:** Shadowed-Flame Knight of Kasayt. Minion of the Acolyte, has fire and shadow abilities. 
 - ![[Sprout's Eye Tower-1797917089321.webp|300x420]]
