@@ -24,16 +24,24 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-      "timestamp": 1797990330273
+      "filepath": "Terra-Oblivia/Items/Artifacts/The Root of Memory.md",
+      "timestamp": 1797994227732
     },
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1797990078475
+      "timestamp": 1797994220157
     },
     {
-      "filepath": "Dashboard.md",
-      "timestamp": 1797989953556
+      "filepath": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+      "timestamp": 1797994187898
+    },
+    {
+      "filepath": "Templates/Encounters/Blank Encounter Template.md",
+      "timestamp": 1797993420170
+    },
+    {
+      "filepath": "Templates/Locations/5 Room Dungeon Template.md",
+      "timestamp": 1797993412855
     }
   ],
   "bookmarkedFileStore": [],
