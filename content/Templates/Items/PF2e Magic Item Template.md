@@ -15,7 +15,7 @@
 ## Mechanics
 **Passive:** Always-on effect (e.g. +1 item bonus to Stealth).
 
-**Activate** — ◆ (concentrate, manipulate)
+**Activate** - ◆ (concentrate, manipulate)
 - **Frequency** once per day
 - **Trigger** (reactions/free actions only)
 - **Requirements**: 

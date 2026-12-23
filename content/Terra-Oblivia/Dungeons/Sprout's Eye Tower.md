@@ -9,35 +9,54 @@ Created: 2026-12-09
 
 Brainstorm:
 - former Green Knight watchtower
-- the tower is connected to a WyrmwoodTree, a sacred magical tree.
+- the tower is connected to a Wyrmwood Tree, a sacred magical tree.
 - An iron obelisk driven through the tower's foundation into the old grove's Wyrmwood Tree
 - The entire ruin is filled with brambles and thorns left behind by the Wyrmwood Tree
 - This obelisk corrupted the tower's guardian, making it violent, its spawn wander the tower ruins and surrounding area
 - Memory Root, a magical root of that speaks with the voice of Ryfon / Shaj Alkhia throughout the dungeon, narration / lore dumps
-- Tower ruins have been invaded by minions of The Acolyte, a shadow of the Acolyte is at the heart of the dungeon communing, trying to force the Spirit of Shaj Alkhia to give it the location of the Stone King
-- **ENTRANCE GUARDIAN:** 
+- Tower ruins have been invaded by minions of The Acolyte, a servant of the Acolyte is at the heart of the dungeon communing, trying to force the Spirit of Shaj Alkhia to give it the secret of how to open the vault to the Stone King in Bastion
+- Treasure: Vial of Nightsong, Branch of Memory
+- Someone to save: Spirit, being hurt by Knight, needs to be saved
+- **ENTRANCE GUARDIAN:** cultist bandit raiders, not a complicated combat
 - **Salt Puzzle:** Puzzle where path forward is blocked by overgrown thorns brambles and plants, nearby jars of salt with no plants growing on them, salt thrown on plants opens the path
-- **BOSS:** 
-- **LOOT:** 'Vial of Nightsong', magic item for rogues, note sure what it does yet
+- **BOSS:** Shadowed-Flame Knight of Kasayt. Minion of the Acolyte, has fire and shadow abilities. 
+- ![[Sprout's Eye Tower-1797917089321.webp|300x420]]
+- **LOOT:** 'Vial of Nightsong', magic item for rogues, was stored in the watchtower because it was dangerous, small magical vault?
 - 
 
-## TBD
+## Cultists Await
 #### **Room 1: Entrance Guardian**
 
-DM NOTE: Fight, first floor of the tower. shadow monsters, ruins of the tower battlemap. Large stone block engraved with the name *"Sprout's Eye Tower"*. 
+DM NOTE: Entrance guardian fight against bandits from the Cult of Kasayt.
 
 *Set the Scene*: TBD
 
 TBD
 
-**Enemies**: 4x [Bramble Wolf (Wolf Skeleton)](https://2e.aonprd.com/Monsters.aspx?ID=4546)
+**Enemies**: 3x [Cultist](https://2e.aonprd.com/NPCs.aspx?ID=3425&NoRedirect=1) (WEAK)
+
+**HP**:
+- Cultist A: `20/20` 
+- Cultist B: `20/20` 
+- Cultist C: `20/20` 
 
 ---
 
 ## TBD
 #### **Room 2: Puzzle or Roleplaying Challenge**
 
-DM NOTE: Hatch to get beneath the tower where the iron obelisk is, blocked by thorns. 
+DM NOTE: Chapel, lore room. North wall is covered in brambles, any investigation of it notices that there is another room behind the thorns. Statue holds branch of wood with 3 small leaves, still alive despite not being attached to a tree. [[The Root of Memory]]
+
+*Set the Scene*: TBD
+
+TBD
+
+---
+
+## TBD
+#### **Room 3: Trick or Setback**
+
+DM NOTE: Room has barrels of salt and some treasure.
 
 *Set the Scene*: TBD
 
@@ -48,15 +67,21 @@ TBD
 ## TBD
 #### **Room 4: Climax, Big Battle**
 
-DM NOTE: Describe the encounter / overview of the room
+DM NOTE: Knight communing with iron pillar that is poisoning tree roots around it. It says something about Shaj Alkhia and how to open the door. Attacks party with minions.
 
 *Set the Scene*: TBD
 
-![[Sprout's Eye Tower-1796958704388.webp|300x429]]
-
 TBD
 
-**Enemies**: 1x [Heartwood Guardian (Bargott)](https://2e.aonprd.com/Monsters.aspx?ID=1780)
+Shadowed Flame Knight:
+![[Sprout's Eye Tower-1797993436171.webp|300x420]]
+
+**Enemies**: 2x [Cultist](https://2e.aonprd.com/NPCs.aspx?ID=3425&NoRedirect=1) (WEAK), 1x [Shadowed-Flame Knight](https://2e.aonprd.com/NPCs.aspx?ID=3425&NoRedirect=1) (ELITE)
+
+**HP**:
+- Shadowed Flame Knight: `45/45` 
+- Cultist A: `20/20` 
+- Cultist B: `20/20` 
 
 ---
 

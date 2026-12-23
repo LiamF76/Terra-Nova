@@ -16,11 +16,13 @@ tags:
 - [ ] [[CoK Session 4 Notes]]
 - [ ] [[Sprout's Eye Tower]]
 	- Green Knights tower ruins
+- [ ] [[The Root of Memory]]
 - [ ] Increase GM mic volume on recording
 
 
 ## Party Threads
 
+- [ ] Sana Black-Sky in Caves of Ungolaria with Rowan's head and cultists
 - [ ] Party find Julian Blackthorn in Orphan's Grove
 - [ ] Party find Ruman Castor for information on Stone King
 - [ ] Aren searching for the Forge-Seeker in Orphan's Grove
@@ -28,7 +30,7 @@ tags:
 	([[The Grim]])
 - [ ] Finch understand language on Rowan's Amulet
 - [ ] Finch find more information on Arzen Osiris
-- [ ] Sana Black-Sky in Caves of Ungolaria with Rowan's head and cultists
+- [ ] Finch wants to talk to Rowan in the afterlife as a part of becoming stronger/more resolved ([[Shadewalk]])
 
 
 ## Cult Threads
@@ -39,8 +41,8 @@ tags:
 - [ ] [[Bellum Grail]]
 - [ ] [[Sana Black-Sky]]
 - [ ] Aspects looking for Party / Rowan Amulet
-- [ ] Sana looking for the Stone King
-- [ ] Bellum looking for demonic tome
+- [ ] Sana looking for the Stone King (hidden in Bastion vaults)
+- [ ] Bellum looking for demonic tome (in Green Knights Vault)
 
 
 ## future prep
@@ -60,6 +62,7 @@ tags:
 	- need to understand / be able to explain the party's specific involvement
 - [ ] Basilisk's Stone
 	- Pilgrim Knights castle / home base
+- [ ] [[Hallad]]
 - [ ] [[Inayet Sparrow]]
 	- captured a servant of Kasayt to interrogate
 - [ ] [[Shaj Alkhia]]

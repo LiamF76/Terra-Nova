@@ -25,7 +25,7 @@ kanban-plugin: board
 - [ ] [[Wyrmwood Trees]]
 - [ ] [[Promise Gates]]
 - [ ] [[Abyssal Storms]]
-- [ ] [[Storm-Seers]]
+- [ ] [[Stormseers]]
 - [ ] [[Celestial Gold]]
 - [ ] [[The Rite of Stone]]
 - [ ] [[Tena]]
@@ -56,6 +56,7 @@ kanban-plugin: board
 - [ ] [[Terra-Oblivia/Religion/Divine Champions|Divine Champions]]
 - [ ] [[Dragonborn]]
 - [ ] [[Terra-Oblivia/Species/Monsters/Dragons|Dragons]]
+- [ ] [[The Tree of Silver Wings]]
 - [ ] Holidays
 
 
@@ -96,7 +97,11 @@ kanban-plugin: board
 - [ ] [[The Ironwing Order]]
 
 
+***
 
+## Archive
+
+- [x] [[Shadewalk]]
 
 %% kanban:settings
 ```

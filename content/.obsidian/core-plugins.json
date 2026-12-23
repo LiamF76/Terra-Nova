@@ -8,7 +8,7 @@
   "outgoing-link": false,
   "tag-pane": true,
   "properties": false,
-  "page-preview": true,
+  "page-preview": false,
   "daily-notes": false,
   "templates": false,
   "note-composer": false,
@@ -24,10 +24,10 @@
   "slides": false,
   "audio-recorder": false,
   "workspaces": false,
-  "file-recovery": true,
+  "file-recovery": false,
   "publish": false,
   "sync": false,
   "webviewer": true,
   "footnotes": false,
-  "bases": true
+  "bases": false
 }

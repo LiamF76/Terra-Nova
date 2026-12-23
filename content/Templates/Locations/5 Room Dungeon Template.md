@@ -18,7 +18,7 @@ TBD
 **Enemies**: 
 
 **HP**:
--  Enemy Name: `50/50` 
+- Enemy Name: `50/50` 
 
 ---
 
@@ -56,7 +56,7 @@ TBD
 **Enemies**: 
 
 **HP**:
--  Enemy Name: `50/50` 
+- Enemy Name: `50/50` 
 
 ---
 

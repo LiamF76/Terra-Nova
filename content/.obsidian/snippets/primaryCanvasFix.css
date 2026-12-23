@@ -1,0 +1,11 @@
+css
+body {
+  --canvas-color var(--text-muted);
+}
+.canvas-edges .canvas-display-path {
+  stroke var(--text-normal) !important;
+}
+.canvas-edges .canvas-path-end,
+.canvas-edges .canvas-path-end  {
+  fill var(--text-normal) !important;
+}

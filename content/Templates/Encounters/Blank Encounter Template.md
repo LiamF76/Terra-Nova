@@ -11,6 +11,6 @@ TBD
 **Enemies**: 
 
 **HP**:
--  Enemy Name: `50/50` 
+- Enemy Name: `50/50` 
 
 *Loot*: 

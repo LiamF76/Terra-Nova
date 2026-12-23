@@ -2,6 +2,7 @@
 publish: false
 title: Erasaad
 aliases:
+  - Lord of Twilight
 tags:
   - Terra-Oblivia
 Created: 2026-10-11
