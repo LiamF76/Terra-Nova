@@ -25,6 +25,17 @@ TBD
 
 ---
 
+## Camping in the Thorns
+#### **Social Encounter**
+
+DM NOTE: Party is camping by the Green Mother statue before going into the Sprout's Eye Tower dungeon. Set the scene and give a few people things to be doing.
+
+*Set the Scene*: The moon
+
+TBD
+
+---
+
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
