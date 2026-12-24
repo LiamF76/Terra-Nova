@@ -38,6 +38,27 @@ What do your characters think the change in Nysria's Color means? How do they in
 
 ---
 
+## The Acolyte Speaks
+#### **Social Encounter**
+
+DM NOTE: The party approaches the ruins, and a manifestation of The Acolyte appears. It manifests as a giant shadow from the shoulders up, its pointed and terrifying helmet, and a single glowing fiery eye in the center. 
+
+
+*Set the Scene*: TBD
+
+TBD
+
+![[CoK Session 4 Prep-1798151219383.webp|300x300]]
+
+**Enemies**: 
+
+**HP**:
+- Enemy Name: `50/50` 
+
+*Loot*: 
+
+---
+
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
