@@ -34,7 +34,7 @@ tags:
 
 ## Sparrow's Saga
 
-- [ ] [[Shells and Gulls]]
+- [x] [[Shells and Gulls]]
 - [ ] [[Blood Rain]]
 
 
