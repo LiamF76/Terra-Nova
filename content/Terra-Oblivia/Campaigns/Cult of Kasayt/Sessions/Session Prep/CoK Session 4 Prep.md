@@ -31,9 +31,10 @@ TBD
 DM NOTE: Party is camping by the Green Mother statue before going into the Sprout's Eye Tower dungeon. Set the scene and give a few people things to be doing.
 
 *Set the Scene*: Tonight the sky is strange, the yellow moon of Nysria has a strange hue about it, a pale blue green. It shines, but lacks its usual vibrant luster. Beneath the moonlight your camp sits in the clearing of the Green Mother, the spot chosen because it gives you all a very strong sense of calm, like a protective and watchful eye.
+Aren sits on a stone by the fire, tending the logs. One falls into the center and snaps loudly as the fire blooms for a moment, then calms. Kori and Finch sit on opposite sides of the fire alongside Aren.
+Bael is sitting a few steps away, his feet dangling over a creek he sits beside, inspecting his newly obtained dragon's bone.
 
-
-TBD
+What do your characters think the change in Nysria's Color means? How do they interpret / respond to it?
 
 ---
 
