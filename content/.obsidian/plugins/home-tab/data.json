@@ -25,11 +25,19 @@
   "recentFilesStore": [
     {
       "filepath": "Dashboard.md",
+<<<<<<< HEAD
       "timestamp": 1798132411183
     },
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
       "timestamp": 1798132410710
+=======
+      "timestamp": 1798132398768
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+      "timestamp": 1798132398685
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],

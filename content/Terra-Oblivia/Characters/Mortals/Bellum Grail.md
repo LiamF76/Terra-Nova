@@ -2,8 +2,8 @@
 publish: true
 title: Bellum Grail
 aliases:
-  - Winged-Spear
   - Spirit-Slayer
+  - Kasayt's Blade
 tags:
   - Terra-Oblivia
 Created: 2026-10-08
@@ -11,12 +11,12 @@ Created: 2026-10-08
 
 # Bellum Grail
 
-![[Bellum Grail-1792959867901.webp|300x425]]
+![[Bellum Grail-1798036665565.webp|400]]
 
 ---
 
 ## Bellum Grail
-**Winged-Spear, Spirit-Slayer**
+**Kasayt's Blade, Spirit-Slayer**
 *Pronouns*: she/her
 
 ---
