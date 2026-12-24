@@ -50,13 +50,6 @@ TBD
 
 ![[CoK Session 4 Prep-1798151219383.webp|300x300]]
 
-**Enemies**: 
-
-**HP**:
-- Enemy Name: `50/50` 
-
-*Loot*: 
-
 ---
 
 ## Links
