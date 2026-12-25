@@ -66,26 +66,9 @@
               "icon": "lucide-file",
               "title": "Promise Gates"
             }
-          },
-          {
-            "id": "6ecef43b69930bdd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Magic/Magic.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Magic"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -218,15 +201,15 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "6ecef43b69930bdd",
+  "active": "9de4823321a0b911",
   "lastOpenFiles": [
+    "Terra-Oblivia/Magic/Magic.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Magic/Promise Gates.md",
     "Terra-Oblivia/Magic/Barkplate.md",
     "Terra-Oblivia/Magic/Wyrmwood Trees.md",
     "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Terra-Oblivia/Magic/Magic.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Templates/Locations/5 Room Dungeon Template.md",
     "Templates/Encounters/Blank Encounter Template.md",
