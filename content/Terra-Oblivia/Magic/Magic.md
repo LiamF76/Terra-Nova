@@ -33,17 +33,17 @@ Requires use of mana rich materials, formulas and transmutations to create magic
 
 ### **Old Rites (Forbidden / Relic)**
 
-Magic drawn from rituals to forgotten deities and ancient relics that predate the New Gods rise.
+Magic drawn from rituals to forgotten deities and ancient relics that predate the New Gods rise. This magic can be drawn from communing with Dead Gods, 
 
 ---
 
 ## Magical Materials
 
-| Material           | Description                                                                                                   |
-| ------------------ | ------------------------------------------------------------------------------------------------------------- |
-| [[Celestial Gold]] | Gold infused with divine magic. Extremely rare and valueable.                                                 |
-| [[Wyrmwood Trees]] | The oldest trees in Terra-Oblivia. The seeds predate the new Gods, and the trees carry an ancient life magic. |
-|                    |                                                                                                               |
+| Material           | Description                                                                                                               |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| [[Celestial Gold]] | Gold infused with divine magic. Extremely rare and valuable. One of the strongest materials for weapon and armor forging. |
+| [[Wyrmwood Trees]] | The oldest trees in Terra-Oblivia. The seeds predate the new Gods, and the trees carry an ancient life magic.             |
+| Mana-Rich Ore      | Normal metals such as iron or copper imbued with Divine Magic, giving them unique properties and enhanced durability.     |
 
 ---
 
