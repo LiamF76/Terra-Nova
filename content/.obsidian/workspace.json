@@ -27,23 +27,6 @@
             }
           },
           {
-            "id": "fa2128a5a11a4180",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "CoK Session 4 Prep"
-            }
-          },
-          {
             "id": "c326f99de25aa406",
             "type": "leaf",
             "state": {
@@ -194,10 +177,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "fa2128a5a11a4180",
+  "active": "c326f99de25aa406",
   "lastOpenFiles": [
-    "Terra-Oblivia/Magic/Magic.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Magic/Magic.md",
     "Templates/Locations/5 Room Dungeon Template.md",
     "Templates/Encounters/Blank Encounter Template.md",
     "Terra-Oblivia/Characters/Spirits/Astor.md",

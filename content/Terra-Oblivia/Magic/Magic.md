@@ -12,9 +12,9 @@ Created: 2026-09-01
 
 Magic is the lifeblood of Terra-Oblivia. Magic is how the [[Gods and Pantheon|Gods]] of this world were born, and how the Old world ended. It is the foundation of the building, and the hammer that tears it down. As magic faded from the world, the future faded, but now Magic has reached a somewhat stable point.
 
-Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. After the New Gods killed the Old Gods, they scattered the remains across Terra-Oblivia, seeding divine magic throughout the land. 
+Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. After the New Gods killed the Old Gods, they scattered the remains across Terra-Oblivia, seeding divine magic throughout the land. Now the magic that flows through Terra-Oblivia comes from the remains of the arcane and divine of the past, mingled into an unrecognizable new form. The divine remains have spread their mana through the land, spawning mana-rich ores and highly magical locations.
 
-The Dragon Gods are the source of mortal magics, though [[Elves]] contend that they were once born with magic in the time of the Old Gods, but none can remember it, and it is considered heresy.
+The Dragon Gods are the source of mortal magics, though [[Elves]] contend that they were once born with magic in the time of the Old Gods, but none can remember it, and it is considered heresy. 
 
 ---
 
@@ -67,19 +67,6 @@ Magic drawn from rituals to forgotten deities and ancient relics that predate th
 | *Scarred*                    | Mages who have Demonic / Abyssal connections or use Demonic / Abyssal magic like blood magic.                                                  |
 | *[[Stormseers\|Stormseer]]* | Mages who can navigate Abyssal Storms, essential to long distance travel.                                                                      |
 | *Thaum*                      | Mages who are not respected or are considered outcast. Can refer to any Mage of other dangerous / heretical nature as well.                    |
-
----
-
-## Brainstorm
-
-- Mana: 
-	- *What is it*: The source and fuel of magic in Terra-Oblivia. Once in Terra-Oblivia there was abundant natural magic that the world created and circulated naturally like the tides, but that was poisoned. The Reshaping removed the poison from the world, but also most of the poisoned magic. Now the magic that flows through Terra-Oblivia comes from the remains of the arcane and divine of the past, mingled into an unrecognizable new form.
-	- *Where does it come from*: 
-		- Ambient / Physical: The divine remains have spread their mana through the land, spawning mana-rich ores and highly magical locations. This is also true for many unique magical materials like enchanted plant species and monster remains. Additionally artifacts from before the Reshaping, and fossilized remains of the Old Gods. 
-		- Bloodline / Pact (stated previously)
-	- *How does it work*: 
-		- 
-- 
 
 ---
 
