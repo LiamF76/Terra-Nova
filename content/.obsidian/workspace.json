@@ -51,12 +51,12 @@
             }
           },
           {
-            "id": "9de4823321a0b911",
+            "id": "34b97078b8f9aa40",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Magic/Promise Gates.md",
+                "file": "Terra-Oblivia/Magic/Magic.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -64,7 +64,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Promise Gates"
+              "title": "Magic"
             }
           }
         ],
@@ -201,8 +201,9 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "9de4823321a0b911",
+  "active": "34b97078b8f9aa40",
   "lastOpenFiles": [
+    "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Rocan Empire/The Rocan Empire.md",
     "Terra-Oblivia/Magic/Magic.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Magic/Promise Gates.md",
@@ -240,7 +241,6 @@
     "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
     "Terra-Oblivia/Magic/Stormseers.md",
     "Terra-Oblivia/Magic/Shadewalk.md",
-    "Terra-Oblivia/Items/Artifacts/The Root of Memory.md",
     "Templates/Worldbuilding",
     "Templates/Items",
     "z Images/Inayet Sparrow-1797786876452.webp",
