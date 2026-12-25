@@ -81,5 +81,6 @@ DM NOTE: The party approaches the ruins, and a manifestation of The Acolyte appe
 - [[The Acolyte]]
 - [[Shaj Alkhia]]
 - [[Astor|Spring Hawk]]
+- [[Sprout's Eye Tower]]
 
 <!-- SerializedQuery END -->
