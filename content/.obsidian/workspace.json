@@ -54,17 +54,17 @@
             "id": "181337a084748c74",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
-                "viewState": {
-                  "x": 155.48046875,
-                  "y": -82.51171875,
-                  "zoom": 0
-                }
+                "file": "Terra-Oblivia/Cosmology/Moons.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Terra-Oblivia Cosmology"
+              "icon": "lucide-file",
+              "title": "Moons"
             }
           }
         ],
@@ -203,8 +203,8 @@
   },
   "active": "181337a084748c74",
   "lastOpenFiles": [
-    "Terra-Oblivia/Cosmology/Moons.md",
     "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
+    "Terra-Oblivia/Cosmology/Moons.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Magic/Stormseers.md",
     "Terra-Oblivia/Magic/Abyssal Storms.md",
