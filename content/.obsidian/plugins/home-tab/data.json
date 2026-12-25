@@ -20,20 +20,33 @@
   "showPath": true,
   "selectionHighlight": "default",
   "showShortcuts": true,
-  "markdownOnly": true,
+  "markdownOnly": false,
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
+<<<<<<< HEAD
       "filepath": "Dashboard.md",
       "timestamp": 1798226432777
     },
     {
       "filepath": "Terra-Oblivia/Cosmology/Moons.md",
       "timestamp": 1798178543147
+=======
+      "filepath": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+      "timestamp": 1798226392872
     },
     {
-      "filepath": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-      "timestamp": 1798178370400
+      "filepath": "Terra-Oblivia/Magic/Stormseers.md",
+      "timestamp": 1798226391709
+    },
+    {
+      "filepath": "Dashboard.md",
+      "timestamp": 1798226096603
+>>>>>>> origin/Main
+    },
+    {
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+      "timestamp": 1798226094722
     }
   ],
   "bookmarkedFileStore": [],
