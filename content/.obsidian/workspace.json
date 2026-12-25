@@ -27,27 +27,20 @@
             }
           },
           {
-            "id": "8bcca12952486d8d",
+            "id": "cad35e594e41ead7",
             "type": "leaf",
-            "pinned": true,
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
+                "file": "Terra-Oblivia/Cosmology/Moons.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "Terra-Oblivia Worldbuilding"
+              "icon": "lucide-file",
+              "title": "Moons"
             }
           }
         ],
@@ -184,11 +177,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "8bcca12952486d8d",
+  "active": "cad35e594e41ead7",
   "lastOpenFiles": [
+    "Dashboard.md",
     "Terra-Oblivia/Cosmology/Moons.md",
-    "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
     "Terra-Oblivia/Magic/Stormseers.md",
     "Terra-Oblivia/Magic/Abyssal Storms.md",
     "Terra-Oblivia/Magic/Promise Gates.md",
@@ -196,7 +190,6 @@
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Rocan Empire/The Rocan Empire.md",
     "Terra-Oblivia/Magic/Barkplate.md",
     "Terra-Oblivia/Magic/Wyrmwood Trees.md",
-    "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Templates/Locations/5 Room Dungeon Template.md",
