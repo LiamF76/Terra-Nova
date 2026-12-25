@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: Magic
 aliases:
   - The Dragon's Breath
