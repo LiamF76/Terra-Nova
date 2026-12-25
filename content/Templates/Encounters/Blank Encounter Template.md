@@ -1,6 +1,6 @@
 
 ## TBD
-#### **Encounter Type**
+#### **Type Encounter**
 
 DM NOTE: Describe the encounter / overview of the setting
 

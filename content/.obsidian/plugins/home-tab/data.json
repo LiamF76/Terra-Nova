@@ -24,8 +24,20 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
+      "filepath": "Terra-Oblivia/Cosmology/Moons.md",
+      "timestamp": 1798178543147
+    },
+    {
       "filepath": "Dashboard.md",
+<<<<<<< HEAD
       "timestamp": 1798226040797
+=======
+      "timestamp": 1798178381903
+    },
+    {
+      "filepath": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+      "timestamp": 1798178370400
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],

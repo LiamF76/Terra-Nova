@@ -31,12 +31,56 @@ TBD
 DM NOTE: Party is camping by the Green Mother statue before going into the Sprout's Eye Tower dungeon. Set the scene and give a few people things to be doing.
 
 *Set the Scene*: Tonight the sky is strange, the yellow moon of Nysria has a strange hue about it, a pale blue green. It shines, but lacks its usual vibrant luster. Beneath the moonlight your camp sits in the clearing of the Green Mother, the spot chosen because it gives you all a very strong sense of calm, like a protective and watchful eye.
+Aren sits on a stone by the fire, tending the logs. One falls into the center and snaps loudly as the fire blooms for a moment, then calms. Kori and Finch sit on opposite sides of the fire alongside Aren.
+Bael is sitting a few steps away, his feet dangling over a creek he sits beside, inspecting his newly obtained dragon's bone.
 
+What do your characters think the change in Nysria's Color means? How do they interpret / respond to it?
+
+---
+
+## Ayla Contacts Bael
+#### **Social Encounter**
+
+DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the Blessed have been sent to Bastion to fight. The Cult of Kasayt has taken a small section of the ancient city. She has sent messages to the Pilgrim Knights on Bael's behalf, and they are welcome at Basilisk Stone, and they have dark magic that can help Aren and Finch uncover their true souls.
+
+*Set the Scene*: TBD
 
 TBD
+
+---
+
+## The Acolyte Speaks
+#### **Social Encounter**
+
+DM NOTE: The party approaches the ruins, and a manifestation of The Acolyte appears. It manifests as a giant wall of shadow, and a single glowing fiery eye in the center. 
+
+*Set the Scene*: TBD
+
+![[CoK Session 4 Prep-1798151219383.webp|300x300]]
+[[The Acolyte]]:
+- "Ah, so you are the so called heroes that intend to stop me. You are difficult to find, you will not be hard to kill. This place is cursed, flee, lest my shadows consume you."
+- "I am the Chosen of Kasayt, my armies are ruthless, we are invincible. You will die in fire, screaming."
+- "Tell me where [[Shaj Alkhia]] is, and where he is hiding your [[Astor|Spring Hawk]], and I will be merciful."
+- "The door will open. The Green Knight will open it. Bring him, and you will have gold, sorcery, power your small lives could not otherwise touch. Refuse, and another will bring him over your bones."
+- Aren and Finch: "Old blood. I know its scent. You believe it was given to you so that you might defeat me. It was not. It was given so that something of the old world would be left to kneel."
+- "Live, if you can. Gather what you love. Then come to me, and bring your hope with you. I would have you watch it die."
+
+---
+
+## Dungeon Time
+
+- [[Sprout's Eye Tower]]
 
 ---
 
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+<!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+- [[Sprout's Eye Tower]]
+- [[The Acolyte]]
+- [[Shaj Alkhia]]
+- [[Astor|Spring Hawk]]
+- [[Sprout's Eye Tower]]
+
+<!-- SerializedQuery END -->

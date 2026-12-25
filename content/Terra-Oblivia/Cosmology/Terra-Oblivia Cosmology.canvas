@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"1d5a58c6ca4e1881","x":-144,"y":108,"width":250,"height":60,"type":"text","text":"Nova-Magnus"},
+		{"id":"30007df4b9c165b7","x":-144,"y":-20,"width":250,"height":60,"type":"text","text":"Terra-Oblivia"},
+		{"id":"1f5c439b569ac8d4","x":-19,"y":-160,"width":125,"height":60,"type":"text","text":"Nysria"},
+		{"id":"503ec8aa9838c7c2","x":-144,"y":-160,"width":95,"height":60,"type":"text","text":"Shao"}
+	],
+	"edges":[
+		{"id":"a63a3d04a0ed5467","fromNode":"30007df4b9c165b7","fromSide":"bottom","toNode":"1d5a58c6ca4e1881","toSide":"top"},
+		{"id":"1e928faecb4aac70","fromNode":"1f5c439b569ac8d4","fromSide":"bottom","toNode":"30007df4b9c165b7","toSide":"top"},
+		{"id":"74c3a3f3e1778b40","fromNode":"503ec8aa9838c7c2","fromSide":"bottom","toNode":"30007df4b9c165b7","toSide":"top"}
+	]
+}

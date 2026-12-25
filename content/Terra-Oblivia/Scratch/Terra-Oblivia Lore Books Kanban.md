@@ -32,6 +32,12 @@ tags:
 - [ ] [[Forge-Seeker]]
 
 
+## Sparrow's Saga
+
+- [x] [[Shells and Gulls]]
+- [ ] [[Blood Rain]]
+
+
 ## Ivory Throne, Velvet Ink
 
 - [ ] [[A Unique Rhetoric]]
@@ -59,6 +65,6 @@ tags:
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,false,false,false,false,false]}
 ```
 %%

@@ -1,10 +1,15 @@
 ---
 publish: false
-title:
+title: Wyrmwood Trees
 aliases:
 tags:
+  - Terra-Oblivia
 Created: 2026-12-18
 ---
+
+# Wyrmwood Trees
+
+tbd
 
 ---
 

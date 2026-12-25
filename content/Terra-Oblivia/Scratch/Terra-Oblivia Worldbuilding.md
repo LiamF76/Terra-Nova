@@ -20,12 +20,12 @@ kanban-plugin: board
 
 ## Magic
 
-- [ ] [[Magic]]
-- [ ] [[Barkplate]]
-- [ ] [[Wyrmwood Trees]]
-- [ ] [[Promise Gates]]
-- [ ] [[Abyssal Storms]]
+- [x] [[Magic]]
+- [x] [[Promise Gates]]
+- [x] [[Abyssal Storms]]
 - [ ] [[Stormseers]]
+- [ ] [[Wyrmwood Trees]]
+- [ ] [[Barkplate]]
 - [ ] [[Celestial Gold]]
 - [ ] [[The Rite of Stone]]
 - [ ] [[Tena]]

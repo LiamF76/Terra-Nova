@@ -1,4 +1,11 @@
 {
   "showLineNumber": true,
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "spellcheckDictionary": [
+    "Terra-Oblivia",
+    "Terra-Oblivia",
+    "Rocan",
+    "Escharra",
+    "Scarborn"
+  ]
 }
