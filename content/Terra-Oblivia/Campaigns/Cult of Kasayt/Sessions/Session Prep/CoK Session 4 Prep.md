@@ -38,6 +38,24 @@ What do your characters think the change in Nysria's Color means? How do they in
 
 ---
 
+## Ayla Contacts Bael
+#### **Social Encounter**
+
+DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the Blessed have been sent to Bastion to fight. The Cult of Kasayt has taken a small section of the ancient city. She has sent messages to the Pilgrim Knights on Bael's behalf, and they are welcome at Basilisk Stone, and they have magic that can help Aren and Finch.
+
+*Set the Scene*: TBD
+
+TBD
+
+**Enemies**: 
+
+**HP**:
+- Enemy Name: `50/50` 
+
+*Loot*: 
+
+---
+
 ## The Acolyte Speaks
 #### **Social Encounter**
 
