@@ -25,26 +25,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "cad35e594e41ead7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Cosmology/Moons.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Moons"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -177,10 +159,10 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "cad35e594e41ead7",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Dashboard.md",
     "Terra-Oblivia/Cosmology/Moons.md",
+    "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
     "Terra-Oblivia/Magic/Stormseers.md",
