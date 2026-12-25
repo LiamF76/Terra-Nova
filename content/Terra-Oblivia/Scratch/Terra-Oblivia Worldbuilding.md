@@ -20,9 +20,9 @@ kanban-plugin: board
 
 ## Magic
 
-- [ ] [[Magic]]
-- [ ] [[Barkplate]]
+- [x] [[Magic]]
 - [ ] [[Wyrmwood Trees]]
+- [ ] [[Barkplate]]
 - [ ] [[Promise Gates]]
 - [ ] [[Abyssal Storms]]
 - [ ] [[Stormseers]]

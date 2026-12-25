@@ -77,3 +77,12 @@ Old Rites magic is outlawed and actively persecuted everywhere. It involves huma
 ## Links
 
 <!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+<!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+- [[Gods and Pantheon|Gods]]
+- [[Elves]]
+- [[Celestial Gold]]
+- [[Wyrmwood Trees]]
+- [[The Rocan Empire]]
+- [[Stormseers|Stormseer]]
+
+<!-- SerializedQuery END -->
