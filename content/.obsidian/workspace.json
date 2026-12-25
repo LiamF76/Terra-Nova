@@ -51,20 +51,20 @@
             }
           },
           {
-            "id": "499d570b3401d583",
+            "id": "181337a084748c74",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Terra-Oblivia/Magic/Stormseers.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
+                "viewState": {
+                  "x": 155.48046875,
+                  "y": -82.51171875,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Stormseers"
+              "icon": "lucide-layout-dashboard",
+              "title": "Terra-Oblivia Cosmology"
             }
           }
         ],
@@ -201,9 +201,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "499d570b3401d583",
+  "active": "181337a084748c74",
   "lastOpenFiles": [
+    "Terra-Oblivia/Cosmology/Moons.md",
+    "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Magic/Stormseers.md",
     "Terra-Oblivia/Magic/Abyssal Storms.md",
     "Terra-Oblivia/Magic/Promise Gates.md",
     "Terra-Oblivia/Magic/Magic.md",
@@ -219,7 +222,6 @@
     "z Images/CoK Session 4 Prep-1798151219383.webp",
     "z Images/CoK Session 4 Prep-1798151209790.webp",
     "Terra-Oblivia/Cosmology/Constellations.md",
-    "Terra-Oblivia/Cosmology/Moons.md",
     "Terra-Oblivia/Geography/Continents/Escharra/Nations/The Triarch/Locations/Basilisk Stone.md",
     "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
@@ -239,8 +241,6 @@
     "z Images/Sprout's Eye Tower-1797917089321.webp",
     "z Images/Shadewalk-1797916198620.webp",
     "Untitled.base",
-    "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
-    "Terra-Oblivia/Magic/Stormseers.md",
     "Templates/Worldbuilding",
     "Templates/Items",
     "z Images/Inayet Sparrow-1797786876452.webp",
@@ -257,7 +257,6 @@
     "Terra-Oblivia/Scratch/Order of Events.canvas",
     "Terra-Oblivia/Groups/Governments/Ashkarad Government.canvas",
     "Terra-Oblivia/Scratch/TO Workpad.canvas",
-    "Terra-Oblivia/Reshaping WIP/Reshaping Workpad.canvas",
-    "Arkfall/Arkfall Books/Arkfall - Lattice and Dust/Space Western Storyboard.canvas"
+    "Terra-Oblivia/Reshaping WIP/Reshaping Workpad.canvas"
   ]
 }
