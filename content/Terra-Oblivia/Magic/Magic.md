@@ -16,6 +16,8 @@ Magic is an inherently Divine force. It comes from the Gods and the Heavens. As 
 
 The Dragon Gods are the source of mortal magics, though [[Elves]] contend that they were once born with magic in the time of the Old Gods, but none can remember it, and it is considered heresy. 
 
+To hold magic or magical abilities is a great boon. Those with these powers are much better equipped to survival outside population centers, which is nearly impossible as a mortal. Most with any amount of magic are given a small amount of respect, or fear, simply for their ability to harness it.
+
 ---
 
 ## Mortal Magic Sources
