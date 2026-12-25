@@ -2,6 +2,8 @@
 publish: true
 title: Stormseers
 aliases:
+  - Navigators
+  - Storm Guides
 tags:
   - Terra-Oblivia
 Created: 2026-08-31
@@ -22,5 +24,6 @@ Stormseer magic is the most potent secret held in Terra-Oblivia's arcane lexicon
 - [[Magic]]
 - [[The Abyss]]
 - [[Moons]]
+- [[Liberos|Liberos']]
 
 <!-- SerializedQuery END -->

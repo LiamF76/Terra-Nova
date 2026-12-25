@@ -23,7 +23,7 @@ kanban-plugin: board
 - [x] [[Magic]]
 - [x] [[Promise Gates]]
 - [x] [[Abyssal Storms]]
-- [ ] [[Stormseers]]
+- [x] [[Stormseers]]
 - [ ] [[Wyrmwood Trees]]
 - [ ] [[Barkplate]]
 - [ ] [[Celestial Gold]]
