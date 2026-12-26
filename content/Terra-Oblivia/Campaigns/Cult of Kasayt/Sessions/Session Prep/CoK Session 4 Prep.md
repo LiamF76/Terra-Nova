@@ -43,7 +43,7 @@ Finch holds Rowan's Amulet under the sick moonlight of Nysria, and sees the meta
 ## Ayla and Bael
 #### **Social Encounter**
 
-DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the Blessed have been sent to Bastion to fight. The Cult of Kasayt has taken a small section of the ancient city. She has sent messages to the Pilgrim Knights on Bael's behalf, and they are welcome at Basilisk Stone, and they have dark magic that can help Aren and Finch uncover their true souls (Tazon's Anvil). 
+DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the Blessed have been sent to Bastion to fight. The Cult of Kasayt has taken a small section of the ancient city. She has sent messages to the Pilgrim Knights on Bael's behalf, and they are welcome at Basilisk Stone, and they have dark magic that can help Aren and Finch uncover their true souls ([[Tazon's Anvil]]). 
 
 *Set the Scene*: TBD
 

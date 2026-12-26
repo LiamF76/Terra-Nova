@@ -20,33 +20,28 @@
   "showPath": true,
   "selectionHighlight": "default",
   "showShortcuts": true,
-  "markdownOnly": false,
+  "markdownOnly": true,
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-<<<<<<< HEAD
-      "filepath": "Terra-Oblivia/Items/Artifacts/Untitled.md",
-      "timestamp": 1798294368158
+      "filepath": "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
+      "timestamp": 1798296683314
     },
     {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1798294364901
+      "filepath": "Terra-Nova/Characters/Demigods/Astarielle.md",
+      "timestamp": 1798296682526
     },
     {
-      "filepath": "Dashboard.md",
-      "timestamp": 1798294363831
+      "filepath": "z Images/Ruman-1795102742011.webp",
+      "timestamp": 1798296549366
     },
     {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
-      "timestamp": 1798294355645
-=======
-      "filepath": "Dashboard.md",
-      "timestamp": 1798261469242
+      "filepath": "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
+      "timestamp": 1798296473051
     },
     {
-      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
-      "timestamp": 1798261468944
->>>>>>> origin/Main
+      "filepath": "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
+      "timestamp": 1798296325623
     }
   ],
   "bookmarkedFileStore": [],

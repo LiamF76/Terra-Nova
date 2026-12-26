@@ -1,10 +1,43 @@
 ---
 publish: false
-title:
+title: Riven Kade
 aliases:
 tags:
+  - Terra-Oblivia
 Created: 2026-12-13
 ---
+
+# Riven Kade
+
+![[Riven Kade-1798296125321.webp|400]]
+
+---
+
+## Riven Kade
+**titles, epithets**
+*Pronouns*: 
+
+---
+
+## Voice
+How they speak/communicate
+
+> [!quote]
+> "Quote"
+
+> [!quote]
+> "Quote"
+
+---
+
+## Description
+Physical forms and appearance
+
+---
+
+## Important Info
+- Leader of [[The Pilgrim Knights]]
+- 
 
 ---
 

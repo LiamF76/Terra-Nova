@@ -17,11 +17,11 @@ The Pilgrims are dedicated to the idea of the road. They travel throughout the e
 
 ## Members
 
+- [[Riven Kade]]
 - [[Julian Blackthorn]]
 - [[Amory Tau]]
 - Kellan Nirn (Deceased)
 - Orwell Love (Deceased)
-- [[Riven Kade]]
 - Inayet Sparrow
 
 ---
