@@ -54,12 +54,12 @@
             }
           },
           {
-            "id": "5aa22830f7370b08",
+            "id": "bbd36e3ca9519194",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -67,7 +67,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Orichalcum"
+              "title": "CoK Session 4 Prep"
             }
           }
         ],
@@ -201,14 +201,14 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "5aa22830f7370b08",
+  "active": "bbd36e3ca9519194",
   "lastOpenFiles": [
-    "Terra-Nova/Resources/Gameplay Resources/Orichalcum.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Dashboard.md",
     "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Nova/Resources/Gameplay Resources/Orichalcum.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Dashboard.md",
     "Terra-Oblivia/Magic/Magical Materials",
     "Terra-Oblivia/Rules and Resources/OLD Terra-Oblivia PbtA.md"
   ]
