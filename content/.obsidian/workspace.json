@@ -76,26 +76,9 @@
               "icon": "lucide-file",
               "title": "Riven Kade"
             }
-          },
-          {
-            "id": "d5711d5c1aeaa380",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Ruman Castor"
-            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -225,7 +208,7 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "d5711d5c1aeaa380",
+  "active": "8cb64c94e83d3e5b",
   "lastOpenFiles": [
     "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
     "Terra-Nova/Characters/Demigods/Astarielle.md",
