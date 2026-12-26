@@ -29,6 +29,7 @@ kanban-plugin: board
 - [ ] [[Barkplate]]
 - [ ] [[Celestial Gold]]
 - [ ] [[Tena]]
+- [ ] [[Terra-Oblivia/Magic/Magical Materials/Orichalcum]]
 
 
 ## Mortals
