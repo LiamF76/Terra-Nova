@@ -14,8 +14,8 @@ Created: 2026-12-13
 ---
 
 ## Riven Kade
-**titles, epithets**
-*Pronouns*: 
+**First Pilgrim**
+*Pronouns*: he/him
 
 ---
 
