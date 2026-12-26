@@ -2,6 +2,7 @@
 publish: false
 title: Riven Kade
 aliases:
+  - First Pilgrim
 tags:
   - Terra-Oblivia
 Created: 2026-12-13
@@ -36,7 +37,7 @@ Physical forms and appearance
 ---
 
 ## Important Info
-- Leader of [[The Pilgrim Knights]]
+- First Pilgrim (Leader) of [[The Pilgrim Knights]]
 - 
 
 ---
