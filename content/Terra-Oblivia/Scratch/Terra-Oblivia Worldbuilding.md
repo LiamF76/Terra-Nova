@@ -24,10 +24,10 @@ kanban-plugin: board
 - [x] [[Promise Gates]]
 - [x] [[Abyssal Storms]]
 - [x] [[Stormseers]]
+- [ ] [[The Rite of Stone]]
 - [ ] [[Wyrmwood Trees]]
 - [ ] [[Barkplate]]
 - [ ] [[Celestial Gold]]
-- [ ] [[The Rite of Stone]]
 - [ ] [[Tena]]
 
 
