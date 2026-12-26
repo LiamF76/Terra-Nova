@@ -16,37 +16,15 @@
               "state": {
                 "file": "Dashboard.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-<<<<<<< HEAD
-=======
-          },
-          {
-            "id": "510ee88c6f205996",
-            "type": "leaf",
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "icon": "lucide-trello",
-              "title": "Terra-Oblivia Worldbuilding"
-            }
->>>>>>> origin/Main
           }
         ]
       }
@@ -54,15 +32,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "a798c4d250c00306",
+    "id": "3126ba43a01c7c75",
     "type": "split",
     "children": [
       {
-        "id": "0cde21cccdd1e5bb",
+        "id": "171b8728d5e4d379",
         "type": "tabs",
         "children": [
           {
-            "id": "b06c7edb7279f7b3",
+            "id": "c213863dd0dfa7e0",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -77,7 +55,7 @@
             }
           },
           {
-            "id": "e7d78f8dc8c0790d",
+            "id": "e5b06d241cef2fef",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -87,7 +65,7 @@
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "byRelevance"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -97,18 +75,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 294.5
+    "width": 300
   },
   "right": {
-    "id": "269c7a0262f8b799",
+    "id": "bb478b65ad46b282",
     "type": "split",
     "children": [
       {
-        "id": "087207ddd76fa4af",
+        "id": "02d8666e85fc0a01",
         "type": "tabs",
         "children": [
           {
-            "id": "15c67821294eebab",
+            "id": "41fb13877646ddd0",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -126,7 +104,7 @@
             }
           },
           {
-            "id": "1fbbbe141a885cbc",
+            "id": "ab3b8130855bfff7",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -141,7 +119,7 @@
             }
           },
           {
-            "id": "ea247e2080c2f5a4",
+            "id": "d4115d7267975143",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -153,19 +131,8 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "5f4f3db11ea9ced6",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -189,65 +156,6 @@
       "calendarium:Open Calendarium": false
     }
   },
-<<<<<<< HEAD
   "active": "e7a7b303c61786dc",
-  "lastOpenFiles": [
-    "Terra-Oblivia/Cosmology/Moons.md",
-    "Dashboard.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
-=======
-  "active": "510ee88c6f205996",
-  "lastOpenFiles": [
->>>>>>> origin/Main
-    "Terra-Oblivia/Magic/Stormseers.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Dashboard.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "z Images/CoK Session 4 Prep-1798151219383.webp",
-    "z Images/CoK Session 4 Prep-1798151209790.webp",
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Blood Rain.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga",
-    "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
-    "Terra-Oblivia/Cosmology/Moons.md",
-    "z Images/Bellum Grail-1798036665565.webp",
-    "Terra-Oblivia/Items/Artifacts/The Root of Memory.md",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "z Images/Sprout's Eye Tower-1797993436171.webp",
-    "Templates/Encounters/Blank Encounter Template.md",
-    "Templates/Locations/5 Room Dungeon Template.md",
-    "Terra-Oblivia/Magic/Abyssal Storms.md",
-    "Terra-Oblivia/Magic/Magic.md",
-    "Terra-Oblivia/Species/Monsters/Dragons.md",
-    "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
-    "Terra-Oblivia/Characters/Spirits/Hallad.md",
-    "z Images/TBD Erasaad Spirit-1797918936382.webp",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
-    "Terra-Oblivia/Magic/Shadewalk.md",
-    "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
-    "Terra-Oblivia/Cosmology/Constellations.md",
-    "Terra-Oblivia/Cosmology/Planes/The Primordium.md",
-    "Terra-Oblivia/Cosmology/Planes/The Material Plane.md",
-    "Terra-Oblivia/Cosmology/Planes/The Infinite Road.md",
-    "Terra-Oblivia/Cosmology/Planes/The Heavens.md",
-    "Terra-Oblivia/Cosmology/Planes/The Dream Plane.md",
-    "z Images/The Stone King's Tomb-1797918218427.webp",
-    "z Images/The Tree of Silver Wings-1797917417108.webp",
-    "Terra-Oblivia/Religion/Untitled",
-    "z Images/Sprout's Eye Tower-1797917089321.webp",
-    "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
-    "z Images/Shadewalk-1797916198620.webp",
-    "Untitled.base",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-    "Templates/Worldbuilding",
-    "Templates/Items",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Untitled",
-    "pathfinder cheat sheet.png",
-    "The Door in the Woods",
-    "Terra-Oblivia/Factions/Noble Families",
-    "Terra-Oblivia/Factions/Knight Orders",
-    "Terra-Oblivia/Factions/Governments",
-    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas"
-  ]
+  "lastOpenFiles": []
 }
