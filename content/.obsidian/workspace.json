@@ -27,41 +27,7 @@
             }
           },
           {
-            "id": "5af3b18b19721d12",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Riven Kade"
-            }
-          },
-          {
-            "id": "3d94d68d8b9c3ca0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "The Pilgrim Knights"
-            }
-          },
-          {
-            "id": "8cb64c94e83d3e5b",
+            "id": "73307285e0556f3d",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -78,7 +44,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -208,21 +174,22 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "8cb64c94e83d3e5b",
+  "active": "73307285e0556f3d",
   "lastOpenFiles": [
+    "z Images/Riven Kade-1798302742803.webp",
+    "Dashboard.md",
+    "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
     "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
     "Terra-Nova/Characters/Demigods/Astarielle.md",
     "z Images/Ruman Castor-1798296652354.webp",
     "z Images/Ruman Castor-1798296582765.webp",
     "z Images/Ruman-1795102742011.webp",
-    "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
     "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
     "Terra-Oblivia/Characters/Mortals/Kifrag Beast-Bane.md",
     "z Images/Riven Kade-1798296125321.webp",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Dashboard.md",
     "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
     "Terra-Nova/Resources/Gameplay Resources/Orichalcum.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",

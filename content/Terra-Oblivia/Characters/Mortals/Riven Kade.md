@@ -10,7 +10,7 @@ Created: 2026-12-13
 
 # Riven Kade
 
-image here
+![[Riven Kade-1798302742803.webp|400]]
 
 ---
 
