@@ -29,6 +29,7 @@ kanban-plugin: board
 - [ ] [[Celestial Gold]]
 - [ ] [[The Rite of Stone]]
 - [ ] [[Tena]]
+- [ ] [[Terra-Oblivia/Magic/Magical Materials/Orichalcum]]
 
 
 ## Mortals
