@@ -16,15 +16,13 @@
               "state": {
                 "file": "Dashboard.md",
                 "mode": "preview",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "source": false
               },
               "pinned": true,
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+<<<<<<< HEAD
           },
           {
             "id": "1984f1b629f83c5a",
@@ -69,23 +67,24 @@
               "icon": "lucide-file",
               "title": "Tazon's Anvil"
             }
+=======
+>>>>>>> origin/Main
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "3126ba43a01c7c75",
+    "id": "a798c4d250c00306",
     "type": "split",
     "children": [
       {
-        "id": "171b8728d5e4d379",
+        "id": "0cde21cccdd1e5bb",
         "type": "tabs",
         "children": [
           {
-            "id": "c213863dd0dfa7e0",
+            "id": "b06c7edb7279f7b3",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -100,7 +99,7 @@
             }
           },
           {
-            "id": "e5b06d241cef2fef",
+            "id": "e7d78f8dc8c0790d",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -110,7 +109,7 @@
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "byRelevance"
+                "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -120,18 +119,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 294.5
   },
   "right": {
-    "id": "bb478b65ad46b282",
+    "id": "269c7a0262f8b799",
     "type": "split",
     "children": [
       {
-        "id": "02d8666e85fc0a01",
+        "id": "087207ddd76fa4af",
         "type": "tabs",
         "children": [
           {
-            "id": "41fb13877646ddd0",
+            "id": "15c67821294eebab",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -149,7 +148,7 @@
             }
           },
           {
-            "id": "ab3b8130855bfff7",
+            "id": "1fbbbe141a885cbc",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -164,7 +163,7 @@
             }
           },
           {
-            "id": "d4115d7267975143",
+            "id": "ea247e2080c2f5a4",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -176,8 +175,19 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "5f4f3db11ea9ced6",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -201,6 +211,7 @@
       "calendarium:Open Calendarium": false
     }
   },
+<<<<<<< HEAD
   "active": "f9a8c68435c31bd0",
   "lastOpenFiles": [
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
@@ -212,5 +223,59 @@
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Magic/Magical Materials",
     "Terra-Oblivia/Rules and Resources/OLD Terra-Oblivia PbtA.md"
+=======
+  "active": "e7a7b303c61786dc",
+  "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Magic/Magical Materials/Wyrmwood Trees.md",
+    "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
+    "Terra-Oblivia/Magic/Magical Materials/Celestial Gold.md",
+    "Terra-Oblivia/Magic/Magical Materials",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Dashboard.md",
+    "Terra-Oblivia/Magic/Stormseers.md",
+    "z Images/CoK Session 4 Prep-1798151219383.webp",
+    "z Images/CoK Session 4 Prep-1798151209790.webp",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Blood Rain.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga",
+    "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
+    "Terra-Oblivia/Cosmology/Moons.md",
+    "z Images/Bellum Grail-1798036665565.webp",
+    "Terra-Oblivia/Items/Artifacts/The Root of Memory.md",
+    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+    "z Images/Sprout's Eye Tower-1797993436171.webp",
+    "Templates/Encounters/Blank Encounter Template.md",
+    "Templates/Locations/5 Room Dungeon Template.md",
+    "Terra-Oblivia/Magic/Abyssal Storms.md",
+    "Terra-Oblivia/Magic/Magic.md",
+    "Terra-Oblivia/Species/Monsters/Dragons.md",
+    "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
+    "Terra-Oblivia/Characters/Spirits/Hallad.md",
+    "z Images/TBD Erasaad Spirit-1797918936382.webp",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/Magic/Shadewalk.md",
+    "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
+    "Terra-Oblivia/Cosmology/Constellations.md",
+    "Terra-Oblivia/Cosmology/Planes/The Primordium.md",
+    "Terra-Oblivia/Cosmology/Planes/The Material Plane.md",
+    "z Images/The Stone King's Tomb-1797918218427.webp",
+    "z Images/The Tree of Silver Wings-1797917417108.webp",
+    "Terra-Oblivia/Religion/Untitled",
+    "z Images/Sprout's Eye Tower-1797917089321.webp",
+    "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
+    "z Images/Shadewalk-1797916198620.webp",
+    "Untitled.base",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
+    "Templates/Worldbuilding",
+    "Templates/Items",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Untitled",
+    "pathfinder cheat sheet.png",
+    "The Door in the Woods",
+    "Terra-Oblivia/Factions/Noble Families",
+    "Terra-Oblivia/Factions/Knight Orders",
+    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas"
+>>>>>>> origin/Main
   ]
 }
