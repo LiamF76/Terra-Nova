@@ -26,10 +26,10 @@ Created: 2026-11-19
 How they speak/communicate
 
 > [!quote]
-> "Quote"
+> "Lady Astarielle taught me so much, but she kept her secrets. Every good teacher does. She left me with a few things to learn on my own, and it's given me much to do on my adventures."
 
 > [!quote]
-> "Quote"
+> "For each great injustice and evil, there must be an equal amount of justice and love, at least I hope so."
 
 ---
 
