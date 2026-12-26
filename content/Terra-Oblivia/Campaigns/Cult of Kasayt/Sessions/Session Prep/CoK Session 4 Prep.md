@@ -25,7 +25,7 @@ TBD
 
 ---
 
-## Camping in the Thorns
+## Camping in the Thorns, the Amulet Changes
 #### **Social Encounter**
 
 DM NOTE: Party is camping by the Green Mother statue before going into the Sprout's Eye Tower dungeon. Set the scene and give a few people things to be doing.
@@ -36,14 +36,14 @@ Bael is sitting a few steps away, his feet dangling over a creek he sits beside,
 
 What do your characters think the change in Nysria's Color means? How do they interpret / respond to it?
 
+Finch holds Rowan's Amulet under the sick moonlight of Nysria, and sees the metal slowly change. The color shifts to dark metal with a bluish green hue under light. It becomes cool to the touch, and the lettering on it turns a pale white.
+
 ---
 
-## Ayla and the Amulet
+## Ayla and Bael
 #### **Social Encounter**
 
 DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the Blessed have been sent to Bastion to fight. The Cult of Kasayt has taken a small section of the ancient city. She has sent messages to the Pilgrim Knights on Bael's behalf, and they are welcome at Basilisk Stone, and they have dark magic that can help Aren and Finch uncover their true souls (Tazon's Anvil). 
-
-Finch holds Rowan's Amulet under the sick moonlight of Nysria, and sees the metal slowly change. The color shifts to dark metal with a bluish green hue under light. It becomes cool to the touch, and the lettering on it turns a pale white.
 
 *Set the Scene*: TBD
 
