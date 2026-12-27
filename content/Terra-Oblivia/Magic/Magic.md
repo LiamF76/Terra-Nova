@@ -10,6 +10,10 @@ Created: 2026-09-01
 
 # Magic
 
+![[Magic-1798345079744.webp|400]]
+
+---
+
 Magic is the lifeblood of Terra-Oblivia. Magic is how the [[Gods and Pantheon|Gods]] of this world were born, and how the Old world ended. It is the foundation of the building, and the hammer that tears it down. As magic faded from the world, the future faded, but now Magic has reached a somewhat stable point.
 
 Magic is an inherently Divine force. It comes from the Gods and the Heavens. As the New Gods are dragons, Magic is commonly referred to as *The Dragon's Breath*. After the New Gods killed the Old Gods, they scattered the remains across Terra-Oblivia, seeding divine magic throughout the land. Now the magic that flows through Terra-Oblivia comes from the remains of the arcane and divine of the past, mingled into an unrecognizable new form. The divine remains have spread their mana through the land, spawning mana-rich ores and highly magical locations.

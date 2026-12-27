@@ -32,24 +32,12 @@ kanban-plugin: board
 - [ ] [[Terra-Oblivia/Magic/Magical Materials/Orichalcum]]
 
 
-## Mortals
+## Factions
 
-- [x] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
-- [ ] [[Peoples of Terra-Oblivia]]
-- [ ] Where do mortal races come from?
-	- elves were created to protect magic
-	- dwarves created to protect the earth
-	- humans created to evolve and face challenges they couldnt predict
-	- dragonborn created to rule
-	- Scarborn created as a warning
-- [ ] [[Beastfolk]]
-- [ ] [[Constructs]]
-- [ ] [[Dragonborn]]
-- [ ] [[Dwarves]]
-- [ ] [[Giants]]
-- [ ] [[Goblinoids]]
-- [ ] [[Humans]]
-- [ ] [[Scarborn]]
+- [ ] [[The Pilgrim Knights]]
+- [ ] [[The Green Knights]]
+- [ ] [[The Ironwing Order]]
+- [ ] [[The Suneater Covenant]]
 
 
 ## Religion
@@ -77,6 +65,26 @@ kanban-plugin: board
 - [ ] [[Vespar Telarum]]
 
 
+## Mortals
+
+- [x] [[Terra-Oblivia/Rules and Resources/Languages|Languages]]
+- [ ] [[Peoples of Terra-Oblivia]]
+- [ ] Where do mortal races come from?
+	- elves were created to protect magic
+	- dwarves created to protect the earth
+	- humans created to evolve and face challenges they couldnt predict
+	- dragonborn created to rule
+	- Scarborn created as a warning
+- [ ] [[Beastfolk]]
+- [ ] [[Constructs]]
+- [ ] [[Dragonborn]]
+- [ ] [[Dwarves]]
+- [ ] [[Giants]]
+- [ ] [[Goblinoids]]
+- [ ] [[Humans]]
+- [ ] [[Scarborn]]
+
+
 ## Planes
 
 - [ ] [[Terra-Oblivia Planes.canvas]]
@@ -91,13 +99,6 @@ kanban-plugin: board
 - [ ] [[The Deep]]
 
 
-## Factions
-
-- [ ] [[The Pilgrim Knights]]
-- [ ] [[The Green Knights]]
-- [ ] [[The Ironwing Order]]
-
-
 ***
 
 ## Archive
@@ -106,6 +107,6 @@ kanban-plugin: board
 
 %% kanban:settings
 ```
-{"kanban-plugin":"board","list-collapse":[false,false,false,false,false]}
+{"kanban-plugin":"board","list-collapse":[false,false,null,false,false,false]}
 ```
 %%

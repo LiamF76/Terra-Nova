@@ -8,6 +8,7 @@ tags:
 
 ## The Acolyte: Blessed to Burn
 
+- [ ] [[The Acolyte]] Lore Book
 - [x] [[The First Flame]]
 - [x] [[Shadow of Wings]]
 - [x] [[Ember of the Gods]]
@@ -34,7 +35,9 @@ tags:
 
 ## Sparrow's Saga
 
+- [ ] [[Inayet Sparrow]] Lore Book
 - [x] [[Shells and Gulls]]
+- [x] [[Fly the Nest]]
 - [ ] [[Blood Rain]]
 
 
@@ -58,7 +61,7 @@ tags:
 
 ## Sand from the Hourglass
 
-- [ ] Arzen Osiris lore book
+- [ ] [[Arzen Osiris]] Lore Book
 
 
 

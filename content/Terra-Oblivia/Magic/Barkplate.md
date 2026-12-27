@@ -12,6 +12,8 @@ Created: 2026-12-18
 | ![[Barkplate-1797609446339.webp\|400]] | ![[Barkplate-1797613388116.webp\|400]] |
 | -------------------------------------- | -------------------------------------- |
 
+---
+
 Barkplate is the ancient weapon of [[The Green Knights]]. Suits of armor forged from Heartwood trees, these massive weapons were used to defend the balance of nature and gave mortals the strength to combat [[Terra-Oblivia/Species/Monsters/Dragons|Dragons]].
 
 Barkplate is created using Druidic Rituals from the time before the [[Gods and Pantheon|New Gods]]. [[Wyrmwood Trees]] were grown and fed slowly the blood of the Green Knight who would wear the Barkplate. Within 5 years the Wyrmwood Tree would grow to its full size, and take the form of a humanoid warrior. Barkplate are massive, usually reaching at least 12 feet tall.

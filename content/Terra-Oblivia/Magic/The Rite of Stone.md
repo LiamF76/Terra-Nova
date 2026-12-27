@@ -9,6 +9,10 @@ Created: 2026-12-20
 
 # The Rite of Stone
 
+![[The Rite of Stone-1798344454160.webp|400]]
+
+---
+
 The Rite of Stone is an ancient magical ritual tied to [[The Pilgrim Knights]]. A longstanding magical ancestry of the Basilisk Spirit had a pact with the Pilgrim Knights, who would protect the descendants of this Spirit in exchange for their power over stone.
 
 The Rite involves turning the heart of the subject to an enchanted stone. This applies many benefits including a longer lifespan, enhanced strength, and sometimes unique magical abilities. The benefits are balanced by the drawbacks, including your appearance and body slowly turning to stone as you age and use the power, and losing memory when your mind begins to calcify. Eventually, all who undergo the Rite turn entirely to stone, and are essentially statues.

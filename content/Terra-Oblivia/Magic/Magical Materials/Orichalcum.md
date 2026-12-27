@@ -11,6 +11,10 @@ Created: 2026-12-25
 
 # Orichalcum
 
+image here
+
+---
+
 Orichalcum, also known as *Time Metal* or *Temporal Ingots*, is an arcane material of dubious origins. Thought to have been invented by Horus of the Temporal Plane, and utilized by Ivys Arthur and Kairos.
 
 Orichalcum is a unique material that is dark grey, nearly black, with a strange bluish green hue when light is shined on it. It hums when tapped against other metals, and is always cool to the touch.

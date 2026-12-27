@@ -21,6 +21,8 @@ Created: 2026-10-17
 - Arzen has become Spirit-Bonded to Graveglass. He carries temporal magics, and wants to kill the New Gods, bargain with Khal Daraan to return the world to the way it was, and restore his Godhood as Aldred the Punisher.
 - Graveglass: A Temporal Spirit left behind by Ivys, that has become indoctrinated by the teachings of Kairos and the anger of Arzen.
 - Arzen discovered [[The Sacrament of Oblivion]], a magic that allows those who conduct its rituals to pull the essence of the Old Gods into themselves, and reveal their soul in its true form. 
+- Ivys
+  ![[LotNS Brainstorm-1798353314236.webp|300x426]]
 
 ---
 

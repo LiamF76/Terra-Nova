@@ -30,16 +30,20 @@ Inayet has a soft and calming voice. He is kind, and patient, and always willing
 > [!quote]
 > "The Rite of Stone is an old tradition. Better left behind, trust me. The Pilgrims of today are better off without this curse."
 
+> [!quote]
+> "Oh I've fought a great many battles. The memories tough, they don't come easily these days. I wrote a great many things down in my journals. Hopefully it will be of use to someone one day."
+
 ---
 
 ## Description
-6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed since he was 27. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak.
+6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed, and he appears to be in his mid 40s. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak.
 
 ---
 
 ## Important Info
 - Oldest living member of [[The Pilgrim Knights]], last to undergo [[The Rite of Stone]]
 - Fought alongside [[Astor]] against Kasayt, captured [[The Grim]] 
+- Lover of [[Riven Kade]]
 
 ---
 

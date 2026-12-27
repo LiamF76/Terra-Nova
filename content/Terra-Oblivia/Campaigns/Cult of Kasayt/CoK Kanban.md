@@ -66,6 +66,7 @@ tags:
 - [ ] [[Inayet Sparrow]]
 	- captured a servant of Kasayt to interrogate
 - [ ] [[Shaj Alkhia]]
+- [ ] [[Tazon's Anvil]]
 - [ ] [[Riven Kade]]
 - [ ] [[Amory Tau]]
 - [ ] [[Promise Gates]]
