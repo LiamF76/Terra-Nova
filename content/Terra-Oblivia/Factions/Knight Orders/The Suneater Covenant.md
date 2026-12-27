@@ -6,8 +6,14 @@ tags:
   - Terra-Oblivia
 Created: 2026-12-26
 ---
-- 
+- Order of monster hunter knights
+- have a shared magic knowledge of some kind (draw power from sun to fight creatures of the night?)
+- Militant arm of [[Terra-Oblivia/Characters/Gods/Balthazaar|Balthazaar]] religion
 # The Suneater Covenant
+
+![[The Suneater Covenant-1798348797564.webp|500]]
+
+---
 
 tbd
 

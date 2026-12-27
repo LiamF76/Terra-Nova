@@ -27,7 +27,7 @@
             }
           },
           {
-            "id": "f8fa2081c4511d46",
+            "id": "2026b28efba3f367",
             "type": "leaf",
             "pinned": true,
             "state": {
@@ -54,12 +54,12 @@
             }
           },
           {
-            "id": "cc735ef6721b9e6e",
+            "id": "620c203fe9b08fab",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -67,7 +67,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Inayet Sparrow"
+              "title": "CoK Session 4 Prep"
+            }
+          },
+          {
+            "id": "ed0b6c4ccecccfb4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Tazon's Anvil"
             }
           }
         ],
@@ -120,7 +137,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "bb478b65ad46b282",
@@ -201,20 +219,30 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "cc735ef6721b9e6e",
+  "active": "620c203fe9b08fab",
   "lastOpenFiles": [
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Dashboard.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
+    "Dashboard.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
+    "z Images/The Suneater Covenant-1798348797564.webp",
+    "Terra-Oblivia/Characters/Gods/Balthazaar.md",
+    "z Images/Balthazaar-1798348311444.webp",
+    "Terra-Oblivia/Religion/Gods and Pantheon.md",
+    "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
+    "z Images/The Pilgrim Knights-1798348006430.webp",
+    "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "z Images/Tazon's Anvil-1798347015617.webp",
     "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
     "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
     "Terra-Oblivia/Religion/Spirits.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Magic/Magic.md",
     "z Images/Magic-1798345079744.webp",
-    "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
     "Terra-Oblivia/Items/Artifacts/Jade of Two Rivers.md",
     "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
     "Terra-Oblivia/Magic/Tena.md",
@@ -229,16 +257,6 @@
     "z Images/Stormseers-1798344401915.webp",
     "Terra-Oblivia/Magic/Abyssal Storms.md",
     "z Images/Abyssal Storms-1798344349696.webp",
-    "Terra-Oblivia/Magic/Promise Gates.md",
-    "z Images/Magic-1798344294874.webp",
-    "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
-    "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
-    "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
-    "z Images/Riven Kade-1798343912936.webp",
-    "z Images/Riven Kade-1798302742803.webp",
-    "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
-    "Terra-Nova/Characters/Demigods/Astarielle.md",
-    "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
     "Terra-Oblivia/Magic/Magical Materials"
   ]
 }
