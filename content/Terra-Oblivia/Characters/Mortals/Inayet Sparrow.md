@@ -36,7 +36,7 @@ Inayet has a soft and calming voice. He is kind, and patient, and always willing
 ---
 
 ## Description
-6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed since he was 27. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak.
+6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed, and he appears to be in his mid 40s. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak.
 
 ---
 
