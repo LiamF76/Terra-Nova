@@ -49,9 +49,26 @@
               "icon": "lucide-trello",
               "title": "Terra-Oblivia Worldbuilding"
             }
+          },
+          {
+            "id": "c00a957f4ff1257d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Magic/The Rite of Stone.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "The Rite of Stone"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -181,16 +198,24 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "5c6adee69e1a3b59",
+  "active": "c00a957f4ff1257d",
   "lastOpenFiles": [
-    "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
+    "z Images/The Rite of Stone-1798344454160.webp",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Magic/Stormseers.md",
+    "z Images/Stormseers-1798344405841.webp",
+    "z Images/Stormseers-1798344401915.webp",
+    "Terra-Oblivia/Magic/Abyssal Storms.md",
+    "z Images/Abyssal Storms-1798344349696.webp",
+    "Terra-Oblivia/Magic/Promise Gates.md",
+    "Terra-Oblivia/Magic/Magic.md",
+    "z Images/Magic-1798344294874.webp",
+    "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
     "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
     "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
     "z Images/Riven Kade-1798343912936.webp",
-    "Terra-Oblivia/Magic/Magic.md",
     "z Images/Riven Kade-1798302742803.webp",
     "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
     "Terra-Nova/Characters/Demigods/Astarielle.md",

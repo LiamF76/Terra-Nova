@@ -9,6 +9,10 @@ Created: 2026-08-31
 
 # Abyssal Storms
 
+![[Abyssal Storms-1798344349696.webp|500]]
+
+---
+
 Abyssal Storms are dangerous weather events in Terra-Oblivia's Material Plane. Born from the lingering [[The Abyss|Abyssal]] poisoning of the world's ambient magic, they are violent and deadly to those who cannot navigate or avoid them. This poison thins the barrier between the Abyss and the material world, allowing [[Demons]], deadly magic, and chaos to bleed through the veil between planes.
 
 Abyssal Storms are much more likely near where the Abyssal Scars once were, but they can technically occur anywhere. Some areas have never experienced one, but enough concentrated Abyssal magic could create a storm there or make storms more common.
