@@ -51,26 +51,9 @@
               "icon": "lucide-trello",
               "title": "Terra-Oblivia Lore Books Kanban"
             }
-          },
-          {
-            "id": "31f92626a16e1569",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Fly the Nest"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -200,11 +183,11 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "31f92626a16e1569",
+  "active": "a9adcacda156de34",
   "lastOpenFiles": [
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
     "Terra-Oblivia/Religion/Spirits.md",
     "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
