@@ -9,6 +9,10 @@ Created: 2026-12-18
 
 # Wyrmwood Trees
 
+![[Wyrmwood Trees-1798344692920.webp|500]]
+
+---
+
 tbd
 
 ---
