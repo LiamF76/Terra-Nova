@@ -10,8 +10,7 @@ Created: 2026-12-20
 
 # Inayet Sparrow
 
-| ![[Inayet Sparrow-1797786866378.webp\|300x518]] | ![[Inayet Sparrow-1797786876452.webp\|300x435]] |
-| ----------------------------------------------- | ----------------------------------------------- |
+![[Inayet Sparrow-1798387038947.webp|400]]
 
 ---
 
@@ -36,7 +35,7 @@ Inayet has a soft and calming voice. He is kind, and patient, and always willing
 ---
 
 ## Description
-6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed, and he appears to be in his mid 40s. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak.
+6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed, and he appears to be in his mid 40s. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak. He carries two swords, one greatsword on his back and a shortsword on his hip.
 
 ---
 

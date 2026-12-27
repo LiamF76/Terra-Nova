@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: The Root of Memory
 aliases:
 tags:
