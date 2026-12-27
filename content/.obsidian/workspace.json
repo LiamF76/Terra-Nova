@@ -27,16 +27,18 @@
             }
           },
           {
-            "id": "5c6adee69e1a3b59",
+            "id": "a9adcacda156de34",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "kanban",
               "state": {
-                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
                 "kanbanViewState": {
                   "kanban-plugin": "board",
                   "list-collapse": [
+                    false,
+                    false,
                     false,
                     false,
                     false,
@@ -47,16 +49,16 @@
               },
               "pinned": true,
               "icon": "lucide-trello",
-              "title": "Terra-Oblivia Worldbuilding"
+              "title": "Terra-Oblivia Lore Books Kanban"
             }
           },
           {
-            "id": "8d3c1b10052360fd",
+            "id": "31f92626a16e1569",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Magic/Magical Materials/Wyrmwood Trees.md",
+                "file": "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -64,7 +66,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Wyrmwood Trees"
+              "title": "Fly the Nest"
             }
           }
         ],
@@ -198,10 +200,25 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "8d3c1b10052360fd",
+  "active": "31f92626a16e1569",
   "lastOpenFiles": [
-    "z Images/Wyrmwood Trees-1798344692920.webp",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
+    "Terra-Oblivia/Religion/Spirits.md",
+    "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
+    "Terra-Oblivia/Magic/Magic.md",
+    "z Images/Magic-1798345079744.webp",
+    "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
+    "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
+    "Terra-Oblivia/Items/Artifacts/Jade of Two Rivers.md",
+    "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
+    "Terra-Oblivia/Magic/Tena.md",
+    "Terra-Oblivia/Magic/Magical Materials/Celestial Gold.md",
+    "Terra-Oblivia/Magic/Barkplate.md",
+    "Terra-Oblivia/Magic/Magical Materials/Wyrmwood Trees.md",
+    "z Images/Wyrmwood Trees-1798344692920.webp",
     "Terra-Oblivia/Magic/The Rite of Stone.md",
     "z Images/The Rite of Stone-1798344454160.webp",
     "Terra-Oblivia/Magic/Stormseers.md",
@@ -210,11 +227,8 @@
     "Terra-Oblivia/Magic/Abyssal Storms.md",
     "z Images/Abyssal Storms-1798344349696.webp",
     "Terra-Oblivia/Magic/Promise Gates.md",
-    "Terra-Oblivia/Magic/Magic.md",
     "z Images/Magic-1798344294874.webp",
     "Terra-Oblivia/Religion/The Tree of Silver Wings.md",
-    "Dashboard.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
     "Terra-Oblivia/Characters/Mortals/Riven Kade.md",
     "z Images/Riven Kade-1798343912936.webp",
@@ -222,16 +236,8 @@
     "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
     "Terra-Nova/Characters/Demigods/Astarielle.md",
     "z Images/Ruman Castor-1798296652354.webp",
-    "z Images/Ruman Castor-1798296582765.webp",
-    "z Images/Ruman-1795102742011.webp",
     "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
     "Terra-Oblivia/Characters/Mortals/Kifrag Beast-Bane.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
-    "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
-    "Terra-Nova/Resources/Gameplay Resources/Orichalcum.md",
-    "Terra-Oblivia/Magic/Magical Materials",
-    "Terra-Oblivia/Rules and Resources/OLD Terra-Oblivia PbtA.md"
+    "Terra-Oblivia/Magic/Magical Materials"
   ]
 }

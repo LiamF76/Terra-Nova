@@ -35,8 +35,8 @@ tags:
 ## Sparrow's Saga
 
 - [x] [[Shells and Gulls]]
+- [ ] [[Fly the Nest]]
 - [ ] [[Blood Rain]]
-- [ ] Unkept Nest
 
 
 ## Ivory Throne, Velvet Ink

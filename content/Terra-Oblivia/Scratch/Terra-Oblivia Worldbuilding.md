@@ -96,6 +96,7 @@ kanban-plugin: board
 - [ ] [[The Pilgrim Knights]]
 - [ ] [[The Green Knights]]
 - [ ] [[The Ironwing Order]]
+- [ ] [[The Suneater Covenant]]
 
 
 ***

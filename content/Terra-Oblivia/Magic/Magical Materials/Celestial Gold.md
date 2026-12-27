@@ -9,6 +9,10 @@ Created: 2026-12-06
 
 # Celestial Gold
 
+image here
+
+---
+
 tbd
 
 ---
