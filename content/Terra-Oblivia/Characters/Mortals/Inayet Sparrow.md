@@ -40,6 +40,7 @@ Inayet has a soft and calming voice. He is kind, and patient, and always willing
 ## Important Info
 - Oldest living member of [[The Pilgrim Knights]], last to undergo [[The Rite of Stone]]
 - Fought alongside [[Astor]] against Kasayt, captured [[The Grim]] 
+- Lover of [[Riven Kade]]
 
 ---
 
