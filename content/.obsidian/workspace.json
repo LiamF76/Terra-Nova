@@ -25,70 +25,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "2026b28efba3f367",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "pinned": true,
-              "icon": "lucide-trello",
-              "title": "CoK Kanban"
-            }
-          },
-          {
-            "id": "620c203fe9b08fab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "CoK Session 4 Prep"
-            }
-          },
-          {
-            "id": "ed0b6c4ccecccfb4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Tazon's Anvil"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -219,14 +157,22 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "620c203fe9b08fab",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Terra-Oblivia/Characters/Spirits/Melantha.md",
+    "z Images/Melantha-1798353097582.webp",
+    "Terra-Oblivia/Characters/Spirits/Aberel.md",
+    "Terra-Oblivia/Characters/Spirits/Akacita.md",
+    "Terra-Oblivia/Characters/Spirits/Astor.md",
+    "Terra-Oblivia/Characters/Spirits/Calder.md",
+    "Terra-Oblivia/Characters/Spirits/Hallad.md",
+    "Terra-Oblivia/Characters/Spirits/Iseul.md",
+    "Dashboard.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
-    "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
     "z Images/The Suneater Covenant-1798348797564.webp",
@@ -244,19 +190,10 @@
     "Terra-Oblivia/Magic/Magic.md",
     "z Images/Magic-1798345079744.webp",
     "Terra-Oblivia/Items/Artifacts/Jade of Two Rivers.md",
-    "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
-    "Terra-Oblivia/Magic/Tena.md",
-    "Terra-Oblivia/Magic/Magical Materials/Celestial Gold.md",
-    "Terra-Oblivia/Magic/Barkplate.md",
-    "Terra-Oblivia/Magic/Magical Materials/Wyrmwood Trees.md",
     "z Images/Wyrmwood Trees-1798344692920.webp",
-    "Terra-Oblivia/Magic/The Rite of Stone.md",
     "z Images/The Rite of Stone-1798344454160.webp",
-    "Terra-Oblivia/Magic/Stormseers.md",
     "z Images/Stormseers-1798344405841.webp",
     "z Images/Stormseers-1798344401915.webp",
-    "Terra-Oblivia/Magic/Abyssal Storms.md",
-    "z Images/Abyssal Storms-1798344349696.webp",
     "Terra-Oblivia/Magic/Magical Materials"
   ]
 }
