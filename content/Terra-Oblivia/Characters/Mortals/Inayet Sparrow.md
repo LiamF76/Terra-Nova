@@ -30,7 +30,7 @@ Inayet has a soft and calming voice. He is kind, and patient, and always willing
 > "The Rite of Stone is an old tradition. Better left behind, trust me. The Pilgrims of today are better off without this curse."
 
 > [!quote]
-> "Oh I've fought a great many battles. The memories tough, they don't come easily these days. I wrote a great many things down in my journals. Hopefully it will be of use to someone one day."
+> "Oh I've fought a great many battles. The memories don't come easily these days. I wrote a great many things down in my journals. Hopefully it will be of use to someone one day."
 
 ---
 
