@@ -9,7 +9,7 @@ Created: 2026-12-26
 
 # Tazon's Anvil
 
-image here
+![[Tazon's Anvil-1798347015617.webp|300x355]]
 
 ---
 

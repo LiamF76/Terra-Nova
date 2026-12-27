@@ -27,16 +27,17 @@
             }
           },
           {
-            "id": "a9adcacda156de34",
+            "id": "f8fa2081c4511d46",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "kanban",
               "state": {
-                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+                "file": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
                 "kanbanViewState": {
                   "kanban-plugin": "board",
                   "list-collapse": [
+                    false,
                     false,
                     false,
                     false,
@@ -49,11 +50,28 @@
               },
               "pinned": true,
               "icon": "lucide-trello",
-              "title": "Terra-Oblivia Lore Books Kanban"
+              "title": "CoK Kanban"
+            }
+          },
+          {
+            "id": "cc735ef6721b9e6e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Inayet Sparrow"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -183,18 +201,20 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "a9adcacda156de34",
+  "active": "cc735ef6721b9e6e",
   "lastOpenFiles": [
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
+    "z Images/Tazon's Anvil-1798347015617.webp",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
     "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
     "Terra-Oblivia/Religion/Spirits.md",
-    "Dashboard.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
     "Terra-Oblivia/Magic/Magic.md",
     "z Images/Magic-1798345079744.webp",
     "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
-    "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
     "Terra-Oblivia/Items/Artifacts/Jade of Two Rivers.md",
     "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
     "Terra-Oblivia/Magic/Tena.md",
@@ -218,9 +238,7 @@
     "z Images/Riven Kade-1798302742803.webp",
     "Terra-Oblivia/Characters/Mortals/Ruman Castor.md",
     "Terra-Nova/Characters/Demigods/Astarielle.md",
-    "z Images/Ruman Castor-1798296652354.webp",
     "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
-    "Terra-Oblivia/Characters/Mortals/Kifrag Beast-Bane.md",
     "Terra-Oblivia/Magic/Magical Materials"
   ]
 }
