@@ -22,8 +22,35 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
+          },
+          {
+            "id": "f00f38f9c025514e",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-trello",
+              "title": "Terra-Oblivia Lore Books Kanban"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -164,8 +191,12 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "f00f38f9c025514e",
   "lastOpenFiles": [
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Words of the Green Knight.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/A Green Knight.md",
+    "Dashboard.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
     "z Images/Inayet Sparrow-1798387038947.webp",
     "z Images/Inayet Sparrow-1798387022943.webp",
@@ -174,7 +205,6 @@
     "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
     "Terra-Oblivia/Items/Artifacts/The Root of Memory.md",
-    "Dashboard.md",
     "z Images/Wyrmwood Trees-1798344692920.webp",
     "z Images/The Suneater Covenant-1798348797564.webp",
     "z Images/The Rite of Stone-1798344454160.webp",
@@ -202,9 +232,6 @@
     "Terra-Oblivia/Magic/Abyssal Storms.md",
     "Terra-Oblivia/Magic/Magic.md",
     "Terra-Oblivia/Species/Monsters/Dragons.md",
-    "Terra-Oblivia/Species/Peoples of Terra-Oblivia.md",
-    "Terra-Oblivia/Characters/Spirits/Hallad.md",
-    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/Religion/Untitled",
     "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
     "Untitled.base",

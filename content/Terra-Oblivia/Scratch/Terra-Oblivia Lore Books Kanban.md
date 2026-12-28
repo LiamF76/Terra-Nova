@@ -38,6 +38,7 @@ tags:
 - [ ] [[Inayet Sparrow]] Lore Book
 - [x] [[Shells and Gulls]]
 - [x] [[Fly the Nest]]
+- [x] [[A Green Knight]]
 - [ ] [[Blood Rain]]
 
 
