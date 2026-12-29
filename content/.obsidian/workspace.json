@@ -25,26 +25,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "a8a48436ce041927",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Campaigns/Light of the New Star/LotNS Brainstorm.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "LotNS Brainstorm"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -175,8 +157,9 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "a8a48436ce041927",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Terra-Oblivia/Campaigns/Light of the New Star/LotNS Brainstorm.md",
     "z Images/LotNS Brainstorm-1798353314236.webp",
     "Dashboard.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
@@ -212,7 +195,6 @@
     "z Images/Wyrmwood Trees-1798344692920.webp",
     "z Images/The Rite of Stone-1798344454160.webp",
     "z Images/Stormseers-1798344405841.webp",
-    "z Images/Stormseers-1798344401915.webp",
     "Terra-Oblivia/Magic/Magical Materials"
   ]
 }
