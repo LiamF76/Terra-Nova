@@ -16,7 +16,10 @@
               "state": {
                 "file": "Dashboard.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
@@ -29,15 +32,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "a798c4d250c00306",
+    "id": "3126ba43a01c7c75",
     "type": "split",
     "children": [
       {
-        "id": "0cde21cccdd1e5bb",
+        "id": "171b8728d5e4d379",
         "type": "tabs",
         "children": [
           {
-            "id": "b06c7edb7279f7b3",
+            "id": "c213863dd0dfa7e0",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -52,7 +55,7 @@
             }
           },
           {
-            "id": "e7d78f8dc8c0790d",
+            "id": "e5b06d241cef2fef",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -62,7 +65,7 @@
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "byRelevance"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -72,18 +75,19 @@
       }
     ],
     "direction": "horizontal",
-    "width": 294.5
+    "width": 300,
+    "collapsed": true
   },
   "right": {
-    "id": "269c7a0262f8b799",
+    "id": "bb478b65ad46b282",
     "type": "split",
     "children": [
       {
-        "id": "087207ddd76fa4af",
+        "id": "02d8666e85fc0a01",
         "type": "tabs",
         "children": [
           {
-            "id": "15c67821294eebab",
+            "id": "41fb13877646ddd0",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -101,7 +105,7 @@
             }
           },
           {
-            "id": "1fbbbe141a885cbc",
+            "id": "ab3b8130855bfff7",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -116,7 +120,7 @@
             }
           },
           {
-            "id": "ea247e2080c2f5a4",
+            "id": "d4115d7267975143",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -128,19 +132,8 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "5f4f3db11ea9ced6",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -166,55 +159,50 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "Dashboard.md",
     "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Words of the Green Knight.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/A Green Knight.md",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
+=======
+>>>>>>> origin/Main
     "z Images/Inayet Sparrow-1798387038947.webp",
     "z Images/Inayet Sparrow-1798387022943.webp",
     "z Images/Inayet Sparrow-1798387018635.webp",
-    "Terra-Nova/Characters/People/Inayet.md",
-    "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-    "Terra-Oblivia/Items/Artifacts/The Root of Memory.md",
-    "z Images/Wyrmwood Trees-1798344692920.webp",
-    "z Images/The Suneater Covenant-1798348797564.webp",
-    "z Images/The Rite of Stone-1798344454160.webp",
-    "z Images/The Pilgrim Knights-1798348006430.webp",
-    "z Images/Tazon's Anvil-1798347015617.webp",
-    "z Images/Stormseers-1798344405841.webp",
-    "z Images/Stormseers-1798344401915.webp",
-    "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Words of the Green Knight.md",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/A Green Knight.md",
+    "Terra-Oblivia/Campaigns/Light of the New Star/LotNS Brainstorm.md",
+    "z Images/LotNS Brainstorm-1798353314236.webp",
+    "Dashboard.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm.md",
     "Terra-Oblivia/Characters/Spirits/Melantha.md",
-    "Terra-Oblivia/Religion/Gods and Pantheon.md",
+    "z Images/Melantha-1798353097582.webp",
+    "Terra-Oblivia/Characters/Spirits/Aberel.md",
+    "Terra-Oblivia/Characters/Spirits/Akacita.md",
+    "Terra-Oblivia/Characters/Spirits/Astor.md",
+    "Terra-Oblivia/Characters/Spirits/Calder.md",
+    "Terra-Oblivia/Characters/Spirits/Hallad.md",
+    "Terra-Oblivia/Characters/Spirits/Iseul.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
-    "Terra-Oblivia/Magic/Magical Materials/Wyrmwood Trees.md",
-    "Terra-Oblivia/Magic/Magical Materials/Orichalcum.md",
-    "Terra-Oblivia/Magic/Magical Materials/Celestial Gold.md",
-    "Terra-Oblivia/Magic/Magical Materials",
+    "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Terra-Oblivia/Magic/Stormseers.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Blood Rain.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Shells and Gulls.md",
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga",
-    "Terra-Oblivia/Cosmology/Terra-Oblivia Cosmology.canvas",
-    "Terra-Oblivia/Cosmology/Moons.md",
-    "Templates/Encounters/Blank Encounter Template.md",
-    "Templates/Locations/5 Room Dungeon Template.md",
-    "Terra-Oblivia/Magic/Abyssal Storms.md",
-    "Terra-Oblivia/Magic/Magic.md",
-    "Terra-Oblivia/Species/Monsters/Dragons.md",
-    "Terra-Oblivia/Religion/Untitled",
-    "Terra-Oblivia/Cosmology/Planes/Terra-Oblivia Planes.canvas",
-    "Untitled.base",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Pointcrawls/CoK Act 1 Pointcrawl.canvas",
-    "Templates/Worldbuilding",
-    "Templates/Items",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Notes/Untitled",
-    "The Door in the Woods",
-    "Terra-Oblivia/Factions/Noble Families",
-    "Terra-Oblivia/Factions/Knight Orders",
-    "Terra-Oblivia/History & Lore/Lore Books/Reshaping/Reshaping Lore Book Storyboard.canvas"
+    "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
+    "z Images/The Suneater Covenant-1798348797564.webp",
+    "Terra-Oblivia/Characters/Gods/Balthazaar.md",
+    "z Images/Balthazaar-1798348311444.webp",
+    "Terra-Oblivia/Religion/Gods and Pantheon.md",
+    "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
+    "z Images/The Pilgrim Knights-1798348006430.webp",
+    "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
+    "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
+    "z Images/Tazon's Anvil-1798347015617.webp",
+    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
+    "z Images/Magic-1798345079744.webp",
+    "z Images/Wyrmwood Trees-1798344692920.webp",
+    "Terra-Oblivia/Magic/Magical Materials"
   ]
 }
