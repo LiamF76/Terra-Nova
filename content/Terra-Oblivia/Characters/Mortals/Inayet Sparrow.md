@@ -10,8 +10,7 @@ Created: 2026-12-20
 
 # Inayet Sparrow
 
-| ![[Inayet Sparrow-1797786866378.webp\|300x518]] | ![[Inayet Sparrow-1797786876452.webp\|300x435]] |
-| ----------------------------------------------- | ----------------------------------------------- |
+![[Inayet Sparrow-1798387038947.webp|400]]
 
 ---
 
@@ -31,12 +30,12 @@ Inayet has a soft and calming voice. He is kind, and patient, and always willing
 > "The Rite of Stone is an old tradition. Better left behind, trust me. The Pilgrims of today are better off without this curse."
 
 > [!quote]
-> "Oh I've fought a great many battles. The memories tough, they don't come easily these days. I wrote a great many things down in my journals. Hopefully it will be of use to someone one day."
+> "Oh I've fought a great many battles. The memories don't come easily these days. I wrote a great many things down in my journals. Hopefully it will be of use to someone one day."
 
 ---
 
 ## Description
-6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed, and he appears to be in his mid 40s. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak.
+6'1 tan skinned human male. Inayet is hundreds of years old, though his appearance has not changed, and he appears to be in his mid 40s. He has dark hair with wisps of grey, a thick beard, and always wears a high collar along with his white bear pelt cloak. He carries two swords, one greatsword on his back and a shortsword on his hip.
 
 ---
 

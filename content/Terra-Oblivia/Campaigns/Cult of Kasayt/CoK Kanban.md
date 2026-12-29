@@ -16,7 +16,7 @@ tags:
 - [ ] [[CoK Session 4 Notes]]
 - [ ] [[Sprout's Eye Tower]]
 	- Green Knights tower ruins
-- [ ] [[The Root of Memory]]
+- [x] [[The Root of Memory]]
 - [ ] Increase GM mic volume on recording
 
 

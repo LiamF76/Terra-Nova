@@ -20,16 +20,24 @@
   "showPath": true,
   "selectionHighlight": "default",
   "showShortcuts": true,
-  "markdownOnly": true,
+  "markdownOnly": false,
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
       "filepath": "Dashboard.md",
+<<<<<<< HEAD
       "timestamp": 1798503941744
     },
     {
       "filepath": "Terra-Oblivia/Campaigns/Light of the New Star/LotNS Brainstorm.md",
       "timestamp": 1798503941689
+=======
+      "timestamp": 1798431144905
+    },
+    {
+      "filepath": "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Words of the Green Knight.md",
+      "timestamp": 1798431144608
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],
