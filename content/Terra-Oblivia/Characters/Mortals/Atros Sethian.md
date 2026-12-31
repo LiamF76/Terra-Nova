@@ -1,6 +1,6 @@
 ---
 publish: false
-title: Sethian
+title: Atros Sethian
 aliases:
   - The Penumbral
 tags:
@@ -8,13 +8,13 @@ tags:
 Created: 2026-12-30
 ---
 
-# Sethian
+# Atros Sethian
 
 ![[Sethian-1798680946857.webp|400]]
 
 ---
 
-## Sethian
+## Atros Sethian
 **The Penumbral**
 *Pronouns*: he/him
 
