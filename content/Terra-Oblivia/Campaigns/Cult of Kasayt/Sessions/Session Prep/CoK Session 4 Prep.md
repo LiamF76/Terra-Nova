@@ -27,7 +27,7 @@ Heavy black metal boots thunder against the deepest stones of Bastion. Fire rage
 
 The Acolyte has invaded the city, but his goal is not the people, or the Valley. He stands before a door, deep in the dungeons of Bastion, deeper than mortals have gone in hundreds of years. The doorway stands 50 feet tall, carved entirely of beautiful oak wood. Branches, roots, and leaves mark every inch despite not seeing a single ray of sunlight, but it remains sealed.
 
-The Acolyte produces his greatest treasure, the Orb that holds his God Kasayt, sealed, and points its hateful eye towards the door. He unleashes Kasayt's true flame, the hottest on all Terra-Oblivia, but the door remains sealed.
+The Acolyte produces his greatest treasure, a pure black orb, within it a glowing red pyramid, and within that pyramid the burning eye of Kasayt. He unleashes Kasayt's true flame, the hottest on all Terra-Oblivia, but the door remains sealed.
 
 The prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the Acolyte turns to face them. 
 

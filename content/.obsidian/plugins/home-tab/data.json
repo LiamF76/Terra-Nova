@@ -20,32 +20,28 @@
   "showPath": true,
   "selectionHighlight": "default",
   "showShortcuts": true,
-  "markdownOnly": false,
+  "markdownOnly": true,
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "Terra-Oblivia/Characters/Mortals/Untitled.md",
-      "timestamp": 1798680680142
-    },
-    {
-      "filepath": "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
-      "timestamp": 1798680668177
-    },
-    {
-      "filepath": "Dashboard.md",
-<<<<<<< HEAD
-      "timestamp": 1798691541963
-    },
-    {
-      "filepath": "Terra-Nova/Geography/Planes/The Material Plane/Continents/Escarth/Triumvirate Scales/Vesponous Territory/Sertis.md",
-      "timestamp": 1798691529403
+      "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+      "timestamp": 1798691836250
     },
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
-      "timestamp": 1798691511292
-=======
-      "timestamp": 1798675740068
->>>>>>> origin/Main
+      "timestamp": 1798691835208
+    },
+    {
+      "filepath": "Terra-Oblivia/Dungeons/Sprout's Eye Tower.md",
+      "timestamp": 1798691832591
+    },
+    {
+      "filepath": "Terra-Oblivia/Items/Artifacts/The Root of Memory.md",
+      "timestamp": 1798691827128
+    },
+    {
+      "filepath": "Terra-Oblivia/Magic/Promise Gates.md",
+      "timestamp": 1798691799818
     }
   ],
   "bookmarkedFileStore": [],

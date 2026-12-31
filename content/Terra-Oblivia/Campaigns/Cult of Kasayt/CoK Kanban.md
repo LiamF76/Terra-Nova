@@ -69,8 +69,6 @@ tags:
 - [ ] [[Tazon's Anvil]]
 - [ ] [[Riven Kade]]
 - [ ] [[Amory Tau]]
-- [ ] [[Promise Gates]]
-- [ ] [[Celestial Gold]]
 - [ ] [[Daegel Lathir]]
 - [ ] [[Lord Dastan]]
 - [ ] [[Ghunn]]
@@ -162,6 +160,8 @@ tags:
 - [x] [[The Feathered Crown Company]]
 - [x] [[CoK Session 3 Notes]]
 - [x] [[CoK Session 3 Prep]]
+- [ ] [[Promise Gates]]
+- [ ] [[Celestial Gold]]
 
 %% kanban:settings
 ```
