@@ -2,6 +2,7 @@
 publish: false
 title: Sethian
 aliases:
+  - The Penumbral
 tags:
   - Terra-Oblivia
 Created: 2026-12-30
@@ -32,6 +33,7 @@ How they speak/communicate
 
 ## Description
 Physical forms and appearance
+Wears a white lion pelt (symbol of the Penumbral, ultimate shame)
 
 ---
 
