@@ -24,7 +24,16 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
+      "filepath": "Terra-Oblivia/Characters/Mortals/Untitled.md",
+      "timestamp": 1798680680142
+    },
+    {
+      "filepath": "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
+      "timestamp": 1798680668177
+    },
+    {
       "filepath": "Dashboard.md",
+<<<<<<< HEAD
       "timestamp": 1798691541963
     },
     {
@@ -34,6 +43,9 @@
     {
       "filepath": "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
       "timestamp": 1798691511292
+=======
+      "timestamp": 1798675740068
+>>>>>>> origin/Main
     }
   ],
   "bookmarkedFileStore": [],
