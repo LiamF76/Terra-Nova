@@ -32,7 +32,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
+                "file": "Terra-Oblivia/Characters/Mortals/Sethian.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -40,7 +40,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "The Suneater Covenant"
+              "title": "Sethian"
             }
           }
         ],
@@ -93,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "bb478b65ad46b282",
@@ -177,6 +176,11 @@
   },
   "active": "cc2ff65aa435ce46",
   "lastOpenFiles": [
+    "z Images/Sethian-1798680946857.webp",
+    "z Images/Sethian-1798680770443.webp",
+    "z Images/Sethian-1798680703772.webp",
+    "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
+    "Terra-Oblivia/Characters/Mortals/Sethian.md",
     "Dashboard.md",
     "z Images/Inayet Sparrow-1798387038947.webp",
     "z Images/Inayet Sparrow-1798387022943.webp",
@@ -200,7 +204,6 @@
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
     "z Images/The Suneater Covenant-1798348797564.webp",
     "Terra-Oblivia/Characters/Gods/Balthazaar.md",
     "z Images/Balthazaar-1798348311444.webp",
@@ -209,9 +212,6 @@
     "z Images/The Pilgrim Knights-1798348006430.webp",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
-    "z Images/Tazon's Anvil-1798347015617.webp",
-    "Terra-Oblivia/History & Lore/Lore Books/Sparrow's Saga/Fly the Nest.md",
-    "z Images/Magic-1798345079744.webp",
     "Terra-Oblivia/Magic/Magical Materials"
   ]
 }
