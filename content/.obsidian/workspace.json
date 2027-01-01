@@ -25,26 +25,8 @@
               "icon": "lucide-file",
               "title": "Dashboard"
             }
-          },
-          {
-            "id": "cc2ff65aa435ce46",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Terra-Oblivia/Characters/Mortals/Sethian.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Sethian"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -174,13 +156,13 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "cc2ff65aa435ce46",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Terra-Oblivia/Characters/Mortals/Sethian.md",
     "z Images/Sethian-1798680946857.webp",
     "z Images/Sethian-1798680770443.webp",
     "z Images/Sethian-1798680703772.webp",
     "Terra-Oblivia/Factions/Knight Orders/The Suneater Covenant.md",
-    "Terra-Oblivia/Characters/Mortals/Sethian.md",
     "Dashboard.md",
     "z Images/Inayet Sparrow-1798387038947.webp",
     "z Images/Inayet Sparrow-1798387022943.webp",
@@ -209,7 +191,6 @@
     "z Images/Balthazaar-1798348311444.webp",
     "Terra-Oblivia/Religion/Gods and Pantheon.md",
     "Terra-Oblivia/Factions/Knight Orders/The Pilgrim Knights.md",
-    "z Images/The Pilgrim Knights-1798348006430.webp",
     "Terra-Oblivia/Characters/Mortals/Inayet Sparrow.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Lore Books Kanban.md",
     "Terra-Oblivia/Magic/Magical Materials"
