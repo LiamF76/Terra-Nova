@@ -7,7 +7,7 @@ tags:
 Created: 2026-10-13
 ---
 
-# Brainstorm
+# CoK Brainstorm
 
 - *BUT*, **THEREFORE**
 - Aldred -> Arzen is an old God cultist trying to get back what he lost / understand himself, He runs a group called [[The Emissaries of Opus Dei]], 'Emissaries of God's Work', in Walima. He is researching the Old Gods in secret, and has communicated with Rowan on multiple occasions. They were both researching the Stone King.
@@ -37,23 +37,32 @@ Created: 2026-10-13
 
 ## BBEGs
 
-- **Kasayt the Red Dragon**: Powerful Red Dragon of Ashkarad. 
+- **Kasayt the Red Dragon**: Powerful Red Dragon of Ashkarad. Reborn soul of King Adrithyr. 
 - *Priest*: **[[The Acolyte]]**. Human Priest of Kasayt in Ashkarad. Brother of Ayla Syros. Serves Kasayt having been kidnapped from the Triarch in a raid as a child, and raised to worship Kasayt. Staunch believer in Dragon Supremacy. Hartwyn wants to revive and mantle Kasayt because Kasayt has promised his sister can be with him again and join the Cult if he is loyal.
 - *Warlord 1*: **[[Sana Black-Sky]]**. Elf, Demon powers / Bloodstone, can turn followers into blood magic mutants. Bloodstone amulet gives them the Demon Powers.
 - *Warlord 2*: **[[Bellum Grail]]**. Human, Spirit Powers stolen from the Great Spirit who defended the Triarch. Magic ring gives them the Spirit powers.
 
 ---
 
-# Act 1
+## Links
 
-Act 1:
-- Levels 1-5
-- explore the Triarch
-- dungeons
-- uncover secrets of the Green Knights in relation to the Stone King
-- **Dramatic Question**: Can the heroes find the location of the Stone King, and protect / destroy the Formless Tower before Sana reaches both and obtains the demonic power of the Stone King?
+<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+<!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
+- [[The Emissaries of Opus Dei]]
+- [[The Acolyte]]
+- [[Sana Black-Sky]]
+- [[Bellum Grail]]
+- [[The Acolyte]]
+- [[Kasayt]]
+- [[The Acolyte]]
+- [[Sana Black-Sky]]
+- [[Bellum Grail]]
+- [[Sana Black-Sky]]
+- [[Kasayt]]
 
-## Sana Black-Sky Stuff
+<!-- SerializedQuery END -->
+
+## OLD Sana Black-Sky Stuff
 
 - **BBEG**: [[Sana Black-Sky]]
 - **Additional Baddies**: [[Kasayt]], Hartwyn Syros
@@ -75,26 +84,3 @@ Act 1:
 
 ---
 
-# Act 2
-
-
-
----
-
-## Links
-
-<!-- QueryToSerialize: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-<!-- SerializedQuery: LIST WITHOUT ID filteredLink FLATTEN filter(file.outlinks, (link) => !meta(link).embed AND !contains(meta(link).path, "zImages/")) AS filteredLink WHERE file.path = this.file.path -->
-- [[The Emissaries of Opus Dei]]
-- [[The Acolyte]]
-- [[Sana Black-Sky]]
-- [[Bellum Grail]]
-- [[The Acolyte]]
-- [[Kasayt]]
-- [[The Acolyte]]
-- [[Sana Black-Sky]]
-- [[Bellum Grail]]
-- [[Sana Black-Sky]]
-- [[Kasayt]]
-
-<!-- SerializedQuery END -->
