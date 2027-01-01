@@ -23,17 +23,17 @@ Session Date:
 
 Music: The Great Order of Things, Terra-Oblivia playlist on Spotify
 
-Heavy black metal boots thunder against the deepest stones of Bastion. Fire rages everywhere, and bodies are piled in the hundreds. Bastion is a city of ruins, a city built within an ancient utopia, barely explored, and within it the Cult of Kasayt has found something. A child screams as he passes over them, ignoring a survivor. One of the Cultists grabs the child, and they disappear into the surrounding smoke.
+Heavy black metal boots thunder against the deepest stones of Bastion. Fire rages everywhere, and bodies are piled in the hundreds. Bastion is a city of ruins, a city built within an ancient utopia, barely explored, and within it the Cult of Kasayt has found something. A young boy screams as The Acolyte passes over them, wisps of shadow run along the child's face, and the boy is devoured into the black form of Kasayt's Chosen.
 
-The Acolyte has invaded the city, but his goal is not the people, or the Valley. He stands before a door, deep in the dungeons of Bastion, deeper than mortals have gone in hundreds of years. The doorway stands 50 feet tall, carved entirely of beautiful oak wood. Branches, roots, and leaves mark every inch despite not seeing a single ray of sunlight, but it remains sealed.
+The Acolyte has invaded the city, but his goal is not the people, or the valley. He stands before a door, deep in the dungeons of Bastion, deeper than mortals have gone in hundreds of years, except for one little explorer... The doorway stands 50 feet tall, carved entirely of beautiful oak wood. Branches, roots, and leaves mark every inch despite not seeing a single ray of sunlight, and it remains sealed.
 
-The Acolyte produces his greatest treasure, a pure black orb, within it a glowing red pyramid, and within that pyramid the burning eye of Kasayt. He unleashes Kasayt's true flame, the hottest on all Terra-Oblivia, but the door remains sealed.
+The Acolyte produces his greatest treasure, a pure black orb, within it a glowing red pyramid, and within that pyramid the burning eye of Kasayt. He unleashes Kasayt's wrathful flame, the hottest on all Terra-Oblivia, but the door stands unharmed, this oak cannot be burned.
 
-The prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the Acolyte turns to face them. 
+The captured prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the Acolyte turns to face them.  
 
-"How do I open this doorway?" His voice is death and hate.
+"How do I open this doorway?" His voice is death and hate itself, and their ears begin to bleed at hearing it.
 
-Those that do not know burn, and those that spit a lie to open it, burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and screams in a draconic shriek, "FIND [[Shaj Alkhia]]! Tear up its roots, burn its branches. Find it's temples and its groves, and BURN IT ALL! TORTURE THE GREEN KNIGHT UNTIL IT GIVES OUT MASTER WHAT HE SEEKS!"
+Those that do not know burn, and those that lie burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and screams in a draconic shriek, "FIND [[Shaj Alkhia]]! Tear up its roots, burn its branches. Find it's temples and its groves, and BURN IT ALL! TORTURE THE GREEN KNIGHT UNTIL IT GIVES OUR MASTER WHAT HE SEEKS! WE ARE BLESSED TO BURN!"
 
 The man's head tumbles to the ground, gauntlet prints burned into the sides of his face. It rolls down the hall, deeper and deeper, until it plummets into the shadows below.
 
