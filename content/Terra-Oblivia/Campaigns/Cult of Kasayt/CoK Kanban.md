@@ -14,9 +14,9 @@ tags:
 - [ ] [[CoK Cold Open Brainstorm]]
 - [ ] [[CoK Session 4 Prep]]
 - [ ] [[CoK Session 4 Notes]]
-- [ ] Camping / Amulet
+- [x] Camping / Amulet
 - [ ] Ayla and Bael
-- [ ] Finch Dream of water
+- [x] Finch Dream of water
 - [ ] [[Sprout's Eye Tower]]
 	- Green Knights tower ruins
 - [x] [[The Root of Memory]]
