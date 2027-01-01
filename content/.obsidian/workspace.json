@@ -56,6 +56,7 @@
           {
             "id": "8d4d273ab874a4b7",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
@@ -66,6 +67,7 @@
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
+              "pinned": true,
               "icon": "lucide-file",
               "title": "CoK Session 4 Prep"
             }
@@ -204,10 +206,13 @@
   "active": "8d4d273ab874a4b7",
   "lastOpenFiles": [
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Kanban.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
+    "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Player Characters.md",
+    "Dashboard.md",
+    "Terra-Oblivia/Characters/Mortals/Julian Blackthorn.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Brainstorm and Codex.md",
     "Terra-Oblivia/Characters/Mortals/Bellum Grail.md",
     "Terra-Oblivia/Scratch/Terra-Oblivia Worldbuilding.md",
-    "Dashboard.md",
     "Terra-Oblivia/Magic/Min Jadid.md",
     "Terra-Oblivia/Campaigns/Light of the New Star/LotNS Brainstorm.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Codex.md",
@@ -232,13 +237,10 @@
     "Terra-Oblivia/Characters/Spirits/Hallad.md",
     "Terra-Oblivia/Characters/Spirits/Iseul.md",
     "Terra-Oblivia/Items/Artifacts/Tazon's Anvil.md",
-    "Terra-Oblivia/Campaigns/Cult of Kasayt/Sessions/Session Prep/CoK Session 4 Prep.md",
     "Terra-Oblivia/Characters/Mortals/The Acolyte.md",
     "Terra-Oblivia/Campaigns/Cult of Kasayt/CoK Cold Open Brainstorm.md",
     "z Images/The Suneater Covenant-1798348797564.webp",
-    "Terra-Oblivia/Characters/Gods/Balthazaar.md",
     "z Images/Balthazaar-1798348311444.webp",
-    "Terra-Oblivia/Religion/Gods and Pantheon.md",
     "Terra-Oblivia/Magic/Magical Materials"
   ]
 }

@@ -65,6 +65,17 @@ TBD
 
 ---
 
+## Fire and Water
+#### **Social Encounter**
+
+DM NOTE: Finch dreams of an ocean on the coast of a desert. The desert is hot and fire while the ocean is cool and soothing, but it feels thicker than water, and murky, as if he cannot really see. The desert is painful and burning, but it is honest.
+
+*Set the Scene*: Finch, you sleep, and again you dream. Tonight your mind leaves you at the edge of the desert. Behind you rages a burning sandstorm and that unknown figure stands unmoving, frozen in shadow, waiting for you. As you stand on the beach the sand begins to sear and burn your feet. Before you awaits an ocean, cool and calm, but dark, black water. You step forwards into the water, your body moving on its own.
+
+You feel your body go numb and cold, like you have been shoved into a freezing river. A castle appears before you, it is in ruins, carved from black obsidian bricks and tattered banners run along the walls. A familiar voice, someone that you care about but do not recognize, something you recognize but have no memory of, whispers in your ear. "You were here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer."
+
+---
+
 ## The Acolyte Speaks
 #### **Social Encounter**
 
