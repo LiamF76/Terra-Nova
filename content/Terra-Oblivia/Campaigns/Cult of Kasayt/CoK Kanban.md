@@ -8,7 +8,7 @@ tags:
 
 ## Next Session
 
-- [ ] [[CoK Brainstorm]]
+- [ ] [[CoK Brainstorm and Codex]]
 - [ ] [[CoK Act 1 Pointcrawl.canvas]]
 - [ ] [[CoK Player Characters]]
 - [ ] [[CoK Cold Open Brainstorm]]

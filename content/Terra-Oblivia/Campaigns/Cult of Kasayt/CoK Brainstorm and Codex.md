@@ -1,13 +1,19 @@
 ---
 publish: false
-title: CoK Brainstorm
+title: CoK Brainstorm and Codex
 aliases:
 tags:
   - Terra-Oblivia
 Created: 2026-10-13
 ---
 
-# CoK Brainstorm
+# CoK Brainstorm and Codex
+
+All Cult of Kasayt Campaign ideas and info.
+
+---
+
+## CoK Brainstorm
 
 - *BUT*, **THEREFORE**
 - Aldred -> Arzen is an old God cultist trying to get back what he lost / understand himself, He runs a group called [[The Emissaries of Opus Dei]], 'Emissaries of God's Work', in Walima. He is researching the Old Gods in secret, and has communicated with Rowan on multiple occasions. They were both researching the Stone King.
@@ -20,10 +26,12 @@ Created: 2026-10-13
 	- Kasayt's Orb / soul
 - Kasayt is the soul of Adrithyr reborn
 - Sobek, The Thunderlord: Sobek was Audrey's character, an artifact from Sobek the legendary Blue Dragonborn is out in the world. A magical lightning rune of power that imbues the wielder with power?
-- **BIG IDEAS:** Aren and Finch lean strongly towards working with Arzen and Graveglass, perhaps even alongside the Ur-Daraan. Could this campaign end with Melantha, Alabaster, Ryfon, and the other former heroes / Young Wolves of Terra-Nova pitted against the characters of Terra-Oblivia? A battle at the end of time. The Day of a Thousand Dawns.
 - The Acolyte forges Kasayt as a new god, hammer, shadow flame and lighting, badass moment.
 	![[CoK Brainstorm-1797045046541.webp|300x443]]
-- 
+- The Silence of Shadow and Fire (a prophecy about how Kasayt can be defeated)
+	- A battle between two dead kings (Bael undead King Garael and Kasayt reborn King Adrithyr)
+	- When the jade hand of War meets the fire of wrath (Aren and Kasayt)
+	- 
 
 ---
 
@@ -37,10 +45,25 @@ Created: 2026-10-13
 
 ## BBEGs
 
-- **Kasayt the Red Dragon**: Powerful Red Dragon of Ashkarad. Reborn soul of King Adrithyr. 
-- *Priest*: **[[The Acolyte]]**. Human Priest of Kasayt in Ashkarad. Brother of Ayla Syros. Serves Kasayt having been kidnapped from the Triarch in a raid as a child, and raised to worship Kasayt. Staunch believer in Dragon Supremacy. Hartwyn wants to revive and mantle Kasayt because Kasayt has promised his sister can be with him again and join the Cult if he is loyal.
+- **[[Kasayt]] the Shadowed-Flame Dragon**: Powerful Red Dragon of Ashkarad. Reborn soul of King Adrithyr.
+- *Priest*: **[[The Acolyte]]**. The Acolyte is a soulless being of evil and the will of Kasayt. The Acolyte is made up of the stolen souls of many children (Blessed), that Kasayt's Cultists have captured over the years. (This includes Hartwyn Syros and Claire Sparrow).
 - *Warlord 1*: **[[Sana Black-Sky]]**. Elf, Demon powers / Bloodstone, can turn followers into blood magic mutants. Bloodstone amulet gives them the Demon Powers.
 - *Warlord 2*: **[[Bellum Grail]]**. Human, Spirit Powers stolen from the Great Spirit who defended the Triarch. Magic ring gives them the Spirit powers.
+
+---
+
+## Defeating Kasayt and The Acolyte
+
+Kasayt is the reborn soul of King Adrithyr. The nature of Reborn is that their souls come with a unique power. Kasayt's unique power is that he can only be defeated by that which defeated Adrithyr, so the only thing that can kill Kasayt is Ivar. Ivar's soul was completely destroyed. The party will need to create a soul that no longer exists.  This means they will need The Nameless.
+
+### The Nameless
+
+The Nameless is a Spirit with no soul, something that should not exist. It is the remnant of Ivar's soul, and it has been following / part of Inayet, Ivar's descendant, for years. When the party meets Inayet, they will discover the Nameless, and being to uncover Ivar's story and its origins, and need to use the power of the Nameless to defeat Kasayt / The Acolyte.
+
+To create Ivar's soul again from the Nameless, they will need to go into an Abyssal Storm, and the Abyss, to find Ivar's grave / remains. Where the last tiny piece of his soul resides.
+
+Brainstorm: Somewhere in the Abyss a baby Ivar is permanently in the moment when he was born, held by his mother gently, crying, and alive? (IDK yet not concrete.)
+That brief moment is where the only pice of his humanity remained after he became the Reckoner, and that moment is what can make The Nameless into some semblance of Ivar again, making it able to kill Kasayt / Adrithyr.
 
 ---
 
@@ -53,6 +76,7 @@ Created: 2026-10-13
 - [[Sana Black-Sky]]
 - [[Bellum Grail]]
 - [[The Acolyte]]
+- [[Kasayt]]
 - [[Kasayt]]
 - [[The Acolyte]]
 - [[Sana Black-Sky]]
