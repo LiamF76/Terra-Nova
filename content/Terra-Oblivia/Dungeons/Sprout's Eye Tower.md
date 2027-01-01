@@ -29,9 +29,11 @@ Brainstorm:
 
 DM NOTE: Entrance guardian fight against bandits from the Cult of Kasayt.
 
-*Set the Scene*: TBD
+*Set the Scene*: The ruins of the tower are barely a story high at the tallest walls. A large stone floor surrounds a dark staircase, leading into the halls beneath what was once the structure. There is no foliage of any kind, empty pots and planters litter the ruins, but all life is dead. The only thing that remains is thorns.
 
-TBD
+Descending the staircase leads below, the steps are dusty, but there are clear boot prints along them, someone has been here recently. As you enter the lower chamber you see the light of torches. Standing below in the quiet hall are 3 men clad in black robes, bearing the burning eye symbol of Kasayt. As you approach they immediately draw weapons and drop their torches, readying themselves to fight.
+
+The room is quiet, the north wall bears a large door. 
 
 **Enemies**: 3x [Cultist](https://2e.aonprd.com/NPCs.aspx?ID=3425&NoRedirect=1) (WEAK)
 
