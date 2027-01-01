@@ -33,7 +33,7 @@ The prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the 
 
 "How do I open this doorway?" His voice is death and hate.
 
-Those that do not know burn, and those that spit a lie to open it, burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and screams in a draconic shriek, "FIND [[Shaj Alkhia]]! TORTURE THE GREEN KNIGHT! OPEN THIS DOORWAY!"
+Those that do not know burn, and those that spit a lie to open it, burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and screams in a draconic shriek, "FIND [[Shaj Alkhia]]! Tear up its roots, burn its branches. Find it's temples and its groves, and BURN IT ALL! TORTURE THE GREEN KNIGHT UNTIL IT GIVES OUT MASTER WHAT HE SEEKS!"
 
 The man's head tumbles to the ground, gauntlet prints burned into the sides of his face. It rolls down the hall, deeper and deeper, until it plummets into the shadows below.
 
