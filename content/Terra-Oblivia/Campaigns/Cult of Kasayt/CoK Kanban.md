@@ -15,7 +15,7 @@ tags:
 - [ ] [[CoK Session 4 Prep]]
 - [ ] [[CoK Session 4 Notes]]
 - [x] Camping / Amulet
-- [ ] Ayla and Bael
+- [ ] Ayla and Bael (and the Anvil)
 - [x] Finch Dream of water
 - [ ] [[Sprout's Eye Tower]]
 	- Green Knights tower ruins
