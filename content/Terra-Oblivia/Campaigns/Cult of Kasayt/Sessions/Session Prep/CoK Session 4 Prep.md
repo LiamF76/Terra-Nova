@@ -29,11 +29,13 @@ The Acolyte has invaded the city, but his goal is not the people, or the valley.
 
 The Acolyte produces his greatest treasure, a pure black orb, within it a glowing red pyramid, and within that pyramid the burning eye of Kasayt. He unleashes Kasayt's wrathful flame, the hottest on all Terra-Oblivia, but the door stands unharmed, this oak cannot be burned.
 
-The captured prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the Acolyte turns to face them.  
+The captured prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the Acolyte turns to face them. 
 
 "How do I open this doorway?" His voice is death and hate itself, and their ears begin to bleed at hearing it.
 
-Those that do not know burn, and those that lie burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and screams in a draconic shriek, "FIND [[Shaj Alkhia]]! Tear up its roots, burn its branches. Find it's temples and its groves, and BURN IT ALL, TEAR OUT THE VERY HEART OF THE WORLD IF YOU MUST! TORTURE THE GREEN KNIGHT UNTIL IT GIVES OUR MASTER WHAT HE SEEKS! WE ARE BLESSED TO BURN!"
+Those that do not know burn, and those that lie burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and emits a draconic shriek.
+
+"FIND [[Shaj Alkhia]]! Tear up its roots, burn its branches. Find it's temples and its groves, and BURN IT ALL, TEAR OUT THE VERY HEART OF THE WORLD IF YOU MUST! TORTURE THE GREEN KNIGHT UNTIL IT GIVES OUR MASTER WHAT HE SEEKS! WE ARE BLESSED TO BURN!"
 
 The man's head tumbles to the ground, gauntlet prints burned into the sides of his face. It rolls down the hall, deeper and deeper, until it plummets into the shadows below.
 
@@ -49,6 +51,7 @@ Aren sits on a stone by the fire, tending the logs. One falls into the center an
 Bael is sitting a few steps away, his feet dangling over a creek he sits beside, inspecting his newly obtained dragon's bone.
 
 What do your characters think the change in Nysria's Color means? How do they interpret / respond to it?
+(Finch, you find a familiar feeling, as if you had always been suspicious of the Moon)
 
 Finch holds Rowan's Amulet under the sick moonlight of Nysria, and sees the metal slowly change. The color shifts to dark metal with a bluish green hue under light. It becomes cool to the touch, and the lettering on it turns a pale white.
 
@@ -63,7 +66,10 @@ DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the B
 
 **Ayla**:
 - "Come sit with me Bael. I have much to ask, and a little to tell." She pats the cold stone beside her.
-- 
+- *Bastion*: "Bastion stands, The Acolyte and his armies have invaded the ruins, not the city. They kill, they burn, they destroy, but they are searching below the city. Those dark dungeons and halls that only the strongest and cleverest delvers would dare to enter. They say he searches for a doorway."
+- *Aren and Finch*: "You have met with the Pilgrims? Soon you will, in their castle... there is an artifact. A tool made by an ancient Mystic from the Elven lands. Tazon's Anvil. They must strike the Anvil, and forge a path to see their true souls. It will not be easy to use, or to reach, but I suspect you will find it before you reach your monster beneath the castle."
+- *The Axe*: "A weapon that can break any chain... you wish to be free of me Bael? I can return you to the The Tree whenever you wish. I cannot speak for where you go on Silver Wings, but I can promise you will fly."
+- "Is there no temptation in you Bael... I often wonder, what it is you may want now that you are, somewhat free of me. I would help, but the Valley, the people, the Gods, they need us both more." Her hand touches the ivory mask lightly, "We are both chained to our blessings. There can be no power without responsibility. It is the law of Dragons."
 
 ---
 
@@ -72,11 +78,15 @@ DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the B
 
 DM NOTE: Finch dreams of an ocean on the coast of a desert. The desert is hot and fire while the ocean is cool and soothing, but it feels thicker than water, and murky, as if he cannot really see. The desert is painful and burning, but it is honest.
 
-Music: 
+Music: Unseen, Terra-Oblivia playlist on Spotify
 
-*Set the Scene*: Finch, you sleep, and again you dream. Tonight your mind leaves you at the edge of the desert. Behind you rages a burning sandstorm and that unknown figure stands unmoving, frozen in shadow, waiting for you. As you stand on the beach the sand begins to sear and burn your feet. Before you awaits an ocean, cool and calm, but dark, black water. You step forwards into the water, your body moving on its own.
+*Set the Scene*: Finch, you sleep, and again you dream. Tonight your mind leaves you at the edge of the desert. Behind you rages a burning sandstorm and that unknown figure stands unmoving, frozen in shadow, as if they are waiting for you. As you stand on the beach the sand begins to sear and burn your feet. There is respite however, before you awaits an ocean, cool and calm, utterly still, but it is shadowy black water. 
 
-You feel your body go numb and cold, like you have been shoved into a freezing river. A castle appears before you, it is in ruins, carved from black obsidian bricks and tattered banners run along the walls. A familiar voice, someone that you care about but do not recognize, something you recognize but have no memory of, whispers in your ear. "You were here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer."
+The desert is fire, it is passion, and it is pain. It hides its motives in the sands. The ocean is cool, calm, and numbing, it displays itself in its entirety and honestly. You see searing visions of a hand in your hair, petting you softly, an old man turned to stone, a lover gone mad, the sky on fire, the heavens crash down on the earth. You see a severed hand, reaching out and lifting you up, a jade in its palm and a jade in its hand. It pats you on your back and urges you forwards.
+
+You step forwards into the water, your body moving on its own. You feel yourself go numb and cold, like you have been shoved into a freezing river. A castle appears before you, it is in ruins, carved from black obsidian bricks and tattered banners run along the walls. 
+
+Then a different voice comes. A familiar voice, someone that you care about but do not recognize, something you know but have no memory of, whispers in your ear. "You were once a sovereign here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer. Come back to me my love."
 
 ---
 

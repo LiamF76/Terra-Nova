@@ -47,6 +47,9 @@ Backstory / Knives: https://docs.google.com/document/d/16sfEzS4wff4BA4m2UhWxcN0W
 	- Obsidian: No sentient being, just the full true size of Vulcan's blade which has been added to a White Dragon's horde.
 	- Fire: Cult leader
 	- Water: A Northern raider sea captain who drowned, his corpse carries the blade and must be defeated to earn it.
+- Aren Dreams:
+	- Words thunder across your mind, words from someone angry, someone with motives, someone with **WILLPOWER**. *KNIFE - YOU - KNIFE - ARE - KNIFE - A - KNIFE - KNIFE*
+	- 
 
 ---
 
