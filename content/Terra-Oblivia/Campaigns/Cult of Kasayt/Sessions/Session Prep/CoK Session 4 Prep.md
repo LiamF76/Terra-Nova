@@ -59,9 +59,11 @@ Finch holds Rowan's Amulet under the sick moonlight of Nysria, and sees the meta
 
 DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the Blessed have been sent to Bastion to fight. The Cult of Kasayt has taken a small section of the ancient city. She has sent messages to the Pilgrim Knights on Bael's behalf, and they are welcome at Basilisk Stone, and they have dark magic that can help Aren and Finch uncover their true souls ([[Tazon's Anvil]]). 
 
-*Set the Scene*: TBD
+*Set the Scene*: Bael, your mind quiets, and you find yourself in commune with your Mistress, [[Ayla Syros]]. The place is the same as always, the temple in which she raised you from death, where she dragged your bones from the stone coffin, and brought you back to the world to fight for her. There are pale blue torches around you, and she kneels before an idol of her God, [[Krokha Inam]]. Her faces is covered by her winged ivory mask, but her robes fall short on her shoulders, as if she had dragged herself from bed to speak with you.
 
-TBD
+**Ayla**:
+- "Come sit with me Bael. I have much to ask, and a little to tell." She pats the cold stone beside her.
+- 
 
 ---
 
