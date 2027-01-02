@@ -68,10 +68,10 @@ DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the B
 - "Come sit with me Bael. I have much to ask, and a little to tell." She pats the cold stone beside her.
 - *Bastion*: "Bastion stands, The Acolyte and his armies have invaded the ruins, not the city. They kill, they burn, they destroy, but they are searching below the city. Those dark dungeons and halls that only the strongest and cleverest delvers would dare to enter. They say he searches for a doorway."
 - *Aren and Finch*: "You have met with the Pilgrims? Soon you will, in their castle... there is an artifact. A tool made by an ancient Mystic from the Elven lands. Tazon's Anvil. They must strike the Anvil, and forge a path to see their true souls. It will not be easy to use, or to reach, but I suspect you will find it before you reach your monster beneath the castle."
-- *The Axe*: "A weapon that can break any chain... you wish to be free of me Bael? I can return you to the The Tree whenever you wish. I cannot speak for where you go on Silver Wings, but I can promise you will fly."
-- *Bael using the Anvil*: "Perhaps you could take a swing at Tazon's Anvil, and see who you were. I would be interested to know why they had chained your coffin shut, scared you weren't finished with the world? Good. I need you."
+- *The Axe*: "A weapon that can break any chain... you wish to be free of me Bael? I can return you to the The Tree whenever you wish. I cannot speak for where you go on Silver Wings, but I can promise you will fly. Do what you wish."
+- *Bael using the Anvil*: "Perhaps you could take a swing at Tazon's Anvil, and see who you were. I would be interested to know why they had chained your oaken coffin shut, scared you weren't finished with the world? Good. I need you."
 - *Bael's Desire*: "Is there no temptation in you Bael... I often wonder, what it is you may want now that you are, somewhat free of me. I would help, but the Valley, the people, the Gods, they need us both more." Her hand touches the ivory mask lightly, "We are both chained to our blessings. There can be no power without responsibility. It is the law of Dragons."
-- *Her Next Vision*: "I have seen your companion, Aren Kane, many times. 4 Times. 4 faces, but they are all him deep down. Strange hm? Not like Finch. A man with 4 faces... I see him atop a silver throne, and a ruby crown, and in tattered rags. A beggar and a king and a knight. Keep an eye on him Bael. I know what to do about pigeons and sparrows, but do not let yourself be hunted by the wolf."
+- *Visions of Aren*: "I have seen your companion, Aren Kane, many times. 4 Times. 4 faces, but they are all him deep down. Strange hm? Not like Finch. A man with 4 faces... I see him atop a silver throne, and a ruby crown, and in tattered rags. A beggar and a king and a knight. Keep an eye on him Bael. I know what to do about pigeons and sparrows, but do not let yourself be hunted by the wolf."
 - *When Done*: "Thank you Bael. It is getting late. My eyes are tired, I have seen enough. I need a bath, and then to sleep. Get some rest yourself hm? You have earned it, you continue to impress. I will find you again, when I need you."
 
 ---
@@ -109,7 +109,7 @@ DM NOTE: The party approaches the ruins, and a manifestation of The Acolyte appe
 - "Tell me where [[Shaj Alkhia]] is, and where he is hiding your [[Astor|Spring Hawk]], and I will be merciful."
 - "The door will open. The Green Knight will open it. Bring him, and you will have gold, sorcery, power your small lives could not otherwise touch. Refuse, and another will bring him over your bones."
 - Aren and Finch: "Old blood. I know its scent. You believe it was given to you so that you might defeat me. It was not. It was given so that something of the old world would be left to kneel."
-- "Live, if you can. Gather what you love. Then come to me, and bring your hope with you. I would have you watch it die."
+- "Live, if you can. Gather what you love. Then come to me, and bring your hope with you. I would have you watch it die, as Kasayt ascends. You will be blessed to burn."
 
 ---
 
