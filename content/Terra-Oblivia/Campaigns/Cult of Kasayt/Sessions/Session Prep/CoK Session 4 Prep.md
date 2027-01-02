@@ -23,17 +23,17 @@ Session Date:
 
 Music: The Great Order of Things, Terra-Oblivia playlist on Spotify
 
-Heavy black metal boots thunder against the deepest stones of Bastion. Fire rages everywhere, and bodies are piled in the hundreds. Bastion is a city of ruins, a city built within an ancient utopia, barely explored, and within it the Cult of Kasayt has found something. A child screams as he passes over them, ignoring a survivor. One of the Cultists grabs the child, and they disappear into the surrounding smoke.
+Heavy black metal boots thunder against the deepest stones of Bastion. Fire rages everywhere, and bodies are piled in the hundreds. Bastion is a city of ruins, a city built within an ancient utopia, barely explored, and within it the Cult of Kasayt has found something. A young boy screams as The Acolyte passes over them, wisps of shadow run along the child's face, and the boy is devoured into the black form of Kasayt's Chosen.
 
-The Acolyte has invaded the city, but his goal is not the people, or the Valley. He stands before a door, deep in the dungeons of Bastion, deeper than mortals have gone in hundreds of years. The doorway stands 50 feet tall, carved entirely of beautiful oak wood. Branches, roots, and leaves mark every inch despite not seeing a single ray of sunlight, but it remains sealed.
+The Acolyte has invaded the city, but his goal is not the people, or the valley. He stands before a door, deep in the dungeons of Bastion, deeper than mortals have gone in hundreds of years, except for one little explorer... The doorway stands 50 feet tall, carved entirely of beautiful oak wood. Branches, roots, and leaves mark every inch despite not seeing a single ray of sunlight, and it remains sealed.
 
-The Acolyte produces his greatest treasure, a pure black orb, within it a glowing red pyramid, and within that pyramid the burning eye of Kasayt. He unleashes Kasayt's true flame, the hottest on all Terra-Oblivia, but the door remains sealed.
+The Acolyte produces his greatest treasure, a pure black orb, within it a glowing red pyramid, and within that pyramid the burning eye of Kasayt. He unleashes Kasayt's wrathful flame, the hottest on all Terra-Oblivia, but the door stands unharmed, this oak cannot be burned.
 
-The prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the Acolyte turns to face them. 
+The captured prisoners scream in terror as the fire burns. Kasayt's fire ceases, and the Acolyte turns to face them.  
 
-"How do I open this doorway?" His voice is death and hate.
+"How do I open this doorway?" His voice is death and hate itself, and their ears begin to bleed at hearing it.
 
-Those that do not know burn, and those that spit a lie to open it, burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and screams in a draconic shriek, "FIND [[Shaj Alkhia]]! TORTURE THE GREEN KNIGHT! OPEN THIS DOORWAY!"
+Those that do not know burn, and those that lie burn as well. All but 1 prisoner burns, 1 prisoner who speaks a single name, a name The Acolyte dreaded to hear. He tears the prisoner's head off his shoulders, and screams in a draconic shriek, "FIND [[Shaj Alkhia]]! Tear up its roots, burn its branches. Find it's temples and its groves, and BURN IT ALL, TEAR OUT THE VERY HEART OF THE WORLD IF YOU MUST! TORTURE THE GREEN KNIGHT UNTIL IT GIVES OUR MASTER WHAT HE SEEKS! WE ARE BLESSED TO BURN!"
 
 The man's head tumbles to the ground, gauntlet prints burned into the sides of his face. It rolls down the hall, deeper and deeper, until it plummets into the shadows below.
 
@@ -62,6 +62,17 @@ DM NOTE: Ayla contacts Bael for the first time since Citadel. Says many of the B
 *Set the Scene*: TBD
 
 TBD
+
+---
+
+## Fire and Water
+#### **Social Encounter**
+
+DM NOTE: Finch dreams of an ocean on the coast of a desert. The desert is hot and fire while the ocean is cool and soothing, but it feels thicker than water, and murky, as if he cannot really see. The desert is painful and burning, but it is honest.
+
+*Set the Scene*: Finch, you sleep, and again you dream. Tonight your mind leaves you at the edge of the desert. Behind you rages a burning sandstorm and that unknown figure stands unmoving, frozen in shadow, waiting for you. As you stand on the beach the sand begins to sear and burn your feet. Before you awaits an ocean, cool and calm, but dark, black water. You step forwards into the water, your body moving on its own.
+
+You feel your body go numb and cold, like you have been shoved into a freezing river. A castle appears before you, it is in ruins, carved from black obsidian bricks and tattered banners run along the walls. A familiar voice, someone that you care about but do not recognize, something you recognize but have no memory of, whispers in your ear. "You were here. This was your domain, the deep is calling you child. That which has been taken can be returned. Reach out, and it will answer."
 
 ---
 

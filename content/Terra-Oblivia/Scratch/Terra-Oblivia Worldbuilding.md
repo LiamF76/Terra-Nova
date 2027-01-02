@@ -30,6 +30,7 @@ kanban-plugin: board
 - [ ] [[Celestial Gold]]
 - [ ] [[Tena]]
 - [ ] [[Terra-Oblivia/Magic/Magical Materials/Orichalcum]]
+- [ ] [[Min Jadid]]
 
 
 ## Factions

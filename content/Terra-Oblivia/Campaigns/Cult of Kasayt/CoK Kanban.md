@@ -8,12 +8,15 @@ tags:
 
 ## Next Session
 
-- [ ] [[CoK Brainstorm]]
+- [ ] [[CoK Brainstorm and Codex]]
 - [ ] [[CoK Act 1 Pointcrawl.canvas]]
 - [ ] [[CoK Player Characters]]
 - [ ] [[CoK Cold Open Brainstorm]]
 - [ ] [[CoK Session 4 Prep]]
 - [ ] [[CoK Session 4 Notes]]
+- [x] Camping / Amulet
+- [ ] Ayla and Bael (and the Anvil)
+- [x] Finch Dream of water
 - [ ] [[Sprout's Eye Tower]]
 	- Green Knights tower ruins
 - [x] [[The Root of Memory]]

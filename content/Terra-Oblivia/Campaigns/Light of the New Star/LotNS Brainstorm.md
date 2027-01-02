@@ -21,6 +21,7 @@ Created: 2026-10-17
 - Arzen has become Spirit-Bonded to Graveglass. He carries temporal magics, and wants to kill the New Gods, bargain with Khal Daraan to return the world to the way it was, and restore his Godhood as Aldred the Punisher.
 - Graveglass: A Temporal Spirit left behind by Ivys, that has become indoctrinated by the teachings of Kairos and the anger of Arzen.
 - Arzen discovered [[The Sacrament of Oblivion]], a magic that allows those who conduct its rituals to pull the essence of the Old Gods into themselves, and reveal their soul in its true form. 
+- **BIG IDEAS:** Aren and Finch lean strongly towards working with Arzen and Graveglass, perhaps even alongside the Ur-Daraan. Could this campaign end with Melantha, Alabaster, Ryfon, and the other former heroes / Young Wolves of Terra-Nova pitted against the characters of Terra-Oblivia? A battle at the end of time. The Day of a Thousand Dawns.
 - Ivys
   ![[LotNS Brainstorm-1798353314236.webp|300x426]]
 
