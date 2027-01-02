@@ -6,7 +6,9 @@ tags:
   - Terra-Oblivia
 Created: 2026-12-26
 ---
-
+- A tool made by an ancient Mystic from the Elven lands. 
+- Tazon's Anvil is a soul searching magical artifact.
+- Using it puts you in a temporal plane esque maze inspired by Dune Part 3's scene where Irulan tries to meet with Paul
 # Tazon's Anvil
 
 ![[Tazon's Anvil-1798347015617.webp|300x355]]
